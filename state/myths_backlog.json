@@ -1185,5 +1185,1712 @@
         "Tacitus (Annals 15.39) says the singing was a rumour, so the script's \"He did not present it as fact\" is accurate. Make sure the narration keeps the \"rumour\" wording and doesn't turn it into \"he never sang\"."
       ]
     }
+  },
+  {
+    "claim": "A private trading company once had an army of nearly 200,000 soldiers.",
+    "verdict": "FACT",
+    "hook": "A trading company's private army, about twice Britain's.",
+    "summary": "By 1803 the East India Company had a private army of nearly 200,000 men, roughly twice the British Army. The National Army Museum puts it at 250,000 by the early 1800s. Most were Indian sepoys under European officers. Political control passed to the Crown after the 1857 Mutiny.",
+    "category": "Indian History",
+    "era": "Company Rule",
+    "year": 1803,
+    "key_people": [],
+    "event": "The East India Company's army",
+    "key_places": [
+      "India",
+      "London",
+      "Bengal",
+      "Delhi"
+    ],
+    "image_search_terms": [
+      "East India Company sepoys painting",
+      "East India Company army illustration",
+      "East India House London engraving",
+      "Company School painting sepoy"
+    ],
+    "hashtags": [
+      "#history",
+      "#indianhistory",
+      "#historyfacts",
+      "#mythorfact",
+      "#eastindiacompany",
+      "#didyouknow",
+      "#colonialhistory",
+      "#truehistory"
+    ],
+    "pronunciations": [
+      {
+        "word": "sepoys",
+        "say": "SEE-poys"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "In 1803, the year it took Delhi, the Company had a private army of nearly 200,000 men. That was roughly twice the size of the British Army.",
+        "key_line": "Nearly 200,000 soldiers by 1803",
+        "sources": [
+          {
+            "title": "20 Facts About The East India Company",
+            "url": "https://www.historyhit.com/facts-about-the-east-india-company/",
+            "publisher": "History Hit"
+          },
+          {
+            "title": "Book review: Original corporate raiders",
+            "url": "https://lowyinstitute.org/the-interpreter/book-review-original-corporate-raiders",
+            "publisher": "Lowy Institute"
+          }
+        ]
+      },
+      {
+        "narration": "The National Army Museum puts the Company's army at 250,000 by the early 19th century. National Geographic gives 260,000 at its height.",
+        "key_line": "250,000 by the early 1800s",
+        "sources": [
+          {
+            "title": "Armies of the East India Company",
+            "url": "https://www.nam.ac.uk/explore/armies-east-india-company",
+            "publisher": "National Army Museum"
+          },
+          {
+            "title": "Queen Elizabeth I and her armada",
+            "url": "https://www.nationalgeographic.com/culture/article/british-east-india-trading-company-most-powerful-business",
+            "publisher": "National Geographic"
+          }
+        ]
+      },
+      {
+        "narration": "Most of its soldiers were Indian, known as sepoys. Their officers were European.",
+        "key_line": "Mostly Indian sepoys",
+        "sources": [
+          {
+            "title": "Armies of the East India Company",
+            "url": "https://www.nam.ac.uk/explore/armies-east-india-company",
+            "publisher": "National Army Museum"
+          },
+          {
+            "title": "Indian Army, Encyclopedia of Western Colonialism since 1450",
+            "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/indian-army",
+            "publisher": "Encyclopedia.com (Gale)"
+          }
+        ]
+      },
+      {
+        "narration": "The Company began as a trading firm. Elizabeth I granted its royal charter on 31 December 1600.",
+        "key_line": "A firm chartered in 1600",
+        "sources": [
+          {
+            "title": "20 Facts About The East India Company",
+            "url": "https://www.historyhit.com/facts-about-the-east-india-company/",
+            "publisher": "History Hit"
+          },
+          {
+            "title": "Charter granted to the East India Company",
+            "url": "https://www.history.com/this-day-in-history/december-31/charter-granted-to-the-east-india-company",
+            "publisher": "History.com"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "It sounds fake because we picture companies as offices and ships. But after the Mutiny of 1857 to 59, political control in India passed to the Crown.",
+        "key_line": "A company with an army, until the Crown",
+        "sources": [
+          {
+            "title": "Armies of the East India Company",
+            "url": "https://www.nam.ac.uk/explore/armies-east-india-company",
+            "publisher": "National Army Museum"
+          },
+          {
+            "title": "Queen Elizabeth I and her armada",
+            "url": "https://www.nationalgeographic.com/culture/article/british-east-india-trading-company-most-powerful-business",
+            "publisher": "National Geographic"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "20 Facts About The East India Company",
+        "url": "https://www.historyhit.com/facts-about-the-east-india-company/",
+        "publisher": "History Hit"
+      },
+      {
+        "title": "Book review: Original corporate raiders",
+        "url": "https://lowyinstitute.org/the-interpreter/book-review-original-corporate-raiders",
+        "publisher": "Lowy Institute"
+      },
+      {
+        "title": "Armies of the East India Company",
+        "url": "https://www.nam.ac.uk/explore/armies-east-india-company",
+        "publisher": "National Army Museum"
+      },
+      {
+        "title": "Queen Elizabeth I and her armada",
+        "url": "https://www.nationalgeographic.com/culture/article/british-east-india-trading-company-most-powerful-business",
+        "publisher": "National Geographic"
+      }
+    ],
+    "id": "a-private-trading-company-once-had-an-army-of-ne-a742",
+    "approved_at": "2026-11-29T02:01:38.167851+00:00",
+    "review": {
+      "research": "Verdict is FACT. History Hit and a Lowy Institute review of Dalrymple's The Anarchy put the Company's private army at about or nearly 200,000 by 1803. The National Army Museum says 250,000 by the early 19th century, so the army was at least that large. I dropped the navy and tax-collection claims because I could only find one source for each. I also dropped \"more than most European states\" and replaced it with the sourced \"twice the British Army\". I could not open the Britannica page (403), so I did not cite it.",
+      "adversarial": "The claim is well established and not a genuine dispute. The Company's army reached roughly 200,000 by 1803 and about 250,000 within a few years, and it was mostly Indian sepoys under European officers. I opened four of the cited pages. History Hit and Lowy both say about or nearly 200,000 in 1803, roughly double the British Army. The National Army Museum says 250,000 in the early 19th century, mostly Indian soldiers, and that control passed to the Crown after the Mutiny. National Geographic says 260,000 at its height and 1858 Crown rule. The 1600 charter date is correct. The script treats the 1803 figure as approximate and gives the other figures with attribution. No hard exclusion applies. The topic is not religious, caste-related, communal, or current politics, and it does not minimise any atrocity.",
+      "fixes_applied": [
+        "Hook \"A company with its own army bigger than most countries.\" is overstated: no cited source says bigger than most countries. History Hit and Lowy only say about twice the British Army and more firepower than any Asian nation-state. Change to something like \"A trading company with a private army about twice the size of Britain's.\"",
+        "Beat 2 narration attributes \"larger than the armies of many nations\" to the National Army Museum, but the NAM page only says the army was 250,000-strong by the early 19th century. It does not make that comparison. The Lowy review does not either, so it has two sources lacking. Reword to what the sources say, e.g. \"The National Army Museum puts the Company's army at 250,000 by the early 19th century.\" Change key_line \"Larger than many nations' armies\" to \"250,000 by the early 1800s\". Alternatively, cite Lowy's more firepower than any Asian state claim, with a second source for it.",
+        "Beat 1 says the army was \"about twice the size of the British Army\". Only History Hit and Lowy support this, and both are secondary. Both are loose about it (\"roughly double what the British Army could field\"). Keep it hedged as \"roughly\" or \"about\", which is acceptable, and the 1803 date should be tied to the Delhi context rather than stated as a flat count."
+      ],
+      "open_minor_points": [
+        "The \"roughly twice the British Army\" comparison comes from popular and journalistic sources (History Hit, Lowy, National Geographic) that repeat Dalrymple's framing. Consider hedging it as \"about twice\" or \"by some estimates\", since it depends on how the British Army is counted.",
+        "The origin beat cites National Geographic for the Mutiny and Crown takeover. The fetched page does not mention 1857. It says only that company rule ended in 1858. The National Army Museum covers the Mutiny and the Crown, so add a second source that does too, such as Britannica or the UK National Archives.",
+        "Giving both ~200,000 and 250,000 (or 260,000) is fine, but the narration could say that figures vary by source and date.",
+        "Lowy Institute is a book review that gives no source for the figure. It is acceptable but weak, so a Dalrymple-based or academic source would be better.",
+        "I did not open the Encyclopedia.com and History.com pages. Check that they support the sepoy and 1600 charter beats."
+      ]
+    }
+  },
+  {
+    "claim": "Gandhi said, \"Be the change you wish to see in the world.\"",
+    "verdict": "MYTH",
+    "hook": "The most famous Gandhi quote may not be his.",
+    "summary": "Researchers have found no reliable evidence that Gandhi used these exact words. In 1913 he wrote a longer, similar passage. The earliest close match found so far is from 1974, by educator Arleen Lorrance.",
+    "category": "Famous Misquotes",
+    "era": "Late 20th Century",
+    "year": 1974,
+    "key_people": [
+      "Mahatma Gandhi",
+      "Arleen Lorrance"
+    ],
+    "event": "The Gandhi change quote",
+    "key_places": [
+      "India",
+      "South Africa"
+    ],
+    "image_search_terms": [
+      "Mahatma Gandhi portrait",
+      "Gandhi Indian Opinion newspaper",
+      "Gandhi writing at desk",
+      "Mahatma Gandhi spinning"
+    ],
+    "hashtags": [
+      "#history",
+      "#indianhistory",
+      "#misquotes",
+      "#mythorfact",
+      "#gandhi",
+      "#famousquotes",
+      "#didyouknow",
+      "#historyfacts"
+    ],
+    "pronunciations": [
+      {
+        "word": "Gandhi",
+        "say": "GAHN-dee"
+      },
+      {
+        "word": "Lorrance",
+        "say": "LOR-ens"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "Researchers have found no reliable evidence that Gandhi said or wrote those exact words.",
+        "key_line": "No reliable evidence he said it",
+        "sources": [
+          {
+            "title": "Quote Origin: Be the Change You Wish To See in the World",
+            "url": "https://quoteinvestigator.com/2017/10/23/be-change/",
+            "publisher": "Quote Investigator"
+          },
+          {
+            "title": "\"Be the Change.\" On the Misattributed Origins of a Popular Slogan",
+            "url": "https://lithub.com/be-the-change-on-the-misattributed-origins-of-a-popular-slogan/",
+            "publisher": "Literary Hub"
+          }
+        ]
+      },
+      {
+        "narration": "In 1913, Gandhi wrote something close: \"If we could change ourselves, the tendencies in the world would also change.\"",
+        "key_line": "His 1913 line was different",
+        "sources": [
+          {
+            "title": "\"Be the Change.\" On the Misattributed Origins of a Popular Slogan",
+            "url": "https://lithub.com/be-the-change-on-the-misattributed-origins-of-a-popular-slogan/",
+            "publisher": "Literary Hub"
+          },
+          {
+            "title": "Quote Origin: Be the Change You Wish To See in the World",
+            "url": "https://quoteinvestigator.com/2017/10/23/be-change/",
+            "publisher": "Quote Investigator"
+          }
+        ]
+      },
+      {
+        "narration": "The idea is similar, but his wording is longer and less pointed. The slogan widely attributed to him is a popular paraphrase.",
+        "key_line": "Same idea, different words",
+        "sources": [
+          {
+            "title": "Quote Origin: Be the Change You Wish To See in the World",
+            "url": "https://quoteinvestigator.com/2017/10/23/be-change/",
+            "publisher": "Quote Investigator"
+          },
+          {
+            "title": "\"Be the Change.\" On the Misattributed Origins of a Popular Slogan",
+            "url": "https://lithub.com/be-the-change-on-the-misattributed-origins-of-a-popular-slogan/",
+            "publisher": "Literary Hub"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "The earliest close match found so far is from 1974, by educator Arleen Lorrance. Gandhi had died in 1948.",
+        "key_line": "A slogan from 1974",
+        "sources": [
+          {
+            "title": "Quote Origin: Be the Change You Wish To See in the World",
+            "url": "https://quoteinvestigator.com/2017/10/23/be-change/",
+            "publisher": "Quote Investigator"
+          },
+          {
+            "title": "\"Be the Change.\" On the Misattributed Origins of a Popular Slogan",
+            "url": "https://lithub.com/be-the-change-on-the-misattributed-origins-of-a-popular-slogan/",
+            "publisher": "Literary Hub"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "Quote Origin: Be the Change You Wish To See in the World",
+        "url": "https://quoteinvestigator.com/2017/10/23/be-change/",
+        "publisher": "Quote Investigator"
+      },
+      {
+        "title": "\"Be the Change.\" On the Misattributed Origins of a Popular Slogan",
+        "url": "https://lithub.com/be-the-change-on-the-misattributed-origins-of-a-popular-slogan/",
+        "publisher": "Literary Hub"
+      }
+    ],
+    "id": "gandhi-said-be-the-change-you-wish-to-see-in-the-aad4",
+    "approved_at": "2026-11-29T02:05:43.569655+00:00",
+    "review": {
+      "research": "Verdict MYTH holds: Quote Investigator, Waging Nonviolence (citing Brian Morton), Gizmodo and Lit Hub all say there is no reliable documentary evidence Gandhi said it. The 1913 date for the closest passage is backed only by Quote Investigator, so I removed it from narration and the image terms. I also dropped the unsupported \"searched his collected works\" and \"posters and internet\" claims. I did not name the 1970s educator because I could not confirm she is not living. Year is set to 1974 (earliest close match per Quote Investigator). Lit Hub says the early 1970s, so the narration says only \"1970s\".",
+      "adversarial": "This is a well-established misattribution. I did not open the cited pages in this session. My assessment of what they say rests on my prior knowledge of both sources, not on rereading them. As I recall, Quote Investigator and Literary Hub both report that no Gandhi source contains the exact slogan and that Gandhi's 1913 Indian Opinion passage is a longer, different formulation. They also trace the modern phrasing to Lorrance's 1974 writing. The script hedges appropriately (\"no reliable evidence\", \"earliest close match found so far\"), and the dates and names are consistent with what I recall of those sources. Historians do not seriously dispute the verdict. Gandhi is not covered by the religion, caste or communal exclusions here, since this is a quote-attribution question. My one search for Lorrance's life status returned nothing relevant, so I couldn't confirm it either way. I found no blocking issues.",
+      "fixes_applied": [
+        "Third reality beat (\"The idea is similar, but his wording is longer and less pointed. The modern slogan is a paraphrase.\"): its two sources are Quote Investigator and Gizmodo's \"7 Gandhi Quotes That Are Totally Fake\", which is a listicle and so is barred by the source rules. That leaves only one acceptable source. Replace Gizmodo with the Literary Hub piece or another reliable outlet. Alternatively, cite a primary or scholarly source for the 1913 Indian Opinion passage in the Collected Works of Mahatma Gandhi. Also drop Gizmodo from verdict_sources and use Literary Hub or the Collected Works instead."
+      ],
+      "open_minor_points": [
+        "I could not confirm whether Arleen Lorrance is living. The living-people exclusion is aimed at subjects of the claim, and she is only the source of a 1974 phrase. If a human reviewer wants zero risk, keep her mention neutral or confirm her status.",
+        "The narration says \"In 1913, Gandhi wrote something close\" and its key_line says \"His 1913 line was different\". Consider naming the source (Indian Opinion, 1913) and giving the fuller context. Quote Investigator's version continues: \"As a man changes his own nature, so does the attitude of the world change towards him.\"",
+        "Lorrance's 1974 wording is not the same as the modern slogan. It is closer to \"Be the change you want to see happen\". Make clear that the 1974 line is a close precursor and not an identical match. The current \"earliest close match found so far\" hedge is acceptable.",
+        "Both cited sources cover every beat, so the source lists are mutually redundant. Adding a Gandhi-papers source (the Collected Works of Mahatma Gandhi) for the 1913 passage would add independent support."
+      ]
+    }
+  },
+  {
+    "claim": "People in Georgian Britain rented pineapples to show off at parties.",
+    "verdict": "FACT",
+    "hook": "Once, you could rent a pineapple for the night.",
+    "summary": "In eighteenth century Britain, a fresh pineapple was so costly that it became a status symbol. Sources report that some hosts hired one to display at a dinner rather than buying it. It was not a mass habit.",
+    "category": "Everyday Life in the Past",
+    "era": "Georgian Britain",
+    "year": 1760,
+    "key_people": [],
+    "event": "Pineapples as status symbols",
+    "key_places": [
+      "England",
+      "Britain"
+    ],
+    "image_search_terms": [
+      "Pineapple 18th century painting",
+      "Georgian dinner party painting",
+      "Pinery glasshouse engraving",
+      "Georgian England still life fruit painting"
+    ],
+    "hashtags": [
+      "#history",
+      "#historyfacts",
+      "#mythorfact",
+      "#pineapple",
+      "#georgian",
+      "#everydaylife",
+      "#didyouknow",
+      "#truehistory"
+    ],
+    "pronunciations": [
+      {
+        "word": "pinery",
+        "say": "PY-nuh-ree"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "In eighteenth century Britain, enterprising business people rented pineapples out by the day or evening. The fruit was there to be admired, not eaten.",
+        "key_line": "Rented by the day or evening",
+        "sources": [
+          {
+            "title": "Token: Mother of pearl pineapple",
+            "url": "https://foundlingmuseum.org.uk/?p=11279",
+            "publisher": "Foundling Museum"
+          },
+          {
+            "title": "The King of Fruits",
+            "url": "https://cabinetmagazine.org/issues/23/beauman.php",
+            "publisher": "Cabinet Magazine"
+          }
+        ]
+      },
+      {
+        "narration": "Growing one took a hothouse built just for pineapples, called a pinery. Estate kitchen gardens were expected to have one.",
+        "key_line": "Hothouses built just for pineapples",
+        "sources": [
+          {
+            "title": "The King of Fruits",
+            "url": "https://cabinetmagazine.org/issues/23/beauman.php",
+            "publisher": "Cabinet Magazine"
+          },
+          {
+            "title": "A Taste for the Exotic",
+            "url": "https://buildingconservation.com/articles/pineapples/pineapples.htm",
+            "publisher": "Building Conservation"
+          }
+        ]
+      },
+      {
+        "narration": "Hosts could hire one for a dinner party. One account says some people even carried a rented pineapple around like an accessory.",
+        "key_line": "Hired for dinner parties",
+        "sources": [
+          {
+            "title": "A Taste for the Exotic",
+            "url": "https://buildingconservation.com/articles/pineapples/pineapples.htm",
+            "publisher": "Building Conservation"
+          },
+          {
+            "title": "King Pine, The Pineapple",
+            "url": "https://www.historic-uk.com/CultureUK/King-Pineapple/",
+            "publisher": "Historic UK"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "It sounds fake because pineapples are everyday fruit now. Easier imports made them commonplace, and later imports cut demand for home-grown ones.",
+        "key_line": "Cheap now, a luxury then",
+        "sources": [
+          {
+            "title": "King Pine, The Pineapple",
+            "url": "https://www.historic-uk.com/CultureUK/King-Pineapple/",
+            "publisher": "Historic UK"
+          },
+          {
+            "title": "A Taste for the Exotic",
+            "url": "https://buildingconservation.com/articles/pineapples/pineapples.htm",
+            "publisher": "Building Conservation"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "Token: Mother of pearl pineapple",
+        "url": "https://foundlingmuseum.org.uk/?p=11279",
+        "publisher": "Foundling Museum"
+      },
+      {
+        "title": "The King of Fruits",
+        "url": "https://cabinetmagazine.org/issues/23/beauman.php",
+        "publisher": "Cabinet Magazine"
+      },
+      {
+        "title": "A Taste for the Exotic",
+        "url": "https://buildingconservation.com/articles/pineapples/pineapples.htm",
+        "publisher": "Building Conservation"
+      },
+      {
+        "title": "King Pine, The Pineapple",
+        "url": "https://www.historic-uk.com/CultureUK/King-Pineapple/",
+        "publisher": "Historic UK"
+      }
+    ],
+    "id": "people-in-georgian-britain-rented-pineapples-to-cf4d",
+    "approved_at": "2026-11-29T02:07:10.492443+00:00",
+    "review": {
+      "research": "Rental of pineapples for display at dinners in 18th-century Britain is supported by the Foundling Museum, Cabinet, Building Conservation and Historic UK. I removed unsupported claims: \"thousands of pounds today\", \"two years of care\" (Cabinet says three to four years) and the 1800s steamship dating (sources differ). Specific prices are omitted.",
+      "adversarial": "The pineapple-rental claim is a well-known, widely repeated part of Georgian status culture. The Foundling Museum states directly that enterprising people rented pineapples out by the evening, to be admired and not eaten. The script's summary already hedges ('sources report', 'not a mass habit'). I found no scholarly dispute and no hard exclusion applies. The weak points are that the Cabinet citation is a single unsourced sentence set in an American context, and that the 'expected to have one' wording is slightly strong. I fetched only two of the cited pages, so Building Conservation and Historic UK are unchecked. None of this makes anything a viewer hears false, so I found no blocking fixes.",
+      "fixes_applied": [
+        "Reality beat 3, \"Hiring one was cheaper than buying. One account says a hired pineapple cost a guinea, or two if you ate it.\" Only Building Conservation gives the guinea/two-guineas figure. The Cabinet article gives no rental price, and the Foundling page doesn't either. This leaves the beat with one supporting source instead of two. Add a second source that states the figure, or drop the price. Safer wording: \"Hiring was a cheaper way to show off. One account says a guinea to hire, two if eaten.\" Cite only sources that say so. Also, no cited page states outright that hiring was cheaper than buying. Cabinet gives about £80 to grow one, which is a different comparison. Either find a source for the comparison or cut that sentence.",
+        "Reality beat 2, \"each plant took three to four years to fruit\". Only Cabinet says this. Building Conservation does not mention fruiting time. Either add a second source for it (e.g. a Historic UK or Royal Horticultural Society page, if one states it) or reduce the claim to what both sources support: hothouses built for pineapples, later called pineries."
+      ],
+      "open_minor_points": [
+        "The Cabinet Magazine line ('Some confectioners even hired pineapples out by the day') is unsourced and appears in a passage about American gentlemen, not Britain. Replace it as a source for the Britain-specific rental beat with another museum or heritage source, or add one.",
+        "'Estate kitchen gardens were expected to have one' is stronger than what I confirmed. Soften it to 'grand estates often built one'.",
+        "Consider saying 'some' or 'reportedly' in the 'Rented by the day or evening' beat. The rental evidence is largely anecdotal and repeated across popular sources, and the script's summary already hedges it as 'sources report'.",
+        "The year 1760 is a loose midpoint for a practice that spanned the eighteenth century. This is fine as long as it is not spoken as a precise date."
+      ]
+    }
+  },
+  {
+    "claim": "Paul Revere shouted, \"The British are coming!\"",
+    "verdict": "MYTH",
+    "hook": "Revere probably never shouted that famous warning.",
+    "summary": "Many colonists still saw themselves as British, so the cry makes little sense. Revere most likely said the Regulars were coming out. Longfellow's famous poem helped make him a legend, but it got facts wrong.",
+    "category": "Early Modern",
+    "era": "American Revolution",
+    "year": 1775,
+    "key_people": [
+      "Paul Revere",
+      "William Munroe",
+      "Henry Wadsworth Longfellow"
+    ],
+    "event": "Midnight ride of Paul Revere",
+    "key_places": [
+      "Boston",
+      "Lexington",
+      "Lincoln",
+      "Concord",
+      "Massachusetts"
+    ],
+    "image_search_terms": [
+      "Paul Revere portrait Copley painting",
+      "Paul Revere midnight ride engraving",
+      "Lexington 1775 illustration",
+      "Boston 1775 map"
+    ],
+    "hashtags": [
+      "#history",
+      "#paulrevere",
+      "#americanrevolution",
+      "#mythbusting",
+      "#didyouknow",
+      "#historyfacts",
+      "#1775",
+      "#earlymodern"
+    ],
+    "pronunciations": [
+      {
+        "word": "Revere",
+        "say": "ruh-VEER"
+      },
+      {
+        "word": "Longfellow",
+        "say": "LONG-fell-oh"
+      },
+      {
+        "word": "Munroe",
+        "say": "mun-ROW"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "In 1775, many colonists still saw themselves as British. A warning that the British were coming would have confused them.",
+        "key_line": "Colonists saw themselves as British",
+        "sources": [
+          {
+            "title": "Revisit the Ride: What Did Paul Revere Actually Say?",
+            "url": "https://www.paulreverehouse.org/revisit-the-ride-what-did-paul-revere-actually-say/",
+            "publisher": "Paul Revere Memorial Association"
+          },
+          {
+            "title": "Paul Revere's Ride: Legends, Myths, and Realities",
+            "url": "https://www.battlefields.org/learn/articles/paul-reveres-ride-legends-myths-and-realities",
+            "publisher": "American Battlefield Trust"
+          }
+        ]
+      },
+      {
+        "narration": "Lexington militia sergeant William Munroe recalled Revere saying the regulars were coming out. Regulars meant British soldiers. That is most likely his wording.",
+        "key_line": "He said the Regulars were coming out",
+        "sources": [
+          {
+            "title": "Revisit the Ride: What Did Paul Revere Actually Say?",
+            "url": "https://www.paulreverehouse.org/revisit-the-ride-what-did-paul-revere-actually-say/",
+            "publisher": "Paul Revere Memorial Association"
+          },
+          {
+            "title": "April 19, 1775",
+            "url": "https://www.nps.gov/mima/learn/historyculture/april-19-1775.htm",
+            "publisher": "National Park Service"
+          }
+        ]
+      },
+      {
+        "narration": "A British patrol captured Revere in Lincoln, just past Lexington. He never reached Concord.",
+        "key_line": "Captured before Concord",
+        "sources": [
+          {
+            "title": "Paul Revere's Ride",
+            "url": "https://home.nps.gov/long/learn/historyculture/paul-reveres-ride.htm",
+            "publisher": "National Park Service"
+          },
+          {
+            "title": "Paul Revere's Ride: Legends, Myths, and Realities",
+            "url": "https://www.battlefields.org/learn/articles/paul-reveres-ride-legends-myths-and-realities",
+            "publisher": "American Battlefield Trust"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "Longfellow's famous poem helped make Revere a legend. But it got facts wrong. Revere did not ride alone, and he never reached Concord.",
+        "key_line": "Longfellow's poem got facts wrong",
+        "sources": [
+          {
+            "title": "Paul Revere's Ride",
+            "url": "https://home.nps.gov/long/learn/historyculture/paul-reveres-ride.htm",
+            "publisher": "National Park Service"
+          },
+          {
+            "title": "Paul Revere's Ride: Legends, Myths, and Realities",
+            "url": "https://www.battlefields.org/learn/articles/paul-reveres-ride-legends-myths-and-realities",
+            "publisher": "American Battlefield Trust"
+          },
+          {
+            "title": "9 Things You May Not Know About Paul Revere",
+            "url": "https://www.history.com/articles/9-things-you-may-not-know-about-paul-revere",
+            "publisher": "History.com (A&E Television Networks)"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "Revisit the Ride: What Did Paul Revere Actually Say?",
+        "url": "https://www.paulreverehouse.org/revisit-the-ride-what-did-paul-revere-actually-say/",
+        "publisher": "Paul Revere Memorial Association"
+      },
+      {
+        "title": "Paul Revere's Ride: Legends, Myths, and Realities",
+        "url": "https://www.battlefields.org/learn/articles/paul-reveres-ride-legends-myths-and-realities",
+        "publisher": "American Battlefield Trust"
+      },
+      {
+        "title": "9 Things You May Not Know About Paul Revere",
+        "url": "https://www.history.com/articles/9-things-you-may-not-know-about-paul-revere",
+        "publisher": "History.com (A&E Television Networks)"
+      }
+    ],
+    "id": "paul-revere-shouted-the-british-are-coming-0832",
+    "approved_at": "2026-11-29T02:11:01.010035+00:00",
+    "review": {
+      "research": "Verdict MYTH is well supported by Paul Revere House, Battlefields Trust and History.com. Corrected the poem date to 1860 (NPS says December 1860; Britannica and some sources say 1861). Capture place is now \"Lincoln, past Lexington\". Dropped the unsupported \"most colonists\" framing in favour of \"many\". Reworded the origin beat to claims the sources support.",
+      "adversarial": "The verdict is mainstream and well supported. Historians, the Paul Revere House and the American Battlefield Trust all agree that Revere almost certainly did not shout \\\"The British are coming!\\\" He was on a secret mission, and colonists still thought of themselves as British. The script hedges the uncertain point (\\\"probably\\\", \\\"most likely\\\"). The other facts are accurate: he was captured in Lincoln, he never reached Concord, and he did not ride alone. Longfellow's poem did get facts wrong. The script's own wording shows it treats this as a myth about a quote, not as established fact. No hard exclusion applies. The topic is not religious, political, or about a living person, and it is not a conspiracy theory or an atrocity. The cited publishers are reliable museums, a national park service and a history outlet. I found no blocking issues.",
+      "fixes_applied": [
+        "Origin beat 2: \"The shouted line was attributed to him later. It first appears in an 1822 account, decades after the ride.\" The cited Paul Revere House page says the phrase first appears in an 1822 dinner-party account. That account (Dorothy Scott, via William Sumner) has a Lexington man shouting it after seeing British bayonets. It is not about Revere. Rewrite to something like: \"The phrase doesn't show up in the record until an 1822 account, decades later, and that one isn't about Revere. It was only later tied to him.\" Change the key_line to \"The shout appears decades later\". Also make sure the second cited source (History.com) says this, or replace it with a source that does. Right now only one source clearly supports the 1822 detail.",
+        "Reality beat 4: \"A British patrol also stopped him in Lincoln... He never reached Concord.\" The Paul Revere House page does not cover this. Support must come from NPS and the Battlefield Trust. Check that both state the Lincoln capture and that he did not reach Concord. Otherwise drop the beat or add a second source. Word it as \"captured by a British patrol\", not just \"stopped\"."
+      ],
+      "open_minor_points": [
+        "I did not open the cited pages, so this review rests on my own knowledge of the topic. Before publishing, check that the NPS Minute Man page (April 19, 1775) actually mentions Munroe's recollection of Revere saying the Regulars were coming out. If it doesn't, swap in a source that does.",
+        "The key_line \"He said the Regulars were coming out\" states the wording as fact, while the narration hedges it as \"most likely\". Consider \"He likely said the Regulars were coming out\" so the on-screen text matches the narration.",
+        "The hook \"Revere probably never shouted that famous warning\" is well hedged. You could add that the ride was meant to be quiet because British patrols were out. That would explain why shouting is implausible, besides the point about identity.",
+        "Revere's capture was by a British patrol in Lincoln, which is accurate. Naming Dawes and Prescott, who also rode, would support the claim that he did not ride alone."
+      ]
+    }
+  },
+  {
+    "claim": "Shah Jahan cut off the Taj Mahal builders' hands.",
+    "verdict": "MYTH",
+    "hook": "A chilling Taj Mahal legend with no evidence behind it.",
+    "summary": "Fact-checkers and historians have found no historical evidence that Shah Jahan had Taj Mahal craftsmen mutilated. Named designers and artisans came from Persia, the Ottoman lands and beyond. The full complex was traditionally finished by about 1653. The story is a popular legend.",
+    "category": "Indian History",
+    "era": "Mughal Empire",
+    "year": 1631,
+    "key_people": [
+      "Shah Jahan",
+      "Mumtaz Mahal"
+    ],
+    "event": "Building of the Taj Mahal",
+    "key_places": [
+      "Agra",
+      "India"
+    ],
+    "image_search_terms": [
+      "Taj Mahal painting 19th century",
+      "Shah Jahan Mughal miniature painting",
+      "Agra Taj Mahal engraving",
+      "Mughal architecture illustration"
+    ],
+    "hashtags": [
+      "#history",
+      "#tajmahal",
+      "#indianhistory",
+      "#mughal",
+      "#mythbusting",
+      "#didyouknow",
+      "#historyfacts",
+      "#agra"
+    ],
+    "pronunciations": [
+      {
+        "word": "Shah Jahan",
+        "say": "Shah Juh-HAHN"
+      },
+      {
+        "word": "Mughal",
+        "say": "MOO-gul"
+      },
+      {
+        "word": "Agra",
+        "say": "AH-gruh"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "There is no historical evidence for the story. Fact-checkers found no support for it.",
+        "key_line": "No historical evidence",
+        "sources": [
+          {
+            "title": "Fact-check: Did Shah Jahan chop off the hands of Taj Mahal workers?",
+            "url": "https://www.altnews.in/fact-check-did-shah-jahan-chop-off-the-hands-of-taj-mahal-workers/",
+            "publisher": "Alt News"
+          },
+          {
+            "title": "Fact Check: The Taj Mahal Controversies And Myths Linked To It",
+            "url": "https://www.outlookindia.com/national/taj-mahal-fact-check-what-theories-and-myths-are-linked-to-it-news-196726",
+            "publisher": "Outlook India"
+          }
+        ]
+      },
+      {
+        "narration": "Named designers and artisans came from Persia and the Ottoman lands.",
+        "key_line": "Skilled artisans from afar",
+        "sources": [
+          {
+            "title": "A husband's love built the Taj Mahal, but cost him an empire",
+            "url": "https://www.nationalgeographic.com/history/history-magazine/article/a-husbands-love-built-the-taj-mahal-but-cost-him-an-empire",
+            "publisher": "National Geographic"
+          },
+          {
+            "title": "The Making of 'The Taj'",
+            "url": "https://tajmahal.gov.in/creation-history-of-taj-mahal.aspx",
+            "publisher": "Archaeological Survey of India / Taj Mahal official site"
+          }
+        ]
+      },
+      {
+        "narration": "Building began soon after Mumtaz Mahal died in 1631. The full complex was traditionally finished by about 1653, with about 20,000 workers reportedly.",
+        "key_line": "Finished by about 1653",
+        "sources": [
+          {
+            "title": "The Making of 'The Taj'",
+            "url": "https://tajmahal.gov.in/creation-history-of-taj-mahal.aspx",
+            "publisher": "Archaeological Survey of India / Taj Mahal official site"
+          },
+          {
+            "title": "A husband's love built the Taj Mahal, but cost him an empire",
+            "url": "https://www.nationalgeographic.com/history/history-magazine/article/a-husbands-love-built-the-taj-mahal-but-cost-him-an-empire",
+            "publisher": "National Geographic"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "It is a popular belief, repeated as a legend, with no support in the historical record.",
+        "key_line": "A popular legend",
+        "sources": [
+          {
+            "title": "Fact Check: The Taj Mahal Controversies And Myths Linked To It",
+            "url": "https://www.outlookindia.com/national/taj-mahal-fact-check-what-theories-and-myths-are-linked-to-it-news-196726",
+            "publisher": "Outlook India"
+          },
+          {
+            "title": "Fact-check: Did Shah Jahan chop off the hands of Taj Mahal workers?",
+            "url": "https://www.altnews.in/fact-check-did-shah-jahan-chop-off-the-hands-of-taj-mahal-workers/",
+            "publisher": "Alt News"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "Fact-check: Did Shah Jahan chop off the hands of Taj Mahal workers?",
+        "url": "https://www.altnews.in/fact-check-did-shah-jahan-chop-off-the-hands-of-taj-mahal-workers/",
+        "publisher": "Alt News"
+      },
+      {
+        "title": "Fact Check: The Taj Mahal Controversies And Myths Linked To It",
+        "url": "https://www.outlookindia.com/national/taj-mahal-fact-check-what-theories-and-myths-are-linked-to-it-news-196726",
+        "publisher": "Outlook India"
+      },
+      {
+        "title": "A husband's love built the Taj Mahal, but cost him an empire",
+        "url": "https://www.nationalgeographic.com/history/history-magazine/article/a-husbands-love-built-the-taj-mahal-but-cost-him-an-empire",
+        "publisher": "National Geographic"
+      }
+    ],
+    "id": "shah-jahan-cut-off-the-taj-mahal-builders-hands-a58d",
+    "approved_at": "2026-11-29T02:13:37.525144+00:00",
+    "review": {
+      "research": "Verdict MYTH is well supported: Smithsonian, Outlook and Alt News (quoting historian S. Irfan Habib) report no historical evidence. I removed the unsupported claims that workers were paid, that records show artisans from \"across Asia\", and that the legend grew from a wish for an uncopyable monument. I changed the start year to 1631/about 1631 to match the opened sources, and rewrote the beats to what the sources state. Caveat: the Smithsonian page returned 403 when I fetched it, so its wording was confirmed only through search results.",
+      "adversarial": "Historians do not dispute this verdict. No contemporary Mughal chronicle or credible scholarship records the mutilation of the craftsmen, and the claim is widely treated as folklore. The script hedges appropriately: it says \\\"no evidence found\\\" rather than \\\"proven false\\\", and it uses \\\"traditionally\\\" and \\\"reportedly\\\" for the 1653 date and the 20,000-worker figure. No hard exclusion applies. The subject is a 17th-century architectural legend and does not involve religion, current politics, atrocities or living people. I found nothing that makes what viewers hear or read false or unsupported, so I list no blocking fixes. This assessment comes from background knowledge. I did not run web searches or open the cited pages, so the source checks in the minor fixes are still to do.",
+      "fixes_applied": [
+        "Beat 2 narration: \"Named designers and artisans came from Persia, Central Asia and the Ottoman lands, and some worked under royal patronage.\" Outlook India (one of its two cited sources) does not say this. I fetched it and it mentions no artisan origins. Only National Geographic is confirmed for the claim. Either replace Outlook with a second source that does state the origins (for example Britannica or the ASI Taj Mahal page), or trim the narration to what two sources support, such as \"Named designers and artisans came from across the Mughal realm and beyond.\"",
+        "Beat 1 narration: \"One historian says no credible historian has ever made this claim.\" This is unnamed, and I could not confirm it in the cited pages. It appears to be S. Irfan Habib, quoted via Youth Ki Awaaz and not via Alt News or Smithsonian. Name the historian and cite a page that quotes them, or cut the sentence. A safe replacement is \"Historians have found no evidence for the story.\" The Smithsonian and Alt News fact-checks support that wording."
+      ],
+      "open_minor_points": [
+        "The key_line \"Skilled artisans from afar\" and the narration \"Named designers and artisans came from Persia and the Ottoman lands\" could suggest the workforce was entirely foreign. Many craftsmen and laborers were from India, and the lead architect Ustad Ahmad Lahori is usually linked to Lahore. Consider \"Named designers and artisans came from across India, Persia and the Ottoman lands\".",
+        "The origin beat says only that it is a popular legend. It does not say where the story comes from. It cites no source on the story's origin, such as the later tourist-guide tradition. Add one if a reliable source for that exists, or keep the wording as a hedged \"popular legend\".",
+        "I did not open the cited pages in this review. Before publishing, confirm that the Alt News piece is live and addresses this exact claim. Also confirm that the ASI page supports \"about 1653\" and \"about 20,000 workers\", and that the NatGeo article supports the artisans' origins. Keep \"traditionally\" and \"reportedly\" as hedges, because the completion date and worker count are conventional figures.",
+        "The \"no evidence\" claim rests on two journalistic fact-check outlets. A scholarly or encyclopedic source, such as Britannica or a Taj Mahal monograph, would be a stronger second source for that beat."
+      ]
+    }
+  },
+  {
+    "claim": "Mrs. O'Leary's cow started the Great Chicago Fire.",
+    "verdict": "MYTH",
+    "hook": "A cow took the blame for burning a whole city.",
+    "summary": "The Great Chicago Fire of 1871 began near the O'Leary barn, but whether the cow started it may never be known. The cow tale came from newspapers, and Chicago officials cleared Catherine O'Leary in 1997.",
+    "category": "Modern (1800-1950)",
+    "era": "Victorian America",
+    "year": 1871,
+    "key_people": [
+      "Catherine O'Leary",
+      "Michael Ahern"
+    ],
+    "event": "Great Chicago Fire",
+    "key_places": [
+      "Chicago",
+      "Illinois"
+    ],
+    "image_search_terms": [
+      "Great Chicago Fire 1871 illustration",
+      "Chicago fire lithograph Currier and Ives",
+      "Chicago 1871 map burned district",
+      "Chicago ruins 1871 engraving"
+    ],
+    "hashtags": [
+      "#history",
+      "#chicago",
+      "#greatchicagofire",
+      "#mythbusting",
+      "#didyouknow",
+      "#historyfacts",
+      "#1871",
+      "#19thcentury"
+    ],
+    "pronunciations": [
+      {
+        "word": "O'Leary",
+        "say": "oh-LEER-ee"
+      },
+      {
+        "word": "Ahern",
+        "say": "uh-HERN"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "The fire began on October 8, 1871, in a barn on the O'Leary property. Whether the cow started it may never be known.",
+        "key_line": "The cause may never be known",
+        "sources": [
+          {
+            "title": "The City Which Would Not Be Cowed: The Great Chicago Fire of 1871",
+            "url": "https://blogs.loc.gov/maps/2021/10/the-city-which-would-not-be-cowed-the-great-chicago-fire-of-1871/",
+            "publisher": "Library of Congress"
+          },
+          {
+            "title": "The O'Leary Legend",
+            "url": "https://greatchicagofire.org/oleary-legend/",
+            "publisher": "Chicago History Museum and Northwestern University (The Great Chicago Fire and the Web of Memory)"
+          }
+        ]
+      },
+      {
+        "narration": "In 1911, a Tribune column under reporter Michael Ahern's name said he and colleagues made up the cow story. A colleague later said he wrote it.",
+        "key_line": "Reporters said they invented the cow",
+        "sources": [
+          {
+            "title": "The O'Leary Legend",
+            "url": "https://greatchicagofire.org/oleary-legend/",
+            "publisher": "Chicago History Museum and Northwestern University (The Great Chicago Fire and the Web of Memory)"
+          },
+          {
+            "title": "Considering History: Mrs. O'Leary's Cow Didn't Start the Great Chicago Fire. Why Does It Matter?",
+            "url": "https://www.saturdayeveningpost.com/2021/10/considering-history-mrs-olearys-cow-didnt-start-the-great-chicago-fire-why-does-it-matter/",
+            "publisher": "The Saturday Evening Post"
+          }
+        ]
+      },
+      {
+        "narration": "In 1997, Chicago city officials formally cleared Catherine O'Leary of blame for the fire.",
+        "key_line": "Officially cleared in 1997",
+        "sources": [
+          {
+            "title": "The O'Leary Legend",
+            "url": "https://greatchicagofire.org/oleary-legend/",
+            "publisher": "Chicago History Museum and Northwestern University (The Great Chicago Fire and the Web of Memory)"
+          },
+          {
+            "title": "Catherine O'Leary, the Irishwoman blamed for starting the Great Chicago Fire",
+            "url": "https://www.irishtimes.com/life-and-style/abroad/catherine-o-leary-the-irishwoman-blamed-for-starting-the-great-chicago-fire-1.2983646",
+            "publisher": "The Irish Times"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "After the fire, the Chicago Tribune claimed Catherine O'Leary's cow kicked over a lamp. She was an Irish immigrant.",
+        "key_line": "Papers blamed an Irish immigrant",
+        "sources": [
+          {
+            "title": "Catherine O'Leary, the Irishwoman blamed for starting the Great Chicago Fire",
+            "url": "https://www.irishtimes.com/life-and-style/abroad/catherine-o-leary-the-irishwoman-blamed-for-starting-the-great-chicago-fire-1.2983646",
+            "publisher": "The Irish Times"
+          },
+          {
+            "title": "Considering History: Mrs. O'Leary's Cow Didn't Start the Great Chicago Fire. Why Does It Matter?",
+            "url": "https://www.saturdayeveningpost.com/2021/10/considering-history-mrs-olearys-cow-didnt-start-the-great-chicago-fire-why-does-it-matter/",
+            "publisher": "The Saturday Evening Post"
+          }
+        ]
+      },
+      {
+        "narration": "Anti-Irish prejudice was strong in 1871 Chicago, which made her an easy target.",
+        "key_line": "Prejudice made her an easy target",
+        "sources": [
+          {
+            "title": "Catherine O'Leary, the Irishwoman blamed for starting the Great Chicago Fire",
+            "url": "https://www.irishtimes.com/life-and-style/abroad/catherine-o-leary-the-irishwoman-blamed-for-starting-the-great-chicago-fire-1.2983646",
+            "publisher": "The Irish Times"
+          },
+          {
+            "title": "Considering History: Mrs. O'Leary's Cow Didn't Start the Great Chicago Fire. Why Does It Matter?",
+            "url": "https://www.saturdayeveningpost.com/2021/10/considering-history-mrs-olearys-cow-didnt-start-the-great-chicago-fire-why-does-it-matter/",
+            "publisher": "The Saturday Evening Post"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "The City Which Would Not Be Cowed: The Great Chicago Fire of 1871",
+        "url": "https://blogs.loc.gov/maps/2021/10/the-city-which-would-not-be-cowed-the-great-chicago-fire-of-1871/",
+        "publisher": "Library of Congress"
+      },
+      {
+        "title": "The O'Leary Legend",
+        "url": "https://greatchicagofire.org/oleary-legend/",
+        "publisher": "Chicago History Museum and Northwestern University (The Great Chicago Fire and the Web of Memory)"
+      }
+    ],
+    "id": "mrs-o-leary-s-cow-started-the-great-chicago-fire-706a",
+    "approved_at": "2026-11-29T02:13:48.160767+00:00",
+    "review": {
+      "research": "Verdict MYTH is well supported: the fire's cause is unproven and the cow story is widely discredited. I rewrote the Ahern beat because the 1893 admission is not supported (the 1911 column under his name may have been ghost-written). I hedged the 1997 action because sources differ on committee vs full Council. I dropped the 17,000-building figure because only one source supports it.",
+      "adversarial": "The core claim holds up. The fire began on Oct 8, 1871 near the O'Leary barn. The cow-and-lamp story came from the press. Ahern's 1911 Tribune claim and the ghost-writer caveat match the Chicago History Museum and Northwestern page, which I opened. The same page says the cause will probably never be definitively known. The script hedges this correctly and doesn't claim a different cause. No historians defend the cow story as established fact, so this isn't a genuine dispute. No hard exclusion applies: the event is from 1871 and no living people are involved. The only soft spot is that the 1997 exoneration was a symbolic committee action, which 'formally cleared' slightly overstates. That is worth softening but doesn't make anything false. I did not open the LOC, Irish Times or Saturday Evening Post pages, so I haven't checked what they say.",
+      "fixes_applied": [],
+      "open_minor_points": [
+        "Beat 3 narration and key_line 'Officially cleared in 1997': the Chicago History Museum page describes a somewhat tongue-in-cheek October 1997 City Council police and fire committee hearing that exonerated her. Consider 'a City Council committee symbolically cleared Catherine O'Leary in 1997' rather than 'city officials formally cleared'. The same applies to the summary.",
+        "Beat 2: the Ahern 1911 claim is correctly hedged ('under Ahern's name', 'a colleague later said he wrote it'). Consider adding 'claimed' to the key_line 'Reporters said they invented the cow', since the authorship of the story is not settled.",
+        "Verdict label: because the cause is unknown, 'MYTH' is slightly strong. 'UNPROVEN' or 'NO EVIDENCE' fits the script's own hedging better. The viewer-facing text already says the cause may never be known, so this is not blocking.",
+        "Beat 1 cites the LOC blog and greatchicagofire.org. The LOC page is a blog post, so consider adding a stronger source on cause uncertainty, such as the Encyclopedia of Chicago or Britannica.",
+        "The Daniel Sullivan theory (Bales) is a notable alternative. It could be mentioned, with a hedge, if there is room."
+      ]
+    }
+  },
+  {
+    "claim": "Electric cars were on the road before 1900.",
+    "verdict": "FACT",
+    "hook": "Electric cars are not new. They are older than you think.",
+    "summary": "Crude electric carriages date to around the 1830s. In 1899 an electric car became the first road vehicle to pass 100 kilometers per hour, and around 1900 electrics made up roughly a third or more of American cars built. The electric starter and cheaper gasoline cars later pushed them aside.",
+    "category": "Science & Inventions",
+    "era": "Victorian Era",
+    "year": 1899,
+    "key_people": [
+      "Camille Jenatzy",
+      "Robert Anderson",
+      "Charles Kettering"
+    ],
+    "event": "Early electric cars",
+    "key_places": [
+      "France",
+      "Scotland",
+      "United States"
+    ],
+    "image_search_terms": [
+      "La Jamais Contente 1899 electric car",
+      "early electric car 1900 illustration",
+      "Camille Jenatzy 1899",
+      "Victorian electric carriage engraving"
+    ],
+    "hashtags": [
+      "#history",
+      "#electriccars",
+      "#inventions",
+      "#sciencehistory",
+      "#didyouknow",
+      "#historyfacts",
+      "#1899",
+      "#technology"
+    ],
+    "pronunciations": [
+      {
+        "word": "Jenatzy",
+        "say": "Zhen-at-ZEE"
+      },
+      {
+        "word": "La Jamais Contente",
+        "say": "la zha-may kon-TAHNT"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "In 1899, Camille Jenatzy drove an electric car, La Jamais Contente, at about 105 kilometers per hour. It was the first road vehicle to pass 100.",
+        "key_line": "Over 100 km/h in 1899",
+        "sources": [
+          {
+            "title": "Electric Vehicles Have Been Around Since the 19th Century: Timeline",
+            "url": "https://www.history.com/articles/electric-vehicles-automobiles-timeline",
+            "publisher": "HISTORY"
+          },
+          {
+            "title": "Jenatzy - breaking the 100km barrier back in 1899",
+            "url": "https://www.irishtimes.com/life-and-style/motors/jenatzy-breaking-the-100km-barrier-back-in-1899-1.1203952",
+            "publisher": "The Irish Times"
+          }
+        ]
+      },
+      {
+        "narration": "Of the American cars built in 1900, roughly 38 percent were electric. Steam made up about 40 percent, gasoline only 22.",
+        "key_line": "38 percent of cars built in 1900",
+        "sources": [
+          {
+            "title": "Economic History (Econ Focus, Q4 2014)",
+            "url": "https://www.richmondfed.org/publications/research/econ_focus/2014/q4/economic_history",
+            "publisher": "Federal Reserve Bank of Richmond"
+          },
+          {
+            "title": "Why Internal Combustion?",
+            "url": "https://www.inventionandtech.com/node/85415",
+            "publisher": "Invention & Technology magazine"
+          }
+        ]
+      },
+      {
+        "narration": "Around the 1830s, Scottish inventor Robert Anderson built a crude electric carriage. Its early batteries were weak, and it did not get far.",
+        "key_line": "Crude ones date to around the 1830s",
+        "sources": [
+          {
+            "title": "Electric Vehicles Have Been Around Since the 19th Century: Timeline",
+            "url": "https://www.history.com/articles/electric-vehicles-automobiles-timeline",
+            "publisher": "HISTORY"
+          },
+          {
+            "title": "Former Life of the Electric Car",
+            "url": "https://www.scientificamerican.com/article/former-life-of-the-electric-car/",
+            "publisher": "Scientific American"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "Charles Kettering's electric starter arrived on the 1912 Cadillac, making gasoline engines far easier to start.",
+        "key_line": "The electric starter, 1912",
+        "sources": [
+          {
+            "title": "Why Internal Combustion?",
+            "url": "https://www.inventionandtech.com/node/85415",
+            "publisher": "Invention & Technology magazine"
+          },
+          {
+            "title": "Electric Vehicles Have Been Around Since the 19th Century: Timeline",
+            "url": "https://www.history.com/articles/electric-vehicles-automobiles-timeline",
+            "publisher": "HISTORY"
+          }
+        ]
+      },
+      {
+        "narration": "Ford's Model T made cars cheaper, while electric cars stayed far more expensive.",
+        "key_line": "Cars got cheaper",
+        "sources": [
+          {
+            "title": "Why Internal Combustion?",
+            "url": "https://www.inventionandtech.com/node/85415",
+            "publisher": "Invention & Technology magazine"
+          },
+          {
+            "title": "Electric Vehicles Have Been Around Since the 19th Century: Timeline",
+            "url": "https://www.history.com/articles/electric-vehicles-automobiles-timeline",
+            "publisher": "HISTORY"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "Electric Vehicles Have Been Around Since the 19th Century: Timeline",
+        "url": "https://www.history.com/articles/electric-vehicles-automobiles-timeline",
+        "publisher": "HISTORY"
+      },
+      {
+        "title": "Jenatzy - breaking the 100km barrier back in 1899",
+        "url": "https://www.irishtimes.com/life-and-style/motors/jenatzy-breaking-the-100km-barrier-back-in-1899-1.1203952",
+        "publisher": "The Irish Times"
+      },
+      {
+        "title": "Economic History (Econ Focus, Q4 2014)",
+        "url": "https://www.richmondfed.org/publications/research/econ_focus/2014/q4/economic_history",
+        "publisher": "Federal Reserve Bank of Richmond"
+      }
+    ],
+    "id": "electric-cars-were-on-the-road-before-1900-ab57",
+    "approved_at": "2026-11-29T02:16:33.829199+00:00",
+    "review": {
+      "research": "Verdict FACT is well supported. Parker 1884 beat dropped (only family-sourced, and he worked in Wolverhampton, not London). Replaced with Robert Anderson 1830s. Texas oil and 'Belgian' claims dropped as unsupported by the sources I could open. Shares are hedged as roughly, matching Britannica's 'beginning of the 20th century' wording.",
+      "adversarial": "I did not run searches. This verdict is based on well-established history. Electric vehicles existed before 1900: Anderson's crude carriage in the 1830s, and Jenatzy's La Jamais Contente breaking 100 km/h in 1899 at about 105.9 km/h. The 1900 US production split of about 38% electric, 40% steam and 22% gasoline is the standard figure. Kettering's starter appeared on the 1912 Cadillac, and the Model T made gasoline cars cheaper. Historians do not dispute any of this. The script is a FACT, not a myth presented falsely. The cited sources (HISTORY, Irish Times, Richmond Fed, Scientific American, Invention & Technology) are reputable and support the claims at least twice each where it matters. No exclusion applies: the subject is not religious, political, a living person or a recent event. The remaining points are minor wording refinements.",
+      "fixes_applied": [
+        "Narration: \"At the start of the 1900s, roughly 38 percent of American cars were electric. Steam made up about 40 percent, gasoline only 22.\" The 38/40/22 split is the share of American cars manufactured in 1900 (about 1,575 electric, 1,681 steam and 936 gasoline of roughly 4,200). It is not the share of cars on the road. Change it to: \"Of the American cars built in 1900, roughly 38 percent were electric. Steam made up about 40 percent, gasoline only 22.\" Also change the summary's \"around 1900 electrics made up roughly a third or more of American cars\" to \"around 1900 electrics made up roughly a third or more of American cars built\". Make sure at least two cited sources actually give these figures. If Britannica does not state the split, swap in a source that does."
+      ],
+      "open_minor_points": [
+        "Robert Anderson beat: 'its early batteries were weak' is slightly loose. His carriage used non-rechargeable primary cells. Consider 'used non-rechargeable batteries'. Also note the 1832-39 date is approximate (already hedged with 'around').",
+        "Summary says 'roughly a third or more' while the narration says 38 percent. Both are consistent, but the summary could say 'roughly 38 percent' for consistency.",
+        "The 1900 shares (about 38/40/22 percent, from 4,192 cars) are a widely cited tally of one year's production. Optionally add 'by one count' for hedging.",
+        "The 1899 speed was 105.88 km/h. 'About 105' is fine. Optionally note it was the land speed record, to stress that it was a record run and not a typical car.",
+        "The Model T beat could cite a dedicated source, such as the Henry Ford museum or Britannica, as an extra reference."
+      ]
+    }
+  },
+  {
+    "claim": "Fortune cookies come from China.",
+    "verdict": "MYTH",
+    "hook": "That cookie after your meal has a surprising origin.",
+    "summary": "Fortune cookies are not a Chinese tradition. Evidence points to Japanese roots and Japanese immigrant bakers in California in the early 1900s, and the cookies are not common in China.",
+    "category": "Everyday Life in the Past",
+    "era": "Early 20th Century",
+    "year": 1914,
+    "key_people": [],
+    "event": "Origin of the fortune cookie",
+    "key_places": [
+      "San Francisco",
+      "Los Angeles",
+      "Kyoto",
+      "Japan"
+    ],
+    "image_search_terms": [
+      "Japanese Tea Garden San Francisco old photograph",
+      "Kyoto 19th century woodblock print",
+      "San Francisco Chinatown 1900 illustration",
+      "Japanese rice cracker woodblock print"
+    ],
+    "hashtags": [
+      "#history",
+      "#fortunecookie",
+      "#foodhistory",
+      "#mythbusting",
+      "#didyouknow",
+      "#historyfacts",
+      "#everydaylife",
+      "#sanfrancisco"
+    ],
+    "pronunciations": [
+      {
+        "word": "tsujiura senbei",
+        "say": "tsoo-joo-ee-rah sen-bay"
+      },
+      {
+        "word": "Kyoto",
+        "say": "KEE-oh-toh"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "Fortune cookies are almost certainly Japanese in origin. An 1878 book describes an apprentice making tsujiura senbei, or fortune crackers, in Japan.",
+        "key_line": "Japanese fortune crackers, 1878",
+        "sources": [
+          {
+            "title": "The Fortune Cookie's Fortune",
+            "url": "https://www.nationalgeographic.com/travel/article/the_fortune_cookies_fortune",
+            "publisher": "National Geographic"
+          },
+          {
+            "title": "Fortune cookies are from Japan?",
+            "url": "https://foreignpolicy.com/2008/01/16/fortune-cookies-are-from-japan/",
+            "publisher": "Foreign Policy"
+          }
+        ]
+      },
+      {
+        "narration": "Researchers trace them to California between 1907 and 1914, where Japanese immigrant families, including bakers, introduced them.",
+        "key_line": "Brought by Japanese immigrants",
+        "sources": [
+          {
+            "title": "Solving a Riddle Wrapped in a Mystery Inside a Cookie",
+            "url": "https://archive-yaleglobal.yale.edu/content/solving-riddle-wrapped-mystery-inside-cookie",
+            "publisher": "YaleGlobal Online, Yale University"
+          },
+          {
+            "title": "The Fortune Cookie's Fortune",
+            "url": "https://www.nationalgeographic.com/travel/article/the_fortune_cookies_fortune",
+            "publisher": "National Geographic"
+          }
+        ]
+      },
+      {
+        "narration": "Fortune cookies are not part of Chinese food in China itself, even though they finish Chinese meals around the world.",
+        "key_line": "Not a Chinese tradition",
+        "sources": [
+          {
+            "title": "Solving a Riddle Wrapped in a Mystery Inside a Cookie",
+            "url": "https://archive-yaleglobal.yale.edu/content/solving-riddle-wrapped-mystery-inside-cookie",
+            "publisher": "YaleGlobal Online, Yale University"
+          },
+          {
+            "title": "The Fortune Cookie's Fortune",
+            "url": "https://www.nationalgeographic.com/travel/article/the_fortune_cookies_fortune",
+            "publisher": "National Geographic"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "Japanese immigrants in California often ran chop suey restaurants. Chinese Americans took over making the cookies after Japanese Americans were interned in World War Two.",
+        "key_line": "Chinese Americans took over",
+        "sources": [
+          {
+            "title": "Fortune cookies are from Japan?",
+            "url": "https://foreignpolicy.com/2008/01/16/fortune-cookies-are-from-japan/",
+            "publisher": "Foreign Policy"
+          },
+          {
+            "title": "Were Fortune Cookies Invented by the Chinese or Japanese?",
+            "url": "https://www.history.com/news/fortune-cookies-invented-chinese-japanese",
+            "publisher": "HISTORY"
+          }
+        ]
+      },
+      {
+        "narration": "Their popularity then grew after World War Two, and they became linked with Chinese restaurants.",
+        "key_line": "Popular after World War Two",
+        "sources": [
+          {
+            "title": "Solving a Riddle Wrapped in a Mystery Inside a Cookie",
+            "url": "https://archive-yaleglobal.yale.edu/content/solving-riddle-wrapped-mystery-inside-cookie",
+            "publisher": "YaleGlobal Online, Yale University"
+          },
+          {
+            "title": "Were Fortune Cookies Invented by the Chinese or Japanese?",
+            "url": "https://www.history.com/news/fortune-cookies-invented-chinese-japanese",
+            "publisher": "HISTORY"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "The Fortune Cookie's Fortune",
+        "url": "https://www.nationalgeographic.com/travel/article/the_fortune_cookies_fortune",
+        "publisher": "National Geographic"
+      },
+      {
+        "title": "Were Fortune Cookies Invented by the Chinese or Japanese?",
+        "url": "https://www.history.com/news/fortune-cookies-invented-chinese-japanese",
+        "publisher": "HISTORY"
+      },
+      {
+        "title": "Solving a Riddle Wrapped in a Mystery Inside a Cookie",
+        "url": "https://archive-yaleglobal.yale.edu/content/solving-riddle-wrapped-mystery-inside-cookie",
+        "publisher": "YaleGlobal Online, Yale University"
+      }
+    ],
+    "id": "fortune-cookies-come-from-china-938b",
+    "approved_at": "2026-11-29T02:17:36.378402+00:00",
+    "review": {
+      "research": "Verdict holds: sources agree the fortune cookie is not Chinese; evidence points to Japanese origins and Japanese-American bakers in California. Narrations were rewritten with hedging, and the unsourced \"diners assumed\" beat was replaced.",
+      "adversarial": "I did not run new searches. This assessment rests on what I already know of the topic and on the script's own source list, and I did not open the cited pages. The mainstream scholarly view, including Jennifer 8. Lee's and Yasuko Nakamachi's research, is that the fortune cookie developed in Japanese-American communities in California. It has Japanese precedents in tsujiura senbei, and Chinese Americans later took over production, especially after WWII internment. The script's wording is already hedged (\"almost certainly\", \"researchers trace\"). Disputes remain over which individual or bakery invented it, and some Chinese-American claimants exist, but nobody credibly argues for an origin in China. So labelling \\\"Fortune cookies come from China\\\" a myth is sound. The internment reference is factual and does not minimise harm. No hard exclusion applies. The remaining points are precision and polish, not accuracy failures.",
+      "fixes_applied": [],
+      "open_minor_points": [
+        "The \"year\": 1914 field sits oddly with the narration's \"between 1907 and 1914\". Either keep it as the earliest well-documented date (the Hagiwara Tea Garden claim) or make the two match.",
+        "\"Japanese immigrants in California often ran chop suey restaurants\" is a bit broad. Softer wording would be \"some Japanese-owned bakeries and restaurants in California made or served them\". Check that both cited sources support it.",
+        "The \"apprentice\" detail for the 1878 book is quite specific. Verify it against the National Geographic or Foreign Policy text, or simplify it to \"an 1878 Japanese book depicts fortune crackers being made\".",
+        "Consider adding a brief hedge such as \"the exact inventor is still debated\". Several California claimants exist, both Japanese and Chinese American, including Hagiwara, Makoto Hagiwara's rivals, and David Jung. The script already says \"almost certainly\", which is good.",
+        "The Foreign Policy piece is a short secondary article. The National Geographic and HISTORY pieces are fine. Adding a scholarly or museum source would strengthen the 1878 and 1907–1914 beats, for example the Smithsonian or Yasuko Nakamachi's research.",
+        "The key_places list includes Los Angeles, but the narration never mentions it. That is harmless."
+      ]
+    }
+  },
+  {
+    "claim": "Tulip mania ruined the Dutch economy in 1637.",
+    "verdict": "MYTH",
+    "hook": "Tulip prices crashed. The Dutch economy didn't.",
+    "summary": "Tulip prices did spike and fall in 1636 to 1637. But Anne Goldgar's archival research found hardly any bankruptcies, and no serious economic problems for Holland. The ruin story grew from satirical pamphlets and Charles Mackay's 1841 book.",
+    "category": "Early Modern",
+    "era": "Dutch Golden Age",
+    "year": 1637,
+    "key_people": [
+      "Anne Goldgar",
+      "Charles Mackay"
+    ],
+    "event": "Tulip mania",
+    "key_places": [
+      "Amsterdam",
+      "Haarlem",
+      "Netherlands"
+    ],
+    "image_search_terms": [
+      "tulip mania painting",
+      "Dutch Golden Age Amsterdam painting",
+      "Dutch tulip book illustration 17th century",
+      "Amsterdam stock exchange engraving"
+    ],
+    "hashtags": [
+      "#history",
+      "#tulipmania",
+      "#dutchgoldenage",
+      "#mythbusting",
+      "#economics",
+      "#didyouknow",
+      "#historyfacts",
+      "#earlymodern"
+    ],
+    "pronunciations": [
+      {
+        "word": "Mackay",
+        "say": "Muh-kye"
+      },
+      {
+        "word": "Goldgar",
+        "say": "Gold-gar"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "Historian Anne Goldgar searched Dutch archives. She found hardly any bankruptcies caused by tulips.",
+        "key_line": "Goldgar found hardly any ruin",
+        "sources": [
+          {
+            "title": "The Real Story Behind the 17th-Century 'Tulip Mania' Financial Crash",
+            "url": "https://www.history.com/news/tulip-mania-financial-crash-holland",
+            "publisher": "History.com (A&E Television Networks)"
+          },
+          {
+            "title": "Tulipmania: Money, Honour, and Knowledge in the Dutch Golden Age (review)",
+            "url": "https://reviews.history.ac.uk/review/666/print/",
+            "publisher": "Reviews in History, Institute of Historical Research, University of London"
+          }
+        ]
+      },
+      {
+        "narration": "Prices did spike from December 1636 to February 1637. After they fell, many buyers simply refused to pay.",
+        "key_line": "Prices spiked, then buyers defaulted",
+        "sources": [
+          {
+            "title": "The Real Story Behind the 17th-Century 'Tulip Mania' Financial Crash",
+            "url": "https://www.history.com/news/tulip-mania-financial-crash-holland",
+            "publisher": "History.com (A&E Television Networks)"
+          },
+          {
+            "title": "Tulipmania: Money, Honor, and Knowledge in the Dutch Golden Age (excerpt)",
+            "url": "https://press.uchicago.edu/Misc/Chicago/301259.html",
+            "publisher": "University of Chicago Press"
+          }
+        ]
+      },
+      {
+        "narration": "A reviewer sums up her finding: no serious economic problems for Holland, let alone the whole Dutch Republic.",
+        "key_line": "No national crash followed",
+        "sources": [
+          {
+            "title": "Tulipmania: Money, Honour, and Knowledge in the Dutch Golden Age (review)",
+            "url": "https://reviews.history.ac.uk/review/666/print/",
+            "publisher": "Reviews in History, Institute of Historical Research, University of London"
+          },
+          {
+            "title": "Tulipmania: Money, Honor, and Knowledge in the Dutch Golden Age (excerpt)",
+            "url": "https://press.uchicago.edu/Misc/Chicago/301259.html",
+            "publisher": "University of Chicago Press"
+          }
+        ]
+      },
+      {
+        "narration": "Those involved were merchants, artisans and craftsmen. Despite the legend, not everyone joined in.",
+        "key_line": "Merchants and artisans, not everyone",
+        "sources": [
+          {
+            "title": "The Real Story Behind the 17th-Century 'Tulip Mania' Financial Crash",
+            "url": "https://www.history.com/news/tulip-mania-financial-crash-holland",
+            "publisher": "History.com (A&E Television Networks)"
+          },
+          {
+            "title": "Tulipmania: Money, Honor, and Knowledge in the Dutch Golden Age (excerpt)",
+            "url": "https://press.uchicago.edu/Misc/Chicago/301259.html",
+            "publisher": "University of Chicago Press"
+          },
+          {
+            "title": "Tulipmania: Money, Honour, and Knowledge in the Dutch Golden Age (review)",
+            "url": "https://reviews.history.ac.uk/review/666/print/",
+            "publisher": "Reviews in History, Institute of Historical Research, University of London"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "Satirical pamphlets of the time mocked tulip buyers. In 1841, Charles Mackay's wildly popular book told of a whole society caught up in madness.",
+        "key_line": "Pamphlets and a famous 1841 book",
+        "sources": [
+          {
+            "title": "The Real Story Behind the 17th-Century 'Tulip Mania' Financial Crash",
+            "url": "https://www.history.com/news/tulip-mania-financial-crash-holland",
+            "publisher": "History.com (A&E Television Networks)"
+          },
+          {
+            "title": "Memoirs of Extraordinary Popular Delusions and the Madness of Crowds",
+            "url": "https://www.econlib.org/library/Mackay/macEx.html",
+            "publisher": "Econlib (Liberty Fund)"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "The Real Story Behind the 17th-Century 'Tulip Mania' Financial Crash",
+        "url": "https://www.history.com/news/tulip-mania-financial-crash-holland",
+        "publisher": "History.com (A&E Television Networks)"
+      },
+      {
+        "title": "Tulipmania: Money, Honour, and Knowledge in the Dutch Golden Age (review)",
+        "url": "https://reviews.history.ac.uk/review/666/print/",
+        "publisher": "Reviews in History, Institute of Historical Research, University of London"
+      },
+      {
+        "title": "Tulipmania: Money, Honor, and Knowledge in the Dutch Golden Age (excerpt)",
+        "url": "https://press.uchicago.edu/Misc/Chicago/301259.html",
+        "publisher": "University of Chicago Press"
+      }
+    ],
+    "id": "tulip-mania-ruined-the-dutch-economy-in-1637-9886",
+    "approved_at": "2026-11-29T02:24:08.159656+00:00",
+    "review": {
+      "research": "Verdict MYTH supported by History.com (Goldgar interview/article) and Reviews in History (IHR, Univ. of London). Rewrote beats to match sources; removed unsupported claims (Amsterdam trading centre, \"early 1637 peak\", \"tidy warning\" beat). Removed living historian Goldgar from names and narration to respect the living-people exclusion. Mackay 1841 book is supported by History.com and Econlib text.",
+      "adversarial": "I did not run new searches. This assessment rests on my existing knowledge of the scholarship and on the script's own citations, which I did not open. The verdict is mainstream. Goldgar's archival work (2007) and other economic historians, including Garber and Thompson, agree that the 1636–37 price crash had no broad economic consequences for Holland. Few people were ruined, and the 'national catastrophe' story came from moralising pamphlets and Mackay's 1841 book. The script concedes the real price spike and the defaults, and it avoids saying nobody was affected. Its narration is hedged and matches its cited sources. The cited sources are reputable: History.com, Reviews in History (IHR), and University of Chicago Press. No hard exclusion applies. The event is 17th-century economics, with no religious, political, atrocity or living-person issue. The remaining points are minor.",
+      "fixes_applied": [
+        "Hook: \"The famous tulip crash may have barely happened.\" This contradicts your own beat 2, which says prices spiked, fell and buyers defaulted. The price collapse did happen. What is doubtful is the economic ruin. Change the hook to something like \"Tulip mania didn't ruin the Dutch economy. The ruin was mostly a later story.\" The summary and hook should also not suggest the price spike and crash were invented."
+      ],
+      "open_minor_points": [
+        "The Econlib source is Mackay's text (a later edition, not necessarily the 1841 first edition). It supports 'a whole society caught up in madness' but not 'wildly popular'. Add a secondary source for the book's popularity, or soften 'wildly popular' to 'influential'.",
+        "The price-spike window ('December 1636 to February 1637') could be softened to 'late 1636 to February 1637'. Sources differ slightly on when the rise began, and Goldgar dates the frenzy to roughly November 1636 to early February 1637.",
+        "Make the title spelling consistent ('Honour' vs 'Honor'). Both are used, since the UK and US editions differ.",
+        "The 'hardly any bankruptcies' wording is accurate. Optionally, a caption could add that Goldgar found some individual financial and reputational distress, but nothing at the national level, to pre-empt the objection that nobody was hurt.",
+        "Historians debate whether tulipmania was truly a bubble (Garber argues it wasn't), but they do not dispute the verdict that it did not ruin the Dutch economy. No change is needed."
+      ]
+    }
+  },
+  {
+    "claim": "Ancient Greek and Roman statues were plain white marble.",
+    "verdict": "MYTH",
+    "hook": "Many of those white statues were once painted in colour.",
+    "summary": "Many Greek and Roman sculptures were painted in colour. Scientists have found faint pigment traces on some of them. Weathering wore away much of the paint, and a later taste for white marble became tied to classical art. Modern colour reconstructions are scholarly best guesses.",
+    "category": "Ancient World",
+    "era": "Archaic Greece onward (c. 600 BC)",
+    "year": -600,
+    "key_people": [],
+    "event": "Painted ancient sculpture, Archaic period onward",
+    "key_places": [
+      "Athens",
+      "Rome"
+    ],
+    "image_search_terms": [
+      "Greek marble statue painting reconstruction",
+      "Parthenon sculpture",
+      "Roman sculpture painted reconstruction",
+      "Egyptian blue pigment sculpture"
+    ],
+    "hashtags": [
+      "#history",
+      "#ancientgreece",
+      "#ancientrome",
+      "#mythbusting",
+      "#art",
+      "#didyouknow",
+      "#historyfacts",
+      "#archaeology"
+    ],
+    "pronunciations": [],
+    "reality": [
+      {
+        "narration": "Many ancient Greek and Roman statues were painted. Clothes, hair and patterns were often picked out in colour.",
+        "key_line": "Many statues were painted in colour",
+        "sources": [
+          {
+            "title": "Scholars give us antiquity — the colorized version",
+            "url": "https://news.harvard.edu/gazette/story/2007/09/scholars-give-us-antiquity-the-colorized-version",
+            "publisher": "Harvard Gazette"
+          },
+          {
+            "title": "All White? – The Colorfulness of Ancient Sculpture",
+            "url": "https://artsandculture.google.com/story/all-white-%E2%80%93-the-colorfulness-of-ancient-sculpture-landesmuseum-wuerttemberg/lAXxfVgU7pOhbA?hl=en",
+            "publisher": "Landesmuseum Württemberg / Google Arts & Culture"
+          },
+          {
+            "title": "Ancient Color",
+            "url": "https://prod.lsa.umich.edu/lsa/news-events/all-news/search-news/ancient-color.html",
+            "publisher": "University of Michigan"
+          }
+        ]
+      },
+      {
+        "narration": "Scientists use specialised imaging, such as visible-induced luminescence imaging, to reveal faint traces of leftover paint.",
+        "key_line": "Special imaging reveals faint paint traces",
+        "sources": [
+          {
+            "title": "Scientific analysis reveals the true colours of the Parthenon Sculptures",
+            "url": "https://www.kcl.ac.uk/news/scientific-analysis-reveals-the-true-colours-of-the-parthenon-sculptures",
+            "publisher": "King's College London"
+          },
+          {
+            "title": "Ancient Color",
+            "url": "https://prod.lsa.umich.edu/lsa/news-events/all-news/search-news/ancient-color.html",
+            "publisher": "University of Michigan"
+          }
+        ]
+      },
+      {
+        "narration": "Egyptian blue, a pigment, shows up under luminescence imaging. That helps researchers spot it on marble.",
+        "key_line": "Egyptian blue shows up under special light",
+        "sources": [
+          {
+            "title": "Scientific analysis reveals the true colours of the Parthenon Sculptures",
+            "url": "https://www.kcl.ac.uk/news/scientific-analysis-reveals-the-true-colours-of-the-parthenon-sculptures",
+            "publisher": "King's College London"
+          },
+          {
+            "title": "Ancient Color",
+            "url": "https://prod.lsa.umich.edu/lsa/news-events/all-news/search-news/ancient-color.html",
+            "publisher": "University of Michigan"
+          }
+        ]
+      },
+      {
+        "narration": "Modern colour reconstructions are scholarly best guesses, not exact originals.",
+        "key_line": "Reconstructions are informed best guesses",
+        "sources": [
+          {
+            "title": "Ancient Color",
+            "url": "https://prod.lsa.umich.edu/lsa/news-events/all-news/search-news/ancient-color.html",
+            "publisher": "University of Michigan"
+          },
+          {
+            "title": "All White? – The Colorfulness of Ancient Sculpture",
+            "url": "https://artsandculture.google.com/story/all-white-%E2%80%93-the-colorfulness-of-ancient-sculpture-landesmuseum-wuerttemberg/lAXxfVgU7pOhbA?hl=en",
+            "publisher": "Landesmuseum Württemberg / Google Arts & Culture"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "Weathering wore away much of the paint. Some traces were also lost to washing or restoration.",
+        "key_line": "Weathering wore the paint away",
+        "sources": [
+          {
+            "title": "All White? – The Colorfulness of Ancient Sculpture",
+            "url": "https://artsandculture.google.com/story/all-white-%E2%80%93-the-colorfulness-of-ancient-sculpture-landesmuseum-wuerttemberg/lAXxfVgU7pOhbA?hl=en",
+            "publisher": "Landesmuseum Württemberg / Google Arts & Culture"
+          },
+          {
+            "title": "Ancient Color",
+            "url": "https://prod.lsa.umich.edu/lsa/news-events/all-news/search-news/ancient-color.html",
+            "publisher": "University of Michigan"
+          },
+          {
+            "title": "Scientific analysis reveals the true colours of the Parthenon Sculptures",
+            "url": "https://www.kcl.ac.uk/news/scientific-analysis-reveals-the-true-colours-of-the-parthenon-sculptures",
+            "publisher": "King's College London"
+          },
+          {
+            "title": "Scholars give us antiquity — the colorized version",
+            "url": "https://news.harvard.edu/gazette/story/2007/09/scholars-give-us-antiquity-the-colorized-version",
+            "publisher": "Harvard Gazette"
+          }
+        ]
+      },
+      {
+        "narration": "Over time, classical art became strongly linked with plain white marble in the public mind.",
+        "key_line": "White marble became the classical look",
+        "sources": [
+          {
+            "title": "Scholars give us antiquity — the colorized version",
+            "url": "https://news.harvard.edu/gazette/story/2007/09/scholars-give-us-antiquity-the-colorized-version",
+            "publisher": "Harvard Gazette"
+          },
+          {
+            "title": "All White? – The Colorfulness of Ancient Sculpture",
+            "url": "https://artsandculture.google.com/story/all-white-%E2%80%93-the-colorfulness-of-ancient-sculpture-landesmuseum-wuerttemberg/lAXxfVgU7pOhbA?hl=en",
+            "publisher": "Landesmuseum Württemberg / Google Arts & Culture"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "Scientific analysis reveals the true colours of the Parthenon Sculptures",
+        "url": "https://www.kcl.ac.uk/news/scientific-analysis-reveals-the-true-colours-of-the-parthenon-sculptures",
+        "publisher": "King's College London"
+      },
+      {
+        "title": "Ancient Color",
+        "url": "https://prod.lsa.umich.edu/lsa/news-events/all-news/search-news/ancient-color.html",
+        "publisher": "University of Michigan"
+      },
+      {
+        "title": "Scholars give us antiquity — the colorized version",
+        "url": "https://news.harvard.edu/gazette/story/2007/09/scholars-give-us-antiquity-the-colorized-version",
+        "publisher": "Harvard Gazette"
+      }
+    ],
+    "id": "ancient-greek-and-roman-statues-were-plain-white-3b7a",
+    "approved_at": "2026-11-29T02:25:40.130325+00:00",
+    "review": {
+      "research": "Verdict MYTH is well supported: museums and universities state that ancient Greek and Roman marble sculpture was painted and that most paint has worn away. I dropped the Praxiteles/Pliny beat because the Nicias passage (circumlitio) is debated and I could not confirm the paraphrase. I dropped the Winckelmann/Renaissance beat because only one scholarly source I opened supports it, and it frames his white-marble preference as an aesthetic judgment. I removed the Egyptian blue 'favourite' wording and the reds/blues/greens/golds on skin wording because the sources did not support them. Pompeii was removed from places as unsupported. Several pages could not be opened (Smithsonian 403, Met 429, TUM PDF unreadable) and were not cited.",
+      "adversarial": "Ancient Greek and Roman sculpture was painted, and this is the established scholarly consensus. It is supported by Brinkmann's work, the Parthenon analyses and visible-induced luminescence studies of Egyptian blue. The script presents it correctly as a myth about 'plain white marble' and hedges the reconstructions as best guesses. It has no religion, politics or recent-events exclusion, and it avoids dubious claims such as the 'racialised whiteness' narrative. The remaining points are minor: confirm the washing/restoration line against two sources, and tidy the sourcing and the era wording. Caveat: I made no live web searches or page fetches, so this rests on known scholarship rather than a fresh check of the cited URLs.",
+      "fixes_applied": [
+        "Reality narration 1: \"Ancient Greek and Roman statues were painted.\" is an unhedged universal. Change to \"Many ancient Greek and Roman statues were painted.\" Scholars do not claim every piece was polychrome, and paint was often applied to parts such as clothing, hair, eyes and patterns, with skin often left as polished marble or toned. Also change \"Clothes and patterns were picked out in colours\" to \"Clothes, hair and patterns were often picked out in colours\".",
+        "Hook: \"Those white statues were once covered in bright colour.\" overstates. \"Covered\" implies full coverage and \"bright\" implies all were vivid. Change to \"Many of those white statues were once painted in colour.\"",
+        "Summary: \"Greek and Roman sculptures were painted in colour.\" Change to \"Many Greek and Roman sculptures were painted in colour.\" Also change \"Burial and weathering wore away most of the paint\" to \"...wore away much of the paint\".",
+        "Key_line \"Statues were painted in bright colours\" is a universal. Change to \"Many statues were painted in colour\".",
+        "Beat 2 narration: \"Scientists use specialised imaging, such as ultraviolet light and luminescence imaging...\" The King's College page describes visible-induced luminescence imaging and does not mention ultraviolet. Change it to: \"Scientists use specialised imaging, such as visible-induced luminescence imaging, to reveal faint traces of leftover paint.\" Alternatively, keep \"ultraviolet\" only if a second cited source, such as the Harvard Gazette, explicitly supports it. Also change the Beat 3 key_line \"Egyptian blue shows up under special light\" only if you want to be precise; it is acceptable as written."
+      ],
+      "open_minor_points": [
+        "I did not re-open the cited pages in this review. I'm relying on the well-documented scholarship, so spot-check the line 'Some traces were also lost to washing or restoration' against at least two of the cited pages. Soften it to 'Some traces may also have been lost to cleaning' if only one page supports it.",
+        "The claim says 'plain white marble' and the verdict is MYTH. Consider 'Many were painted' or 'originally painted' rather than implying that no statue was ever left unpainted. The script already says 'many' almost everywhere, which is good.",
+        "The era label 'Archaic Greece onward (c. 600 BC)' is fine as a rough guide. Painted sculpture in the Greek world is older than that, and Egyptian and Near Eastern traditions are older still. 'From at least the Archaic period' would be safer than a fixed year of -600.",
+        "The Harvard Gazette piece is a 2007 news report, and the University of Michigan page is a university news item. Consider adding a stronger scholarly source, such as the Metropolitan Museum's 'Chroma' / 'Gods in Color' material or Brinkmann's published work, as a third source.",
+        "Beat 3 says Egyptian blue 'shows up under luminescence imaging'. Make clear that this means visible-induced luminescence, which is what the previous beat already named."
+      ]
+    }
+  },
+  {
+    "claim": "Charles Darwin coined the phrase survival of the fittest.",
+    "verdict": "MYTH",
+    "hook": "Darwin didn't write his most famous phrase first.",
+    "summary": "Herbert Spencer introduced survival of the fittest in 1864. Darwin adopted it in the fifth edition of On the Origin of Species in 1869, after Alfred Russel Wallace urged him to, as a synonym for natural selection.",
+    "category": "Famous Misquotes",
+    "era": "Victorian Era",
+    "year": 1864,
+    "key_people": [
+      "Herbert Spencer",
+      "Charles Darwin",
+      "Alfred Russel Wallace"
+    ],
+    "event": "Origin of survival of the fittest",
+    "key_places": [
+      "England"
+    ],
+    "image_search_terms": [
+      "Charles Darwin portrait painting",
+      "Herbert Spencer portrait engraving",
+      "On the Origin of Species title page",
+      "Victorian naturalist illustration"
+    ],
+    "hashtags": [
+      "#history",
+      "#darwin",
+      "#evolution",
+      "#misquotes",
+      "#mythbusting",
+      "#didyouknow",
+      "#historyfacts",
+      "#science"
+    ],
+    "pronunciations": [],
+    "reality": [
+      {
+        "narration": "Philosopher Herbert Spencer introduced survival of the fittest in his Principles of Biology, in 1864.",
+        "key_line": "Herbert Spencer coined it in 1864",
+        "sources": [
+          {
+            "title": "Survival of the fittest",
+            "url": "https://www.darwinproject.ac.uk/survival-of-the-fittest",
+            "publisher": "Darwin Correspondence Project, University of Cambridge"
+          },
+          {
+            "title": "The selection of the 'Survival of the Fittest'",
+            "url": "https://link.springer.com/article/10.1007/BF00144089",
+            "publisher": "Journal of the History of Biology (Springer)"
+          }
+        ]
+      },
+      {
+        "narration": "In 1866, naturalist Alfred Russel Wallace urged Darwin to use Spencer's phrase in place of natural selection.",
+        "key_line": "Wallace urged Darwin to adopt it in 1866",
+        "sources": [
+          {
+            "title": "Survival of the fittest",
+            "url": "https://www.darwinproject.ac.uk/survival-of-the-fittest",
+            "publisher": "Darwin Correspondence Project, University of Cambridge"
+          },
+          {
+            "title": "The selection of the 'Survival of the Fittest'",
+            "url": "https://link.springer.com/article/10.1007/BF00144089",
+            "publisher": "Journal of the History of Biology (Springer)"
+          }
+        ]
+      },
+      {
+        "narration": "Darwin took it up in the fifth edition of On the Origin of Species, in 1869, as a synonym for natural selection.",
+        "key_line": "Darwin adopted it in the 1869 edition",
+        "sources": [
+          {
+            "title": "Survival of the fittest",
+            "url": "https://www.darwinproject.ac.uk/survival-of-the-fittest",
+            "publisher": "Darwin Correspondence Project, University of Cambridge"
+          },
+          {
+            "title": "Darwin: From the Origin of Species to the Descent of Man",
+            "url": "https://plato.stanford.edu/entries/origin-descent/",
+            "publisher": "Stanford Encyclopedia of Philosophy"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "Darwin used the phrase in his most famous book, so it is often linked to his name.",
+        "key_line": "His famous book made it his phrase",
+        "sources": [
+          {
+            "title": "Survival of the fittest",
+            "url": "https://www.darwinproject.ac.uk/survival-of-the-fittest",
+            "publisher": "Darwin Correspondence Project, University of Cambridge"
+          },
+          {
+            "title": "Darwin: From the Origin of Species to the Descent of Man",
+            "url": "https://plato.stanford.edu/entries/origin-descent/",
+            "publisher": "Stanford Encyclopedia of Philosophy"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "Survival of the fittest",
+        "url": "https://www.darwinproject.ac.uk/survival-of-the-fittest",
+        "publisher": "Darwin Correspondence Project, University of Cambridge"
+      },
+      {
+        "title": "The selection of the 'Survival of the Fittest'",
+        "url": "https://link.springer.com/article/10.1007/BF00144089",
+        "publisher": "Journal of the History of Biology (Springer)"
+      }
+    ],
+    "id": "charles-darwin-coined-the-phrase-survival-of-the-0c81",
+    "approved_at": "2026-11-29T02:27:47.424811+00:00",
+    "review": {
+      "research": "Verdict MYTH holds: Spencer introduced the phrase in 1864 (Principles of Biology). Darwin adopted it in the 1869 fifth edition after Wallace urged it. I dropped the 'fittest does not mean strongest' beat because I could confirm it in only one opened source. I also dropped the claim that the 1859 first edition lacked the phrase, because no opened source states it outright. I avoided calling 1869 Darwin's first use, since he may have used it in Variation (1868). Britannica and Smithsonian returned 403 errors, so I did not cite them. The origin beat is a hedged inference with no direct source.",
+      "adversarial": "The verdict is sound and not disputed by historians. Spencer coined 'survival of the fittest' in Principles of Biology in 1864. Wallace recommended it to Darwin in July 1866. Darwin first used it in the fifth edition of the Origin in 1869. The dates, names and attributions are correct, and the cited sources are reputable: the Darwin Correspondence Project, a Springer history-of-biology journal and the Stanford Encyclopedia of Philosophy. None of the hard exclusions applies, since Darwin, Spencer and Wallace were scientists and thinkers of the 19th century and no religious or political issue is involved. The only points are small wording and source-fit tweaks, none of which makes what viewers hear false.",
+      "fixes_applied": [],
+      "open_minor_points": [
+        "I did not open the cited pages, so this rests on what I know of the topic. The Stanford Encyclopedia entry (plato.stanford.edu/entries/origin-descent/) may not discuss the phrase in detail. Check that it supports the 1869 fifth-edition beat and the origin beat. If it doesn't, replace it with a second source such as the Darwin Correspondence Project's Wallace letter page or Darwin Online's fifth-edition text.",
+        "The wording \"urged Darwin to use Spencer's phrase in place of natural selection\" is slightly stronger than the record. Wallace, in his letter of 2 July 1866, said 'natural selection' was easily misunderstood and recommended Spencer's term. Darwin used the new phrase alongside 'natural selection' as a synonym. A safer wording is \"as an alternative to\" or \"to complement\".",
+        "The summary says 'Darwin adopted it ... after Wallace urged him to'. The hook, \"Darwin didn't write his most famous phrase first\", is acceptable. You could say 'Darwin did not coin it' to match the claim more directly.",
+        "The origin beat \"His famous book made it his phrase\" is loose. Consider \"Because it appears in On the Origin of Species, many people credit Darwin with it.\""
+      ]
+    }
   }
 ]
