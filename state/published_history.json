@@ -551,5 +551,24 @@
     "container_id": "17991509945899023",
     "media_id": "17878808244637744",
     "published_at": "2026-12-01T23:11:05.263378+00:00"
+  },
+  {
+    "run_key": "2026-12-01-4",
+    "date_ist": "2026-12-01",
+    "slot": 4,
+    "myth_id": "pirates-made-their-prisoners-walk-the-plank-0d94",
+    "claim": "Pirates made their prisoners walk the plank.",
+    "event": "The walking the plank legend",
+    "key_people": [
+      "Robert Louis Stevenson"
+    ],
+    "category": "Early Modern",
+    "verdict": "MYTH",
+    "caption_head": "Real pirates almost never did this. So who invented it?\n\nHis",
+    "voice_engine": "edge-tts",
+    "render_seconds": 60.4,
+    "duration_seconds": 53.6,
+    "status": "pending",
+    "container_id": "17991510899899023"
   }
 ]
