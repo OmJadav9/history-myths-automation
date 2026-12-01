@@ -509,5 +509,26 @@
     "container_id": "17991150260899023",
     "media_id": "18189855388419519",
     "published_at": "2026-11-30T13:31:35.763835+00:00"
+  },
+  {
+    "run_key": "2026-11-30-4",
+    "date_ist": "2026-11-30",
+    "slot": 4,
+    "myth_id": "electric-cars-were-on-the-road-before-1900-ab57",
+    "claim": "Electric cars were on the road before 1900.",
+    "event": "Early electric cars",
+    "key_people": [
+      "Camille Jenatzy",
+      "Robert Anderson",
+      "Charles Kettering"
+    ],
+    "category": "Science & Inventions",
+    "verdict": "FACT",
+    "caption_head": "Electric cars are not new. They are older than you think.\n\nC",
+    "voice_engine": "edge-tts",
+    "render_seconds": 83.6,
+    "duration_seconds": 68.2,
+    "status": "pending",
+    "container_id": "17991316013899023"
   }
 ]
