@@ -532,5 +532,22 @@
     "container_id": "17991316013899023",
     "media_id": "18137283157765888",
     "published_at": "2026-12-01T04:16:25.273484+00:00"
+  },
+  {
+    "run_key": "2026-12-01-2",
+    "date_ist": "2026-12-01",
+    "slot": 2,
+    "myth_id": "people-in-the-middle-ages-died-at-around-thirty-6736",
+    "claim": "People in the Middle Ages died at around thirty.",
+    "event": "Medieval life expectancy",
+    "key_people": [],
+    "category": "Medieval",
+    "verdict": "MYTH",
+    "caption_head": "Medieval adults often lived far longer than you think.\n\nThe ",
+    "voice_engine": "piper",
+    "render_seconds": 54.2,
+    "duration_seconds": 42.6,
+    "status": "pending",
+    "container_id": "17991509945899023"
   }
 ]
