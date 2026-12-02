@@ -572,5 +572,26 @@
     "container_id": "17991510899899023",
     "media_id": "18168593512531568",
     "published_at": "2026-12-01T23:14:45.097383+00:00"
+  },
+  {
+    "run_key": "2026-12-02-2",
+    "date_ist": "2026-12-02",
+    "slot": 2,
+    "myth_id": "the-library-of-alexandria-was-destroyed-in-one-g-9436",
+    "claim": "The Library of Alexandria was destroyed in one great fire.",
+    "event": "Decline of the Library of Alexandria",
+    "key_people": [
+      "Julius Caesar",
+      "Ptolemy VIII",
+      "Plutarch"
+    ],
+    "category": "Ancient World",
+    "verdict": "MYTH",
+    "caption_head": "The lost library didn't burn in a single night.\n\nMany histor",
+    "voice_engine": "piper",
+    "render_seconds": 70.8,
+    "duration_seconds": 47.5,
+    "status": "pending",
+    "container_id": "17991734120899023"
   }
 ]
