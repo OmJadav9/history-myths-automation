@@ -614,5 +614,25 @@
     "container_id": "17991735176899023",
     "media_id": "18128302363923606",
     "published_at": "2026-12-02T18:21:50.263766+00:00"
+  },
+  {
+    "run_key": "2026-12-03-2",
+    "date_ist": "2026-12-03",
+    "slot": 2,
+    "myth_id": "an-olympic-marathoner-once-rode-in-a-car-and-was-4d68",
+    "claim": "An Olympic marathoner once rode in a car and was cheered as the winner.",
+    "event": "1904 Olympic marathon",
+    "key_people": [
+      "Fred Lorz",
+      "Thomas Hicks"
+    ],
+    "category": "Modern (1800-1950)",
+    "verdict": "FACT",
+    "caption_head": "He took a car ride mid-race and nearly got the gold.\n\nAt the",
+    "voice_engine": "edge-tts",
+    "render_seconds": 96.5,
+    "duration_seconds": 55.0,
+    "status": "pending",
+    "container_id": "17992018430899023"
   }
 ]
