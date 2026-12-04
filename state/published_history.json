@@ -680,5 +680,25 @@
     "container_id": "17992160915899023",
     "media_id": "17882212782562231",
     "published_at": "2026-12-04T10:18:03.228942+00:00"
+  },
+  {
+    "run_key": "2026-12-04-4",
+    "date_ist": "2026-12-04",
+    "slot": 4,
+    "myth_id": "nero-fiddled-while-rome-burned-c5df",
+    "claim": "Nero fiddled while Rome burned.",
+    "event": "Great Fire of Rome",
+    "key_people": [
+      "Nero",
+      "Tacitus"
+    ],
+    "category": "Ancient World",
+    "verdict": "MYTH",
+    "caption_head": "Nero and the fiddle: one problem with that picture.\n\nFiddles",
+    "voice_engine": "edge-tts",
+    "render_seconds": 64.9,
+    "duration_seconds": 54.3,
+    "status": "pending",
+    "container_id": "17992278128899023"
   }
 ]
