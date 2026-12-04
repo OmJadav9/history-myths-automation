@@ -659,5 +659,24 @@
     "container_id": "17992019039899023",
     "media_id": "17892409530688582",
     "published_at": "2026-12-03T20:06:24.111995+00:00"
+  },
+  {
+    "run_key": "2026-12-04-2",
+    "date_ist": "2026-12-04",
+    "slot": 2,
+    "myth_id": "medieval-torturers-used-the-iron-maiden-2352",
+    "claim": "Medieval torturers used the iron maiden.",
+    "event": "The iron maiden legend",
+    "key_people": [
+      "Johann Philipp Siebenkees"
+    ],
+    "category": "Medieval",
+    "verdict": "MYTH",
+    "caption_head": "This famous torture device was never medieval.\n\nThere is no ",
+    "voice_engine": "edge-tts",
+    "render_seconds": 67.1,
+    "duration_seconds": 57.4,
+    "status": "pending",
+    "container_id": "17992160915899023"
   }
 ]
