@@ -702,5 +702,26 @@
     "container_id": "17992278128899023",
     "media_id": "18102695339387711",
     "published_at": "2026-12-04T19:31:14.976426+00:00"
+  },
+  {
+    "run_key": "2026-12-05-2",
+    "date_ist": "2026-12-05",
+    "slot": 2,
+    "myth_id": "paul-revere-shouted-the-british-are-coming-0832",
+    "claim": "Paul Revere shouted, \"The British are coming!\"",
+    "event": "Midnight ride of Paul Revere",
+    "key_people": [
+      "Paul Revere",
+      "William Munroe",
+      "Henry Wadsworth Longfellow"
+    ],
+    "category": "Early Modern",
+    "verdict": "MYTH",
+    "caption_head": "Revere probably never shouted that famous warning.\n\nMany col",
+    "voice_engine": "edge-tts",
+    "render_seconds": 63.5,
+    "duration_seconds": 55.6,
+    "status": "pending",
+    "container_id": "17992412213899023"
   }
 ]
