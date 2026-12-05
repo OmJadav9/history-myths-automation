@@ -725,5 +725,22 @@
     "container_id": "17992412213899023",
     "media_id": "18022546079740166",
     "published_at": "2026-12-05T10:40:54.959919+00:00"
+  },
+  {
+    "run_key": "2026-12-05-4",
+    "date_ist": "2026-12-05",
+    "slot": 4,
+    "myth_id": "ancient-greek-and-roman-statues-were-plain-white-3b7a",
+    "claim": "Ancient Greek and Roman statues were plain white marble.",
+    "event": "Painted ancient sculpture, Archaic period onward",
+    "key_people": [],
+    "category": "Ancient World",
+    "verdict": "MYTH",
+    "caption_head": "Many of those white statues were once painted in colour.\n\nMa",
+    "voice_engine": "edge-tts",
+    "render_seconds": 74.5,
+    "duration_seconds": 62.4,
+    "status": "pending",
+    "container_id": "17992531256899023"
   }
 ]
