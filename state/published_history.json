@@ -744,5 +744,22 @@
     "container_id": "17992531256899023",
     "media_id": "18022786622976567",
     "published_at": "2026-12-05T19:01:54.407464+00:00"
+  },
+  {
+    "run_key": "2026-12-06-2",
+    "date_ist": "2026-12-06",
+    "slot": 2,
+    "myth_id": "a-private-trading-company-once-had-an-army-of-ne-a742",
+    "claim": "A private trading company once had an army of nearly 200,000 soldiers.",
+    "event": "The East India Company's army",
+    "key_people": [],
+    "category": "Indian History",
+    "verdict": "FACT",
+    "caption_head": "A trading company's private army, about twice Britain's.\n\nBy",
+    "voice_engine": "edge-tts",
+    "render_seconds": 67.7,
+    "duration_seconds": 70.2,
+    "status": "pending",
+    "container_id": "17992663094899023"
   }
 ]
