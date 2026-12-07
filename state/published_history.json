@@ -809,5 +809,24 @@
     "container_id": "17992922780899023",
     "media_id": "17921160588516399",
     "published_at": "2026-12-07T08:03:17.296631+00:00"
+  },
+  {
+    "run_key": "2026-12-07-4",
+    "date_ist": "2026-12-07",
+    "slot": 4,
+    "myth_id": "the-1938-war-of-the-worlds-radio-show-caused-mas-f2ac",
+    "claim": "The 1938 War of the Worlds radio show caused mass panic across America.",
+    "event": "War of the Worlds broadcast",
+    "key_people": [
+      "Orson Welles"
+    ],
+    "category": "Modern (1800-1950)",
+    "verdict": "MYTH",
+    "caption_head": "The night Martians supposedly terrified a nation.\n\nOrson Wel",
+    "voice_engine": "edge-tts",
+    "render_seconds": 86.7,
+    "duration_seconds": 55.7,
+    "status": "pending",
+    "container_id": "17993084231899023"
   }
 ]
