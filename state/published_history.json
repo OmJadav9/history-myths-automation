@@ -785,5 +785,27 @@
     "container_id": "17992790780899023",
     "media_id": "18146481979617114",
     "published_at": "2026-12-06T17:54:38.534978+00:00"
+  },
+  {
+    "run_key": "2026-12-07-2",
+    "date_ist": "2026-12-07",
+    "slot": 2,
+    "myth_id": "galileo-proved-all-objects-fall-alike-by-droppin-6297",
+    "claim": "Galileo proved all objects fall alike by dropping weights from the Tower of Pisa.",
+    "event": "Galileo's falling bodies",
+    "key_people": [
+      "Galileo Galilei",
+      "Vincenzo Viviani",
+      "Simon Stevin",
+      "Jan Cornets de Groot"
+    ],
+    "category": "Science & Inventions",
+    "verdict": "MYTH",
+    "caption_head": "The Leaning Tower experiment probably never happened.\n\nGalil",
+    "voice_engine": "edge-tts",
+    "render_seconds": 98.0,
+    "duration_seconds": 63.5,
+    "status": "pending",
+    "container_id": "17992922780899023"
   }
 ]
