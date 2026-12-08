@@ -830,5 +830,24 @@
     "container_id": "17993084231899023",
     "media_id": "18173889244483189",
     "published_at": "2026-12-07T21:53:24.716305+00:00"
+  },
+  {
+    "run_key": "2026-12-08-2",
+    "date_ist": "2026-12-08",
+    "slot": 2,
+    "myth_id": "einstein-failed-math-at-school-7323",
+    "claim": "Einstein failed math at school.",
+    "event": "Einstein's school years",
+    "key_people": [
+      "Albert Einstein"
+    ],
+    "category": "Science & Inventions",
+    "verdict": "MYTH",
+    "caption_head": "The genius who supposedly flunked math\n\nEinstein said he had",
+    "voice_engine": "edge-tts",
+    "render_seconds": 55.4,
+    "duration_seconds": 56.1,
+    "status": "pending",
+    "container_id": "17993173457899023"
   }
 ]
