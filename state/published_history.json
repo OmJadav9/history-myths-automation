@@ -913,5 +913,22 @@
     "container_id": "17993609357899023",
     "media_id": "17999701764058470",
     "published_at": "2026-12-09T19:02:05.319736+00:00"
+  },
+  {
+    "run_key": "2026-12-10-2",
+    "date_ist": "2026-12-10",
+    "slot": 2,
+    "myth_id": "knights-were-so-weighed-down-by-armor-that-crane-ee1c",
+    "claim": "Knights were so weighed down by armor that cranes lifted them onto horses.",
+    "event": "Medieval plate armor",
+    "key_people": [],
+    "category": "Medieval",
+    "verdict": "MYTH",
+    "caption_head": "Were knights really hoisted onto their horses?\n\nMedieval arm",
+    "voice_engine": "edge-tts",
+    "render_seconds": 64.6,
+    "duration_seconds": 57.8,
+    "status": "pending",
+    "container_id": "17993765597899023"
   }
 ]
