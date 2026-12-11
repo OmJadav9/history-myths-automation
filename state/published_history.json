@@ -970,5 +970,24 @@
     "container_id": "17994232637899023",
     "media_id": "18027877226715275",
     "published_at": "2026-12-11T18:06:00.886802+00:00"
+  },
+  {
+    "run_key": "2026-12-11-4",
+    "date_ist": "2026-12-11",
+    "slot": 4,
+    "myth_id": "a-volcano-in-indonesia-once-chilled-summer-in-eu-fe3d",
+    "claim": "A volcano in Indonesia once chilled summer in Europe and America.",
+    "event": "Eruption of Mount Tambora",
+    "key_people": [
+      "Mary Shelley"
+    ],
+    "category": "Modern (1800-1950)",
+    "verdict": "FACT",
+    "caption_head": "One volcano helped cause a summer with June snow.\n\nMount Tam",
+    "voice_engine": "edge-tts",
+    "render_seconds": 62.9,
+    "duration_seconds": 59.3,
+    "status": "pending",
+    "container_id": "17994234380899023"
   }
 ]
