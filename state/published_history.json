@@ -966,7 +966,9 @@
     "voice_engine": "piper",
     "render_seconds": 56.3,
     "duration_seconds": 53.5,
-    "status": "pending",
-    "container_id": "17994232637899023"
+    "status": "published",
+    "container_id": "17994232637899023",
+    "media_id": "18027877226715275",
+    "published_at": "2026-12-11T18:06:00.886802+00:00"
   }
 ]
