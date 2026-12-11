@@ -932,5 +932,22 @@
     "container_id": "17993765597899023",
     "media_id": "17942014500404163",
     "published_at": "2026-12-10T08:19:59.114946+00:00"
+  },
+  {
+    "run_key": "2026-12-10-4",
+    "date_ist": "2026-12-10",
+    "slot": 4,
+    "myth_id": "the-great-fire-of-london-in-1666-ended-the-great-c7e6",
+    "claim": "The Great Fire of London in 1666 ended the Great Plague.",
+    "event": "Great Fire of London",
+    "key_people": [],
+    "category": "Early Modern",
+    "verdict": "MYTH",
+    "caption_head": "Did the flames burn the plague away?\n\nLondon's plague deaths",
+    "voice_engine": "edge-tts",
+    "render_seconds": 64.9,
+    "duration_seconds": 54.9,
+    "status": "pending",
+    "container_id": "17994011792899023"
   }
 ]
