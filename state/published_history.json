@@ -951,5 +951,22 @@
     "container_id": "17994011792899023",
     "media_id": "18135533155801734",
     "published_at": "2026-12-11T02:04:44.810377+00:00"
+  },
+  {
+    "run_key": "2026-12-11-2",
+    "date_ist": "2026-12-11",
+    "slot": 2,
+    "myth_id": "people-in-georgian-britain-rented-pineapples-to-cf4d",
+    "claim": "People in Georgian Britain rented pineapples to show off at parties.",
+    "event": "Pineapples as status symbols",
+    "key_people": [],
+    "category": "Everyday Life in the Past",
+    "verdict": "FACT",
+    "caption_head": "Once, you could rent a pineapple for the night.\n\nIn eighteen",
+    "voice_engine": "piper",
+    "render_seconds": 56.3,
+    "duration_seconds": 53.5,
+    "status": "pending",
+    "container_id": "17994232637899023"
   }
 ]
