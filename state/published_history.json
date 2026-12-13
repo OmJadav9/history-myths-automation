@@ -1078,5 +1078,25 @@
     "container_id": "17994797945899023",
     "media_id": "18173784649466755",
     "published_at": "2026-12-13T15:04:55.596622+00:00"
+  },
+  {
+    "run_key": "2026-12-13-2",
+    "date_ist": "2026-12-13",
+    "slot": 2,
+    "myth_id": "the-pilgrims-landed-in-america-by-stepping-onto-e2d8",
+    "claim": "The Pilgrims landed in America by stepping onto Plymouth Rock.",
+    "event": "The Plymouth Rock legend",
+    "key_people": [
+      "William Bradford",
+      "Thomas Faunce"
+    ],
+    "category": "Early Modern",
+    "verdict": "MYTH",
+    "caption_head": "The famous rock appears in no 1620 account.\n\nNo Pilgrim acco",
+    "voice_engine": "piper",
+    "render_seconds": 52.4,
+    "duration_seconds": 55.8,
+    "status": "pending",
+    "container_id": "17994799433899023"
   }
 ]
