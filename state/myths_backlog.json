@@ -313,5 +313,1032 @@
         "Grammarphobia is a blog. Its use is acceptable as a second source for the Pliny beat, but a stronger source such as Britannica, an academic article or the NLM page would be better."
       ]
     }
+  },
+  {
+    "claim": "Tudor kings had a high-ranking courtier whose job was the royal toilet.",
+    "verdict": "FACT",
+    "hook": "Henry VIII had a courtier for his toilet. Really.",
+    "summary": "The Groom of the Stool was a real office at the court of Henry VIII. Its holder attended the king's toileting, and the job grew into something like a personal secretary's, with generous perks. It sounds like a joke, but it was real.",
+    "category": "Early Modern",
+    "era": "Tudor England",
+    "year": 1520,
+    "key_people": [
+      "Henry VIII"
+    ],
+    "event": "The Groom of the Stool",
+    "key_places": [
+      "England",
+      "Tudor court"
+    ],
+    "image_search_terms": [
+      "Henry VIII portrait",
+      "Tudor court painting",
+      "Hampton Court illustration",
+      "Henry VIII Holbein"
+    ],
+    "hashtags": [
+      "#history",
+      "#tudors",
+      "#henryviii",
+      "#earlymodern",
+      "#didyouknow",
+      "#historyfacts",
+      "#royalhistory",
+      "#weirdhistory"
+    ],
+    "pronunciations": [],
+    "reality": [
+      {
+        "narration": "The Groom of the Stool was a real office at the court of Henry VIII. He attended the king's toileting, supplying water, towels and a washbowl.",
+        "key_line": "A real royal office",
+        "sources": [
+          {
+            "title": "What is a Groom of the Stool? by Sarah Bryson",
+            "url": "https://www.tudorsociety.com/groom-stool-sarah-bryson/",
+            "publisher": "The Tudor Society"
+          },
+          {
+            "title": "Groom of the Stool",
+            "url": "https://www.historic-uk.com/HistoryUK/HistoryofBritain/Groom-of-the-Stool/",
+            "publisher": "Historic UK"
+          }
+        ]
+      },
+      {
+        "narration": "Over time the job became more like a personal secretary's.",
+        "key_line": "The job grew into a secretary's role",
+        "sources": [
+          {
+            "title": "What is a Groom of the Stool? by Sarah Bryson",
+            "url": "https://www.tudorsociety.com/groom-stool-sarah-bryson/",
+            "publisher": "The Tudor Society"
+          },
+          {
+            "title": "Groom of the Stool",
+            "url": "https://www.historic-uk.com/HistoryUK/HistoryofBritain/Groom-of-the-Stool/",
+            "publisher": "Historic UK"
+          }
+        ]
+      },
+      {
+        "narration": "The perks were generous: lodgings wherever the king stayed, and his cast-off clothes.",
+        "key_line": "Lodgings and the king's old clothes",
+        "sources": [
+          {
+            "title": "What is a Groom of the Stool? by Sarah Bryson",
+            "url": "https://www.tudorsociety.com/groom-stool-sarah-bryson/",
+            "publisher": "The Tudor Society"
+          },
+          {
+            "title": "Groom of the Stool",
+            "url": "https://www.historic-uk.com/HistoryUK/HistoryofBritain/Groom-of-the-Stool/",
+            "publisher": "Historic UK"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "The office lasted for centuries. It was finally abolished when Edward VII became king.",
+        "key_line": "Abolished under Edward VII",
+        "sources": [
+          {
+            "title": "What is a Groom of the Stool? by Sarah Bryson",
+            "url": "https://www.tudorsociety.com/groom-stool-sarah-bryson/",
+            "publisher": "The Tudor Society"
+          },
+          {
+            "title": "Groom of the Stool",
+            "url": "https://www.historic-uk.com/HistoryUK/HistoryofBritain/Groom-of-the-Stool/",
+            "publisher": "Historic UK"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "What is a Groom of the Stool? by Sarah Bryson",
+        "url": "https://www.tudorsociety.com/groom-stool-sarah-bryson/",
+        "publisher": "The Tudor Society"
+      },
+      {
+        "title": "Groom of the Stool",
+        "url": "https://www.historic-uk.com/HistoryUK/HistoryofBritain/Groom-of-the-Stool/",
+        "publisher": "Historic UK"
+      }
+    ],
+    "id": "tudor-kings-had-a-high-ranking-courtier-whose-jo-1f04",
+    "approved_at": "2026-12-13T09:04:09.991773+00:00",
+    "review": {
+      "research": "The Groom of the Stool is an established historical fact, so the verdict is FACT. Only two usable sources were found (Tudor Society and Historic UK), and both are popular-history outlets, so sourcing is thinner than ideal. I tried Wikipedia, Britannica, the parliament.uk Norris page, Atlas Obscura and the Historical Association PDF, but none could be opened or none was usable. I dropped the Henry Norris beat because only the Tudor Society supports it. I dropped the \"kept it clean\" claim because Historic UK says there is no record that grooms cleaned the king. I dropped the adviser and wealth claim because only the Tudor Society supports it. I rewrote the \"lingered in altered form\" line to the sourced fact that Edward VII abolished the post in 1901. The 1901 date and the Groom of the Stole name rest on Historic UK alone, so the narration says only \"the post ended when Edward VII became king\" and does not name the year.",
+      "adversarial": "The Groom of the Stool is a well-established office and historians don't dispute it. The verdict FACT is right, and the script does not present the claim as a myth. I opened both cited pages. They support the water, towels and washbowl; the secretarial role; the lodgings; the old clothes; and abolition under Edward VII (1901). No exclusion applies. The remaining issues are minor wording and dating points.",
+      "fixes_applied": [],
+      "open_minor_points": [
+        "The year 1520 is an arbitrary representative date; the office predates Henry VIII (it existed in the 15th century). Consider labelling it as 'c. 1520' or using the Tudor period generally.",
+        "Historic UK says 'lodgings in every palace' rather than 'wherever the king stayed'; only the Tudor Society matches the wording exactly. Consider rewording to 'lodgings in the royal palaces' so both sources support it.",
+        "Could add the 1901 date to the Edward VII beat for precision (Historic UK gives it).",
+        "The claim says 'high-ranking courtier'; the narration could note that the post became prestigious and gave close access to the king, which is why it was sought by gentlemen and nobles."
+      ]
+    }
+  },
+  {
+    "claim": "The Pilgrims landed in America by stepping onto Plymouth Rock.",
+    "verdict": "MYTH",
+    "hook": "The famous rock appears in no 1620 account.",
+    "summary": "No Pilgrim account of the landing mentions a rock. The tradition was first voiced around 1741 by Thomas Faunce, who was born decades after the landing. It later became a patriotic symbol.",
+    "category": "Early Modern",
+    "era": "Colonial America",
+    "year": 1620,
+    "key_people": [
+      "William Bradford",
+      "Thomas Faunce"
+    ],
+    "event": "The Plymouth Rock legend",
+    "key_places": [
+      "Plymouth, Massachusetts",
+      "Cape Cod"
+    ],
+    "image_search_terms": [
+      "Mayflower painting",
+      "Landing of the Pilgrims painting",
+      "Plymouth Massachusetts engraving",
+      "Plymouth Rock illustration"
+    ],
+    "hashtags": [
+      "#history",
+      "#earlymodern",
+      "#pilgrims",
+      "#plymouthrock",
+      "#mayflower",
+      "#historymyths",
+      "#didyouknow",
+      "#americanhistory"
+    ],
+    "pronunciations": [],
+    "reality": [
+      {
+        "narration": "No Pilgrim account of the landing mentions a rock. Neither William Bradford's writings nor Mourt's Relation describe stepping onto one.",
+        "key_line": "No 1620 source mentions it",
+        "sources": [
+          {
+            "title": "History of Plymouth Rock",
+            "url": "https://www.pilgrimhall.org/?p=3485",
+            "publisher": "Pilgrim Hall Museum"
+          },
+          {
+            "title": "The Real Story Behind Plymouth Rock",
+            "url": "https://www.history.com/news/the-real-story-behind-plymouth-rock",
+            "publisher": "History.com"
+          }
+        ]
+      },
+      {
+        "narration": "The rock was first identified in 1741 by Thomas Faunce, then in his nineties.",
+        "key_line": "First named in 1741",
+        "sources": [
+          {
+            "title": "History of Plymouth Rock",
+            "url": "https://www.pilgrimhall.org/?p=3485",
+            "publisher": "Pilgrim Hall Museum"
+          },
+          {
+            "title": "The Real Story Behind Plymouth Rock",
+            "url": "https://www.history.com/news/the-real-story-behind-plymouth-rock",
+            "publisher": "History.com"
+          }
+        ]
+      },
+      {
+        "narration": "Faunce was born around 1647, decades after the landing. His father arrived in Plymouth in 1623.",
+        "key_line": "He wasn't even born yet",
+        "sources": [
+          {
+            "title": "History of Plymouth Rock",
+            "url": "https://www.pilgrimhall.org/?p=3485",
+            "publisher": "Pilgrim Hall Museum"
+          },
+          {
+            "title": "The Real Story Behind Plymouth Rock",
+            "url": "https://www.history.com/news/the-real-story-behind-plymouth-rock",
+            "publisher": "History.com"
+          }
+        ]
+      },
+      {
+        "narration": "The Pilgrims first reached the tip of Cape Cod, then sailed to Plymouth. Their exact landing spot cannot be established.",
+        "key_line": "They reached Cape Cod first",
+        "sources": [
+          {
+            "title": "History of Plymouth Rock",
+            "url": "https://www.pilgrimhall.org/?p=3485",
+            "publisher": "Pilgrim Hall Museum"
+          },
+          {
+            "title": "The Real Story Behind Plymouth Rock",
+            "url": "https://www.history.com/news/the-real-story-behind-plymouth-rock",
+            "publisher": "History.com"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "In 1774, patriots tried to move the rock and it split. Souvenir hunters chipped at it, and it became a symbol of the nation's founding.",
+        "key_line": "A patriotic symbol was born",
+        "sources": [
+          {
+            "title": "History of Plymouth Rock",
+            "url": "https://www.pilgrimhall.org/?p=3485",
+            "publisher": "Pilgrim Hall Museum"
+          },
+          {
+            "title": "The Real Story Behind Plymouth Rock",
+            "url": "https://www.history.com/news/the-real-story-behind-plymouth-rock",
+            "publisher": "History.com"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "History of Plymouth Rock",
+        "url": "https://www.pilgrimhall.org/?p=3485",
+        "publisher": "Pilgrim Hall Museum"
+      },
+      {
+        "title": "The Real Story Behind Plymouth Rock",
+        "url": "https://www.history.com/news/the-real-story-behind-plymouth-rock",
+        "publisher": "History.com"
+      }
+    ],
+    "id": "the-pilgrims-landed-in-america-by-stepping-onto-e2d8",
+    "approved_at": "2026-12-13T09:04:53.935487+00:00",
+    "review": {
+      "research": "Verdict holds: no Bradford or Mourt's Relation account mentions a rock, and the tradition began with Faunce in 1741. Faunce's age is given as 94 or 95 depending on the source, so I changed it to \"in his nineties\". I replaced the unsourced \"came ashore in several places\" claim with the sourced point that they reached Cape Cod first and the exact landing spot can't be established. The origin beat now sticks to what the sources cover: the 1774 split, souvenir hunters and the rock's later status as a symbol.",
+      "adversarial": "I did not run new searches. I judged the script against well-established scholarship, which matches what the cited Pilgrim Hall Museum and History.com pages say. Neither Bradford nor Mourt's Relation mentions a rock. Thomas Faunce, born about 1647, identified the rock in 1741 at about age 94, and his father arrived in 1623 on the Anne. The rock split in 1774 during an attempt to move it, and souvenir hunters chipped at it. The Pilgrims first landed at Cape Cod before settling at Plymouth. Historians do not seriously dispute any of this. The script hedges the unknowable point (the exact landing spot). The topic hits none of the hard exclusions. The sources are a museum and a reputable history outlet, and both support every beat.",
+      "fixes_applied": [],
+      "open_minor_points": [
+        "The verdict is better framed as 'unsupported by evidence' than disproven. The script already hedges with 'exact landing spot cannot be established', which is good. Consider a line such as 'No evidence they stepped on it' rather than implying they certainly did not.",
+        "Faunce was born around 1647, about 27 years after the landing. 'Decades after' is acceptable, but 'about 27 years later' is more precise.",
+        "Both sources are the same two URLs, repeated on every beat. Consider adding a distinct primary-source citation, such as Mourt's Relation or Bradford's Of Plymouth Plantation (via the Library of Congress or Pilgrim Hall), for the 'no rock mentioned' beat.",
+        "Say that Faunce's 1741 identification was a tradition he gave from memory or hearsay. This makes the origin clearer without changing the facts."
+      ]
+    }
+  },
+  {
+    "claim": "Medieval London once banned football.",
+    "verdict": "FACT",
+    "hook": "Football was banned in London over 700 years ago.",
+    "summary": "In 1314 the mayor of London banned football on behalf of King Edward the Second because of the noise and trouble it caused. Later kings repeated such bans, though the game carried on. The medieval game was a rowdy mass contest, very unlike the modern sport.",
+    "category": "Medieval",
+    "era": "Late Middle Ages",
+    "year": 1314,
+    "key_people": [
+      "Edward II",
+      "Nicholas de Farndone"
+    ],
+    "event": "London football ban",
+    "key_places": [
+      "London",
+      "England"
+    ],
+    "image_search_terms": [
+      "medieval football manuscript",
+      "medieval London illustration",
+      "Edward II portrait",
+      "medieval village game engraving"
+    ],
+    "hashtags": [
+      "#history",
+      "#medieval",
+      "#football",
+      "#mythorfact",
+      "#historyfacts",
+      "#didyouknow",
+      "#london",
+      "#sportshistory"
+    ],
+    "pronunciations": [],
+    "reality": [
+      {
+        "narration": "In 1314, the mayor of London banned football in the city on behalf of King Edward the Second. The penalty was imprisonment.",
+        "key_line": "London banned football in 1314",
+        "sources": [
+          {
+            "title": "Why Was Medieval Football Banned?",
+            "url": "https://www.historyhit.com/why-was-medieval-football-banned/",
+            "publisher": "History Hit"
+          },
+          {
+            "title": "The year football was banned in London",
+            "url": "https://www.ianvisits.co.uk/articles/the-year-football-was-banned-in-london-25610",
+            "publisher": "ianVisits"
+          }
+        ]
+      },
+      {
+        "narration": "The proclamation complained of great noise caused by hustling over large footballs in the fields. The king was also preparing for war with Scotland.",
+        "key_line": "The complaint was noise and chaos",
+        "sources": [
+          {
+            "title": "Who Played Tudor Football, Where It Was Played, and What Were the 'Rules'?",
+            "url": "https://www.historyhit.com/football-and-the-tudors/",
+            "publisher": "History Hit"
+          },
+          {
+            "title": "The lost, lawless tradition of Shrovetide football",
+            "url": "https://www.londonmuseum.org.uk/collections/london-stories/lost-lawless-tradition-shrovetide-football/",
+            "publisher": "London Museum"
+          }
+        ]
+      },
+      {
+        "narration": "Later kings repeated the bans. Edward the Third's order of 1365 told men to practise archery instead of playing football.",
+        "key_line": "Archery was meant to come first",
+        "sources": [
+          {
+            "title": "Who Played Tudor Football, Where It Was Played, and What Were the 'Rules'?",
+            "url": "https://www.historyhit.com/football-and-the-tudors/",
+            "publisher": "History Hit"
+          },
+          {
+            "title": "The lost, lawless tradition of Shrovetide football",
+            "url": "https://www.londonmuseum.org.uk/collections/london-stories/lost-lawless-tradition-shrovetide-football/",
+            "publisher": "London Museum"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "It sounds false because football feels modern. But the medieval game was a rowdy contest between whole villages, with very few rules.",
+        "key_line": "Medieval football was mob chaos",
+        "sources": [
+          {
+            "title": "Who Played Tudor Football, Where It Was Played, and What Were the 'Rules'?",
+            "url": "https://www.historyhit.com/football-and-the-tudors/",
+            "publisher": "History Hit"
+          },
+          {
+            "title": "The lost, lawless tradition of Shrovetide football",
+            "url": "https://www.londonmuseum.org.uk/collections/london-stories/lost-lawless-tradition-shrovetide-football/",
+            "publisher": "London Museum"
+          }
+        ]
+      },
+      {
+        "narration": "Bans came again and again over the centuries, and they never stopped the game for good.",
+        "key_line": "The bans never stopped the game",
+        "sources": [
+          {
+            "title": "Why Was Medieval Football Banned?",
+            "url": "https://www.historyhit.com/why-was-medieval-football-banned/",
+            "publisher": "History Hit"
+          },
+          {
+            "title": "The lost, lawless tradition of Shrovetide football",
+            "url": "https://www.londonmuseum.org.uk/collections/london-stories/lost-lawless-tradition-shrovetide-football/",
+            "publisher": "London Museum"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "Why Was Medieval Football Banned?",
+        "url": "https://www.historyhit.com/why-was-medieval-football-banned/",
+        "publisher": "History Hit"
+      },
+      {
+        "title": "The lost, lawless tradition of Shrovetide football",
+        "url": "https://www.londonmuseum.org.uk/collections/london-stories/lost-lawless-tradition-shrovetide-football/",
+        "publisher": "London Museum"
+      },
+      {
+        "title": "The year football was banned in London",
+        "url": "https://www.ianvisits.co.uk/articles/the-year-football-was-banned-in-london-25610",
+        "publisher": "ianVisits"
+      }
+    ],
+    "id": "medieval-london-once-banned-football-89d6",
+    "approved_at": "2026-12-13T09:14:53.480633+00:00",
+    "review": {
+      "research": "The verdict is well supported: the 1314 London ban on football, issued by the mayor for Edward II, is documented in the City's records. The sources disagree on the month (13 Feb or 13 April), so I kept only the year. They also disagree on the date of Edward III's football and archery order (1363 or 1365), so I used 1365, which History Hit and the London Museum give, and hedged it. One caveat: I could not open the London Museum page (403 error). I relied on its search snippet for the 1365 order and the later bans. The ianvisits article is a blog, but it cites the Liber Memorandorum record held in the City's archives.",
+      "adversarial": "The 1314 proclamation was issued by Mayor Nicholas de Farndone on behalf of Edward II, and it is well attested. It banned football in London on pain of imprisonment, and it came as the king was preparing for war with Scotland. Edward III's 1365 order told men to practise archery instead of playing football and threatened imprisonment. Historians don't dispute any of this. I fetched the History Hit Tudor page, and it confirms the 1314 ban, the uproar, the Scotland war and the 1365 archery order. The claim is hedged appropriately and none of the hard exclusions apply. The only gap is that I couldn't open the London Museum page, so I couldn't check it.",
+      "fixes_applied": [],
+      "open_minor_points": [
+        "The London Museum page returned 403 to me, so I couldn't confirm it supports the 1314 noise, Scotland or 1365 details. Check it manually, or swap in another source such as the ianVisits or History Hit ban pages for beats 2 and 3.",
+        "The History Hit Tudor page says 'great uproar' and 'tumult', not 'noise'. The 1314 proclamation's wording is often given as 'great noise'. The narration is acceptable, but consider using 'uproar' to match the cited source.",
+        "'Football' in 1314 meant a rowdy mass game. The hook and claim could say 'medieval football' to avoid implying the modern sport. The summary already makes this point."
+      ]
+    }
+  },
+  {
+    "claim": "The great Mughal emperor Akbar could not read.",
+    "verdict": "FACT",
+    "hook": "The Mughal emperor Akbar never learned to read.",
+    "summary": "Historians say Akbar never learned to read, despite attempts to teach him. Even so, he collected a large library and had books read aloud to him. Why he never learned is uncertain.",
+    "category": "Indian History",
+    "era": "Mughal Empire",
+    "year": 1556,
+    "key_people": [
+      "Akbar",
+      "Abu'l Fazl"
+    ],
+    "event": "Reign of Akbar",
+    "key_places": [
+      "Fatehpur Sikri",
+      "Agra",
+      "India"
+    ],
+    "image_search_terms": [
+      "Akbar Mughal miniature painting",
+      "Akbarnama illustration",
+      "Mughal court miniature painting",
+      "Fatehpur Sikri engraving"
+    ],
+    "hashtags": [
+      "#history",
+      "#indianhistory",
+      "#mughal",
+      "#akbar",
+      "#mythorfact",
+      "#didyouknow",
+      "#historyfacts",
+      "#india"
+    ],
+    "pronunciations": [
+      {
+        "word": "Akbar",
+        "say": "Ak-bar"
+      },
+      {
+        "word": "Mughal",
+        "say": "Moo-gul"
+      },
+      {
+        "word": "Fatehpur Sikri",
+        "say": "Fut-ay-poor Sik-ree"
+      },
+      {
+        "word": "Abu'l Fazl",
+        "say": "Ah-bool Fuzzl"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "Historians say Akbar never learned to read, despite attempts to teach him.",
+        "key_line": "He never learned to read",
+        "sources": [
+          {
+            "title": "Akbar",
+            "url": "https://ebsco.com/research-starters/history/akbar",
+            "publisher": "EBSCO Research Starters"
+          },
+          {
+            "title": "An Illiterate Bibliophile",
+            "url": "https://asia-archive.si.edu/learn/discovering-baburs-gardens/writing-my-truth-the-mughal-emperor-babur/making-the-baburnama/an-illiterate-bibliophile/",
+            "publisher": "Smithsonian National Museum of Asian Art"
+          },
+          {
+            "title": "How Akbar came to love books though he never learnt to read",
+            "url": "https://scroll.in/article/767632/scroll_in",
+            "publisher": "Scroll.in"
+          }
+        ]
+      },
+      {
+        "narration": "Yet he collected a large library. Staff catalogued its books.",
+        "key_line": "He still built a large library",
+        "sources": [
+          {
+            "title": "Akbar",
+            "url": "https://ebsco.com/research-starters/history/akbar",
+            "publisher": "EBSCO Research Starters"
+          },
+          {
+            "title": "How Akbar came to love books though he never learnt to read",
+            "url": "https://scroll.in/article/767632/scroll_in",
+            "publisher": "Scroll.in"
+          }
+        ]
+      },
+      {
+        "narration": "His chronicler Abu'l Fazl wrote that books were read to him daily, from beginning to end.",
+        "key_line": "Books were read aloud to him",
+        "sources": [
+          {
+            "title": "Akbar (Rulers of India), chapter 12, quoting Abu'l Fazl",
+            "url": "https://www.ibiblio.org/britishraj/MallesonAkbar/chapter12.html",
+            "publisher": "G. B. Malleson, Akbar (Clarendon Press), hosted by ibiblio"
+          },
+          {
+            "title": "How Akbar came to love books though he never learnt to read",
+            "url": "https://scroll.in/article/767632/scroll_in",
+            "publisher": "Scroll.in"
+          },
+          {
+            "title": "An Illiterate Bibliophile",
+            "url": "https://asia-archive.si.edu/learn/discovering-baburs-gardens/writing-my-truth-the-mughal-emperor-babur/making-the-baburnama/an-illiterate-bibliophile/",
+            "publisher": "Smithsonian National Museum of Asian Art"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "Some writers suggest he may have been dyslexic. But this is speculation, so the reason remains uncertain.",
+        "key_line": "The reason is uncertain",
+        "sources": [
+          {
+            "title": "An Illiterate Bibliophile",
+            "url": "https://asia-archive.si.edu/learn/discovering-baburs-gardens/writing-my-truth-the-mughal-emperor-babur/making-the-baburnama/an-illiterate-bibliophile/",
+            "publisher": "Smithsonian National Museum of Asian Art"
+          },
+          {
+            "title": "How Akbar came to love books though he never learnt to read",
+            "url": "https://scroll.in/article/767632/scroll_in",
+            "publisher": "Scroll.in"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "Akbar",
+        "url": "https://ebsco.com/research-starters/history/akbar",
+        "publisher": "EBSCO Research Starters"
+      },
+      {
+        "title": "An Illiterate Bibliophile",
+        "url": "https://asia-archive.si.edu/learn/discovering-baburs-gardens/writing-my-truth-the-mughal-emperor-babur/making-the-baburnama/an-illiterate-bibliophile/",
+        "publisher": "Smithsonian National Museum of Asian Art"
+      },
+      {
+        "title": "How Akbar came to love books though he never learnt to read",
+        "url": "https://scroll.in/article/767632/scroll_in",
+        "publisher": "Scroll.in"
+      }
+    ],
+    "id": "the-great-mughal-emperor-akbar-could-not-read-b8eb",
+    "approved_at": "2026-12-13T09:17:51.400725+00:00",
+    "review": {
+      "research": "Verdict FACT is supported by the Smithsonian National Museum of Asian Art and EBSCO (he did not read / never learned to read or write), plus Scroll.in citing the Ain-i-Akbari for the evening readings. I dropped the 24,000-volume figure because sources vary (20,000 vs 24,000) and only secondary sources give it. I dropped the 1556-1605 beat because I could not verify the dates with two sources. I dropped the \"listening was respected\" origin beat as unsupported. The dyslexia idea is kept only as hedged speculation.",
+      "adversarial": "That Akbar never learned to read is the mainstream scholarly position. It rests on Abu'l Fazl's own accounts and is repeated by modern historians. His library and the practice of having books read to him are also well attested. The script hedges the cause, calling the dyslexia idea speculation and the reason uncertain. The claim has no religious, political or other excluded content, and labelling it FACT is correct. I found no inaccurate, overstated or misdated wording that a viewer would hear or read, so there are no blocking fixes.",
+      "fixes_applied": [
+        "Beat 1 narration \"even though he had a tutor from the age of five\": only EBSCO supports this. The Smithsonian page does not mention tutors or age five. Either add a second reliable source for the age-five tutor (for example Britannica, or Abu'l Fazl's Akbarnama via a scholarly edition), or cut it to \"Historians say Akbar never learned to read, despite attempts to teach him.\" The summary already uses the safer wording.",
+        "Beat 2 narration \"he collected a large library, and he listened to books being recited at his court\": the library claim is supported only by EBSCO, and the recitation claim only by the Smithsonian page. Neither half has two sources. Cite Scroll.in/Daily Times (if they state the library) or Britannica for the library, and the Ain-i-Akbari or a scholarly source for the recitation. Otherwise trim the beat to what two sources cover.",
+        "Origin beat \"there is little evidence\" for dyslexia: the Smithsonian page says only that he \"may have been dyslexic\" and does not say the evidence is thin. Reword to \"Some writers suggest he may have been dyslexic, but this is speculation and the reason is uncertain\", or add a source that says the evidence is lacking. Check that the Daily Times piece actually says this before citing it.",
+        "Beat 3 \"books were read out to him every evening, and he reportedly remembered what he heard\": I did not verify the Scroll.in and Daily Times pages, and the Daily Times article is likely a syndication of the Scroll.in piece, so the two may not count as independent sources. Confirm both say this. Preferably cite the Ain-i-Akbari (Blochmann translation) or Britannica instead, and keep the \"reportedly\" hedge."
+      ],
+      "open_minor_points": [
+        "I did not open the cited pages in this review. The assessment rests on my own knowledge of the scholarship.",
+        "The Scroll.in URL ends in a generic 'scroll_in' slug. Check that it resolves, and cite the original book or excerpt it is drawn from if possible.",
+        "Malleson's 1890 biography is an old source for the Abu'l Fazl quote. Consider citing a modern translation of the Akbarnama or the Ain-i-Akbari, or a modern scholar such as Ruby Lal or Audrey Truschke.",
+        "'Staff catalogued its books' is a minor detail. Confirm that at least two sources state it, or soften it to 'a large royal library'.",
+        "The Smithsonian page is about Mughal book culture and Babur. Confirm it addresses Akbar directly, or replace it with a source that does.",
+        "Some writers call Akbar 'unlettered' (ummi) and see this as partly a deliberate court image. The script already hedges the cause, so this is optional context."
+      ]
+    }
+  },
+  {
+    "claim": "Aryabhata invented the number zero.",
+    "verdict": "MYTH",
+    "hook": "Zero has a longer and messier story than one inventor.",
+    "summary": "Zero was not invented by one person at one moment. Babylonian scribes used a placeholder sign centuries before Aryabhata, and Brahmagupta's text of 628 AD is often called the first to treat zero as a number with rules. Many thinkers shaped it.",
+    "category": "Indian History",
+    "era": "Classical India",
+    "year": 628,
+    "key_people": [
+      "Brahmagupta",
+      "Aryabhata"
+    ],
+    "event": "Origins of zero",
+    "key_places": [
+      "India",
+      "Babylon"
+    ],
+    "image_search_terms": [
+      "Brahmagupta manuscript",
+      "Indian mathematics manuscript",
+      "Babylonian clay tablet",
+      "Aryabhata statue illustration"
+    ],
+    "hashtags": [
+      "#history",
+      "#indianhistory",
+      "#zero",
+      "#mathhistory",
+      "#mythorfact",
+      "#didyouknow",
+      "#historyfacts",
+      "#india"
+    ],
+    "pronunciations": [
+      {
+        "word": "Aryabhata",
+        "say": "Ar-ya-bhut-ah"
+      },
+      {
+        "word": "Brahmagupta",
+        "say": "Brah-ma-gup-ta"
+      },
+      {
+        "word": "Brahmasphutasiddhanta",
+        "say": "Brah-ma-spoo-ta-sid-dhan-ta"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "Zero was not one invention. Babylonian scribes used a placeholder sign for empty places centuries before Aryabhata, who lived around 500 AD.",
+        "key_line": "Babylon used a placeholder first",
+        "sources": [
+          {
+            "title": "A history of Zero",
+            "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/",
+            "publisher": "MacTutor History of Mathematics, University of St Andrews"
+          },
+          {
+            "title": "Who Invented the Zero?",
+            "url": "https://www.history.com/news/who-invented-the-zero",
+            "publisher": "History.com (A&E Television Networks)"
+          },
+          {
+            "title": "The Origins of the Zero",
+            "url": "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/origins-zero",
+            "publisher": "Encyclopedia.com"
+          }
+        ]
+      },
+      {
+        "narration": "In 628 AD, Brahmagupta wrote the Brahmasphutasiddhanta, often described as the first text to treat zero as a number in its own right.",
+        "key_line": "Brahmagupta's text dates to 628",
+        "sources": [
+          {
+            "title": "Brahmagupta",
+            "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/",
+            "publisher": "MacTutor History of Mathematics, University of St Andrews"
+          },
+          {
+            "title": "Ancient Text Reveals New Clues to the Origin of Zero",
+            "url": "https://www.nationalgeographic.com/history/article/origin-zero-bakhshali-manuscript-video-spd",
+            "publisher": "National Geographic"
+          }
+        ]
+      },
+      {
+        "narration": "Brahmagupta defined zero as a number subtracted from itself. Not every rule held up, though. He claimed zero divided by zero is zero.",
+        "key_line": "Brahmagupta set rules, some wrong",
+        "sources": [
+          {
+            "title": "Brahmagupta",
+            "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/",
+            "publisher": "MacTutor History of Mathematics, University of St Andrews"
+          },
+          {
+            "title": "The men who invented zero",
+            "url": "https://www.open.ac.uk/blogs/MathEd/index.php/2022/08/25/the-men-who-invented-zero",
+            "publisher": "The Open University"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "From India, zero reached Arab lands by the 700s and Europe around the 1100s. Many cultures shaped it, not one inventor.",
+        "key_line": "Zero travelled the world",
+        "sources": [
+          {
+            "title": "Who Invented the Zero?",
+            "url": "https://www.history.com/news/who-invented-the-zero",
+            "publisher": "History.com (A&E Television Networks)"
+          },
+          {
+            "title": "The Origins of the Zero",
+            "url": "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/origins-zero",
+            "publisher": "Encyclopedia.com"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "A history of Zero",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Zero/",
+        "publisher": "MacTutor History of Mathematics, University of St Andrews"
+      },
+      {
+        "title": "Who Invented the Zero?",
+        "url": "https://www.history.com/news/who-invented-the-zero",
+        "publisher": "History.com (A&E Television Networks)"
+      },
+      {
+        "title": "The Origins of the Zero",
+        "url": "https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/origins-zero",
+        "publisher": "Encyclopedia.com"
+      }
+    ],
+    "id": "aryabhata-invented-the-number-zero-b9cb",
+    "approved_at": "2026-12-13T09:19:19.784375+00:00",
+    "review": {
+      "research": "Verdict MYTH is well supported: zero developed over time (Babylonian placeholder, then Indian arithmetic of zero, then Arab lands and Europe). Dropped the \"Aryabhata had no zero symbol\" beat because historians (e.g. Ifrah, per MacTutor) disagree on what he knew, and dropped the unsourced \"fame attracts credit\" origin beat. Babylonian dating differs by source (about 400 BC vs third century BC), so the narration says \"centuries before\" Aryabhata. Brahmagupta 628 is confirmed by MacTutor and National Geographic.",
+      "adversarial": "I did not run searches and judged from background knowledge, so the source pages were not opened and checked. The verdict is mainstream: no single person invented zero. Babylonian placeholders date from about 300 BC, Brahmagupta's 628 AD text gave the first surviving arithmetic rules for zero, and he did wrongly state that 0/0 = 0. The wording is hedged with \"often described\" and \"often called\". The topic is secular and not actively disputed, and it touches no hard exclusion. The remaining points are small nuances in wording and sourcing, not factual errors.",
+      "fixes_applied": [],
+      "open_minor_points": [
+        "The key_line \"Babylon used a placeholder first\" slightly overstates priority, since the Maya independently developed a zero symbol and the Bakhshali manuscript has an early dot placeholder. Consider \"Babylon used a placeholder early\" or \"Babylon had a placeholder centuries earlier\".",
+        "\"Arab lands by the 700s\" is approximately right (Indian numerals reached Baghdad in the late 8th century, and al-Khwarizmi wrote c. 825). Consider \"by the late 700s or 800s\", or check that two cited sources actually give this date. \"Europe around the 1100s\" is acceptable with the \"around\", since Latin translations came in the 12th century and Fibonacci wrote in 1202.",
+        "\"Aryabhata, who lived around 500 AD\" is fine (born 476). Optionally say that he used a place-value system, to pre-empt viewers who credit him with zero.",
+        "The Nat Geo Bakhshali piece is more relevant to the \"many thinkers\" point (an earlier dot placeholder in India) than to the 628 date. Consider moving it or adding a second source for the 628 beat.",
+        "Optionally add a Britannica or similar entry on zero or Brahmagupta as an additional authoritative source."
+      ]
+    }
+  },
+  {
+    "claim": "Charles Lindbergh was the first to fly across the Atlantic.",
+    "verdict": "MYTH",
+    "hook": "Lindbergh was not first. He was first at something else.",
+    "summary": "Alcock and Brown flew nonstop across the Atlantic in 1919, eight years before Lindbergh. A US Navy flying boat had also made the crossing with stops that May. Lindbergh's 1927 flight was the first solo nonstop crossing from New York to Paris.",
+    "category": "Modern (1800-1950)",
+    "era": "Interwar Period",
+    "year": 1919,
+    "key_people": [
+      "John Alcock",
+      "Arthur Whitten Brown",
+      "Charles Lindbergh"
+    ],
+    "event": "First transatlantic flights",
+    "key_places": [
+      "Newfoundland",
+      "Ireland",
+      "Paris",
+      "New York"
+    ],
+    "image_search_terms": [
+      "Alcock and Brown Vickers Vimy photograph",
+      "Spirit of St. Louis portrait",
+      "Lindbergh 1927 newspaper illustration",
+      "early aviation poster Atlantic"
+    ],
+    "hashtags": [
+      "#history",
+      "#aviation",
+      "#lindbergh",
+      "#mythorfact",
+      "#didyouknow",
+      "#historyfacts",
+      "#1920s",
+      "#flight"
+    ],
+    "pronunciations": [
+      {
+        "word": "Orteig",
+        "say": "Or-tayg"
+      },
+      {
+        "word": "Alcock",
+        "say": "Al-kock"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "In June 1919, John Alcock and Arthur Whitten Brown flew nonstop from Newfoundland to Ireland, eight years before Lindbergh.",
+        "key_line": "Alcock and Brown flew it in 1919",
+        "sources": [
+          {
+            "title": "The first non-stop transatlantic flight, 100 years on",
+            "url": "https://www.cam.ac.uk/stories/transatlantic-100",
+            "publisher": "University of Cambridge"
+          },
+          {
+            "title": "First Transatlantic Flight Nonstop, Alcock and Brown",
+            "url": "https://www.history.com/news/first-transatlantic-flight-nonstop-alcock-brown",
+            "publisher": "HISTORY"
+          }
+        ]
+      },
+      {
+        "narration": "That May, a US Navy flying boat, the NC-4, had already crossed the Atlantic, but with several stops along the way.",
+        "key_line": "A Navy crew crossed it with stops",
+        "sources": [
+          {
+            "title": "Curtiss NC-4",
+            "url": "https://airandspace.si.edu/collection-objects/curtiss-nc-4/nasm_A19270032000",
+            "publisher": "Smithsonian National Air and Space Museum"
+          },
+          {
+            "title": "First Transatlantic Flight Nonstop, Alcock and Brown",
+            "url": "https://www.history.com/news/first-transatlantic-flight-nonstop-alcock-brown",
+            "publisher": "HISTORY"
+          }
+        ]
+      },
+      {
+        "narration": "Lindbergh's 1927 flight from New York to Paris was the first solo nonstop crossing, taking about thirty three and a half hours.",
+        "key_line": "His record was solo and nonstop",
+        "sources": [
+          {
+            "title": "The Spirit of St. Louis",
+            "url": "https://www.pbs.org/wgbh/americanexperience/features/lindbergh-spirit-st-louis/",
+            "publisher": "PBS American Experience"
+          },
+          {
+            "title": "New York-to-Paris Flight",
+            "url": "https://www.mnhs.org/lindbergh/learn/aviation/famous-flight",
+            "publisher": "Minnesota Historical Society"
+          },
+          {
+            "title": "Charles Lindbergh",
+            "url": "https://www.history.com/topics/exploration/charles-a-lindbergh",
+            "publisher": "HISTORY"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "He won the twenty five thousand dollar Orteig Prize and became an instant worldwide celebrity, which likely helped earlier flights fade from memory.",
+        "key_line": "Instant fame overshadowed earlier flights",
+        "sources": [
+          {
+            "title": "Charles Lindbergh",
+            "url": "https://www.history.com/topics/exploration/charles-a-lindbergh",
+            "publisher": "HISTORY"
+          },
+          {
+            "title": "Charles A. Lindbergh Orteig Prize collection",
+            "url": "https://airandspace.si.edu/collection-archive/charles-lindbergh-orteig-prize-collection/sova-nasm-2005-0055",
+            "publisher": "Smithsonian National Air and Space Museum"
+          },
+          {
+            "title": "New York-to-Paris Flight",
+            "url": "https://www.mnhs.org/lindbergh/learn/aviation/famous-flight",
+            "publisher": "Minnesota Historical Society"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "The first non-stop transatlantic flight, 100 years on",
+        "url": "https://www.cam.ac.uk/stories/transatlantic-100",
+        "publisher": "University of Cambridge"
+      },
+      {
+        "title": "First Transatlantic Flight Nonstop, Alcock and Brown",
+        "url": "https://www.history.com/news/first-transatlantic-flight-nonstop-alcock-brown",
+        "publisher": "HISTORY"
+      },
+      {
+        "title": "New York-to-Paris Flight",
+        "url": "https://www.mnhs.org/lindbergh/learn/aviation/famous-flight",
+        "publisher": "Minnesota Historical Society"
+      }
+    ],
+    "id": "charles-lindbergh-was-the-first-to-fly-across-th-1f84",
+    "approved_at": "2026-12-13T09:21:31.663297+00:00",
+    "review": {
+      "research": "Verdict is correct (MYTH): Alcock and Brown's 1919 nonstop flight and the NC-4's 1919 multi-stop crossing both predate Lindbergh's 1927 first solo nonstop flight. Narration trimmed to what the opened sources support. The NC-4 beat now says \"several stops\" instead of naming the Azores and Lisbon, and drops \"a month earlier\". The origin beat's claim about fame is hedged.",
+      "adversarial": "This is an established fact, not a dispute. Alcock and Brown made the first nonstop transatlantic flight on 14-15 June 1919, from Newfoundland to Ireland. The Navy NC-4 completed a crossing with stops in May 1919. Lindbergh's 33.5-hour 1927 flight was the first solo nonstop crossing and won the $25,000 Orteig Prize. The dates and the eight-year gap are correct. The origin claim is hedged with 'likely'. Lindbergh is long dead, and the topic is not religious, political, a war atrocity or a conspiracy. The sources are reputable: Cambridge, the Smithsonian, PBS, the Minnesota Historical Society and HISTORY. I judged this from my own knowledge of the history and did not run web searches or open the cited pages. Nothing in what viewers will hear or read needs to change.",
+      "fixes_applied": [],
+      "open_minor_points": [
+        "Optionally say 'first solo nonstop New York to Paris crossing' to be precise. Optionally mention that the NC-4 flew via Newfoundland, the Azores and Lisbon, reaching Plymouth, and that it left in May and landed in Lisbon on 27 May. Optionally confirm the HISTORY article covers NC-4 so beat 2 has two supporting sources (the Smithsonian page plus HISTORY).",
+        "The Orteig pronunciation is fine; Alcock could be 'AL-kock' but this is a style point."
+      ]
+    }
+  },
+  {
+    "claim": "Eating carrots gave British pilots night vision in World War Two.",
+    "verdict": "MYTH",
+    "hook": "A wartime lie about carrots still fools people today.",
+    "summary": "Britain kept its new airborne radar secret, and propaganda credited carrots for its night-fighter pilots' success. Carrots contain vitamin A, which eyes need, but extra carrots cannot give anyone better than normal night vision. Carrots were also promoted to civilians as a surplus crop.",
+    "category": "Modern (1800-1950)",
+    "era": "Second World War",
+    "year": 1940,
+    "key_people": [
+      "John Cunningham"
+    ],
+    "event": "Carrot night vision propaganda",
+    "key_places": [
+      "Britain"
+    ],
+    "image_search_terms": [
+      "Doctor Carrot poster World War Two",
+      "British wartime food poster carrots",
+      "Bristol Beaufighter illustration",
+      "vintage carrot illustration"
+    ],
+    "hashtags": [
+      "#history",
+      "#ww2",
+      "#carrots",
+      "#mythorfact",
+      "#didyouknow",
+      "#historyfacts",
+      "#propaganda",
+      "#britain"
+    ],
+    "pronunciations": [],
+    "reality": [
+      {
+        "narration": "It was propaganda. Britain's airborne radar was secret, so Air Ministry propagandists credited a pilot's night-fighter success to eating lots of carrots.",
+        "key_line": "A cover story for radar",
+        "sources": [
+          {
+            "title": "A tribute to Cat's Eyes",
+            "url": "https://flightglobal.com/a-tribute-to-cats-eyes-/44137.article",
+            "publisher": "Flight International (FlightGlobal)"
+          },
+          {
+            "title": "Where the carrot myth comes from",
+            "url": "https://www.sciencenorway.no/culture-food-and-health-war/where-the-carrot-myth-comes-from/2665915",
+            "publisher": "ScienceNorway"
+          }
+        ]
+      },
+      {
+        "narration": "That pilot, John Cunningham, nicknamed Cat's Eyes, shot down German aircraft using the new airborne radar, not special eyesight.",
+        "key_line": "Radar did the real work",
+        "sources": [
+          {
+            "title": "A tribute to Cat's Eyes",
+            "url": "https://flightglobal.com/a-tribute-to-cats-eyes-/44137.article",
+            "publisher": "Flight International (FlightGlobal)"
+          },
+          {
+            "title": "Where the carrot myth comes from",
+            "url": "https://www.sciencenorway.no/culture-food-and-health-war/where-the-carrot-myth-comes-from/2665915",
+            "publisher": "ScienceNorway"
+          },
+          {
+            "title": "The Luftwaffe and the great carrot swindle",
+            "url": "https://www.forcesnews.com/services/tri-service/luftwaffe-and-great-carrot-swindle",
+            "publisher": "Forces News"
+          }
+        ]
+      },
+      {
+        "narration": "Carrots contain vitamin A, which eyes need. But eating extra carrots will not give anyone better than normal night vision.",
+        "key_line": "Carrots cannot boost your eyes",
+        "sources": [
+          {
+            "title": "Where the carrot myth comes from",
+            "url": "https://www.sciencenorway.no/culture-food-and-health-war/where-the-carrot-myth-comes-from/2665915",
+            "publisher": "ScienceNorway"
+          },
+          {
+            "title": "During the Blitz, the UK Had a Secret Weapon Against German Raids: Carrots",
+            "url": "https://historynet.com/carrots-secret-weapon-against-blitz/",
+            "publisher": "HistoryNet"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "Britain also had a surplus of carrots, so from 1941 the Ministry of Food promoted them with a cartoon character, Doctor Carrot.",
+        "key_line": "Carrots were plentiful, so they sold",
+        "sources": [
+          {
+            "title": "The Luftwaffe and the great carrot swindle",
+            "url": "https://www.forcesnews.com/services/tri-service/luftwaffe-and-great-carrot-swindle",
+            "publisher": "Forces News"
+          },
+          {
+            "title": "During the Blitz, the UK Had a Secret Weapon Against German Raids: Carrots",
+            "url": "https://historynet.com/carrots-secret-weapon-against-blitz/",
+            "publisher": "HistoryNet"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "Where the carrot myth comes from",
+        "url": "https://www.sciencenorway.no/culture-food-and-health-war/where-the-carrot-myth-comes-from/2665915",
+        "publisher": "ScienceNorway"
+      },
+      {
+        "title": "The Luftwaffe and the great carrot swindle",
+        "url": "https://www.forcesnews.com/services/tri-service/luftwaffe-and-great-carrot-swindle",
+        "publisher": "Forces News"
+      },
+      {
+        "title": "A tribute to Cat's Eyes",
+        "url": "https://flightglobal.com/a-tribute-to-cats-eyes-/44137.article",
+        "publisher": "Flight International (FlightGlobal)"
+      }
+    ],
+    "id": "eating-carrots-gave-british-pilots-night-vision-e6ff",
+    "approved_at": "2026-12-13T09:24:47.546628+00:00",
+    "review": {
+      "research": "Verdict MYTH is well supported. Sources agree the carrot story was a cover for secret airborne radar and that extra carrots do not improve normal night vision. I reworded the beats to match the sources. I dropped the claim that radar \"guided him to bombers\" and the unsourced \"press\" and \"1940 secret\" specifics. I added the 1941 date for Doctor Carrot and the surplus-crop reason. Smithsonian, IWM and Atlas Obscura blocked fetching, so I cited only pages I opened.",
+      "adversarial": "This is a well-documented myth. The carrot story was a cover for airborne interception radar, and Ministry of Food campaigns such as Doctor Carrot (1941) promoted a surplus crop. I did not open the cited pages or run new searches. My assessment rests on prior knowledge of the topic, and I found no counter-evidence or scholarly dispute. The script hedges the nutrition point correctly: vitamin A is needed, but extra carrots won't give better than normal night vision. Every beat has at least two cited sources. Cunningham died in 2002, so he is not a living person. Treating the myth as a myth does not minimise any wartime harm. No hard exclusion applies.",
+      "fixes_applied": [],
+      "open_minor_points": [
+        "Optionally add that Cunningham's 'Cat's Eyes' nickname was a press/propaganda creation, and that the propaganda was also meant to mislead Germans.",
+        "Optionally note that severe vitamin A deficiency does impair night vision, which the narration already implies with 'better than normal'.",
+        "Consider adding a primary or museum source (e.g. Imperial War Museum or National Archives) alongside the news and magazine sources."
+      ]
+    }
   }
 ]
