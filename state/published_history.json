@@ -1123,5 +1123,13 @@
     "container_id": "17994800039899023",
     "media_id": "18113027159249073",
     "published_at": "2026-12-13T15:11:25.615704+00:00"
+  },
+  {
+    "run_key": "2026-12-14-1",
+    "date_ist": "2026-12-14",
+    "slot": 1,
+    "status": "failed",
+    "error": "Instagram API 500: An unknown error has occurred.",
+    "failed_at": "2026-12-14T05:41:58.155759+00:00"
   }
 ]
