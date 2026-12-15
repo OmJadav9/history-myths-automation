@@ -1217,5 +1217,13 @@
     "container_id": "17995471664899023",
     "media_id": "18070168754539272",
     "published_at": "2026-12-15T17:09:50.465333+00:00"
+  },
+  {
+    "run_key": "2026-12-15-4",
+    "date_ist": "2026-12-15",
+    "slot": 4,
+    "status": "failed",
+    "error": "success: You've hit your weekly limit · resets 3pm (UTC)",
+    "failed_at": "2026-12-15T17:09:54.381758+00:00"
   }
 ]
