@@ -1227,14 +1227,6 @@
     "failed_at": "2026-12-16T08:00:55.501212+00:00"
   },
   {
-    "run_key": "2026-12-16-2",
-    "date_ist": "2026-12-16",
-    "slot": 2,
-    "status": "failed",
-    "error": "success: You've hit your weekly limit · resets 3pm (UTC)",
-    "failed_at": "2026-12-16T08:01:05.364900+00:00"
-  },
-  {
     "run_key": "2026-12-16-1",
     "date_ist": "2026-12-16",
     "slot": 1,
@@ -1256,5 +1248,25 @@
     "container_id": "17995805957899023",
     "media_id": "18475807108191703",
     "published_at": "2026-12-16T19:00:05.333447+00:00"
+  },
+  {
+    "run_key": "2026-12-16-2",
+    "date_ist": "2026-12-16",
+    "slot": 2,
+    "myth_id": "king-canute-believed-he-could-command-the-tide-t-0bb1",
+    "claim": "King Canute believed he could command the tide to stop.",
+    "event": "King Canute and the tide (undated anecdote; 1035 is the year Canute died)",
+    "key_people": [
+      "Canute",
+      "Henry of Huntingdon"
+    ],
+    "category": "Medieval",
+    "verdict": "MYTH",
+    "caption_head": "The king who 'ordered the sea' was making the opposite point",
+    "voice_engine": "edge-tts",
+    "render_seconds": 92.8,
+    "duration_seconds": 60.3,
+    "status": "pending",
+    "container_id": "17995806905899023"
   }
 ]
