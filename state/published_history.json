@@ -1337,5 +1337,25 @@
     "container_id": "17995941041899023",
     "media_id": "18450225856178294",
     "published_at": "2026-12-17T07:30:48.128286+00:00"
+  },
+  {
+    "run_key": "2026-12-17-4",
+    "date_ist": "2026-12-17",
+    "slot": 4,
+    "myth_id": "queen-victoria-started-the-tradition-of-white-we-67ad",
+    "claim": "Queen Victoria started the tradition of white wedding dresses.",
+    "event": "Queen Victoria's wedding dress",
+    "key_people": [
+      "Queen Victoria",
+      "Mary, Queen of Scots"
+    ],
+    "category": "Modern (1800-1950)",
+    "verdict": "MYTH",
+    "caption_head": "Brides wore white long before 1840.\n\nQueen Victoria wore whi",
+    "voice_engine": "edge-tts",
+    "render_seconds": 66.0,
+    "duration_seconds": 60.6,
+    "status": "pending",
+    "container_id": "17996091023899023"
   }
 ]
