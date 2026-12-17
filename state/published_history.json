@@ -1292,5 +1292,26 @@
     "container_id": "17995874531899023",
     "media_id": "17898370470433817",
     "published_at": "2026-12-17T01:02:44.146150+00:00"
+  },
+  {
+    "run_key": "2026-12-17-1",
+    "date_ist": "2026-12-17",
+    "slot": 1,
+    "myth_id": "henry-viii-wrote-greensleeves-d556",
+    "claim": "Henry VIII wrote Greensleeves.",
+    "event": "Authorship of Greensleeves",
+    "key_people": [
+      "Henry VIII",
+      "Anne Boleyn",
+      "Richard Jones"
+    ],
+    "category": "Early Modern",
+    "verdict": "MYTH",
+    "caption_head": "A king, a love song, and a timeline that doesn't fit.\n\nGreen",
+    "voice_engine": "edge-tts",
+    "render_seconds": 64.8,
+    "duration_seconds": 55.7,
+    "status": "pending",
+    "container_id": "17995937975899023"
   }
 ]
