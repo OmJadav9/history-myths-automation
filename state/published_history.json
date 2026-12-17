@@ -1270,5 +1270,25 @@
     "container_id": "17995806905899023",
     "media_id": "18487933579113255",
     "published_at": "2026-12-16T19:07:08.818661+00:00"
+  },
+  {
+    "run_key": "2026-12-16-4",
+    "date_ist": "2026-12-16",
+    "slot": 4,
+    "myth_id": "henry-ford-invented-the-assembly-line-3382",
+    "claim": "Henry Ford invented the assembly line.",
+    "event": "Rise of the assembly line",
+    "key_people": [
+      "Henry Ford",
+      "Ransom Olds"
+    ],
+    "category": "Modern (1800-1950)",
+    "verdict": "MYTH",
+    "caption_head": "Ford made it famous. He did not start it.\n\nRansom Olds was u",
+    "voice_engine": "piper",
+    "render_seconds": 89.1,
+    "duration_seconds": 56.8,
+    "status": "pending",
+    "container_id": "17995874531899023"
   }
 ]
