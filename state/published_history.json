@@ -1355,7 +1355,9 @@
     "voice_engine": "edge-tts",
     "render_seconds": 66.0,
     "duration_seconds": 60.6,
-    "status": "pending",
-    "container_id": "17996091023899023"
+    "status": "published",
+    "container_id": "17996091023899023",
+    "media_id": "18037322120886220",
+    "published_at": "2026-12-17T19:24:35.583704+00:00"
   }
 ]
