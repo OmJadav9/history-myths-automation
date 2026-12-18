@@ -1359,5 +1359,25 @@
     "container_id": "17996091023899023",
     "media_id": "18037322120886220",
     "published_at": "2026-12-17T19:24:35.583704+00:00"
+  },
+  {
+    "run_key": "2026-12-18-1",
+    "date_ist": "2026-12-18",
+    "slot": 1,
+    "myth_id": "arabic-numerals-were-invented-by-the-arabs-a753",
+    "claim": "Arabic numerals were invented by the Arabs.",
+    "event": "Gwalior inscription with dated zero",
+    "key_people": [
+      "Al-Khwarizmi",
+      "Fibonacci"
+    ],
+    "category": "Indian History",
+    "verdict": "MYTH",
+    "caption_head": "The numbers you use daily have a surprising birthplace.\n\nThe",
+    "voice_engine": "edge-tts",
+    "render_seconds": 83.5,
+    "duration_seconds": 68.1,
+    "status": "pending",
+    "container_id": "17996198963899023"
   }
 ]
