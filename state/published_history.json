@@ -1402,5 +1402,26 @@
     "container_id": "17996200148899023",
     "media_id": "18119749883113727",
     "published_at": "2026-12-18T09:01:40.591376+00:00"
+  },
+  {
+    "run_key": "2026-12-18-4",
+    "date_ist": "2026-12-18",
+    "slot": 4,
+    "myth_id": "johannes-gutenberg-invented-printing-45e9",
+    "claim": "Johannes Gutenberg invented printing.",
+    "event": "Invention of movable type printing",
+    "key_people": [
+      "Johannes Gutenberg",
+      "Bi Sheng",
+      "Shen Kuo"
+    ],
+    "category": "Early Modern",
+    "verdict": "MYTH",
+    "caption_head": "Printing is older than Gutenberg by centuries.\n\nWoodblock pr",
+    "voice_engine": "edge-tts",
+    "render_seconds": 73.0,
+    "duration_seconds": 59.2,
+    "status": "pending",
+    "container_id": "17996339135899023"
   }
 ]
