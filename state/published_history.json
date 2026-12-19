@@ -1425,5 +1425,26 @@
     "container_id": "17996339135899023",
     "media_id": "17910102396355417",
     "published_at": "2026-12-18T20:44:34.306889+00:00"
+  },
+  {
+    "run_key": "2026-12-19-1",
+    "date_ist": "2026-12-19",
+    "slot": 1,
+    "myth_id": "the-dutch-bought-manhattan-for-24-dollars-of-bea-0af1",
+    "claim": "The Dutch bought Manhattan for 24 dollars of beads.",
+    "event": "Purchase of Manhattan",
+    "key_people": [
+      "Peter Minuit",
+      "Pieter Schaghen",
+      "Edmund Bailey O'Callaghan"
+    ],
+    "category": "Early Modern",
+    "verdict": "MYTH",
+    "caption_head": "The famous 24 dollar deal never happened that way.\n\nA Dutch ",
+    "voice_engine": "edge-tts",
+    "render_seconds": 104.7,
+    "duration_seconds": 66.4,
+    "status": "pending",
+    "container_id": "17996411477899023"
   }
 ]
