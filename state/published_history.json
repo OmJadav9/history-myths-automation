@@ -1448,5 +1448,24 @@
     "container_id": "17996411477899023",
     "media_id": "17959519938274281",
     "published_at": "2026-12-19T05:07:23.784811+00:00"
+  },
+  {
+    "run_key": "2026-12-19-2",
+    "date_ist": "2026-12-19",
+    "slot": 2,
+    "myth_id": "the-iron-pillar-of-delhi-has-never-rusted-bbc7",
+    "claim": "The Iron Pillar of Delhi has never rusted.",
+    "event": "The Iron Pillar of Delhi",
+    "key_people": [
+      "Chandragupta II"
+    ],
+    "category": "Indian History",
+    "verdict": "MYTH",
+    "caption_head": "An iron pillar about 1,600 years old still stands. Never rus",
+    "voice_engine": "edge-tts",
+    "render_seconds": 72.0,
+    "duration_seconds": 54.6,
+    "status": "pending",
+    "container_id": "17996474063899023"
   }
 ]
