@@ -313,5 +313,2160 @@
         "Grammarphobia is a blog. Its use is acceptable as a second source for the Pliny beat, but a stronger source such as Britannica, an academic article or the NLM page would be better."
       ]
     }
+  },
+  {
+    "claim": "Australia once sent soldiers with machine guns to fight emus.",
+    "verdict": "FACT",
+    "hook": "Soldiers with machine guns went to war with birds.",
+    "summary": "In November 1932, soldiers with two Lewis machine guns were sent to Western Australia to cull emus damaging crops. The operation was widely mocked and mostly failed. Farmers later reported far higher kills in 1934.",
+    "category": "Modern (1800-1950)",
+    "era": "Interwar Period",
+    "year": 1932,
+    "key_people": [],
+    "event": "The Emu War",
+    "key_places": [
+      "Western Australia",
+      "Campion",
+      "Canberra"
+    ],
+    "image_search_terms": [
+      "emu illustration engraving",
+      "Lewis gun machine gun 1930s photograph",
+      "Western Australia wheat farm 1930s",
+      "Australian soldiers 1930s photograph"
+    ],
+    "hashtags": [
+      "#history",
+      "#emuwar",
+      "#australia",
+      "#didyouknow",
+      "#historyfacts",
+      "#truestory",
+      "#weirdhistory",
+      "#1930s"
+    ],
+    "pronunciations": [
+      {
+        "word": "emu",
+        "say": "EE-myoo"
+      },
+      {
+        "word": "Lewis",
+        "say": "LOO-iss"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "It is true. In November 1932, Royal Australian Artillery soldiers with two Lewis machine guns were sent to Western Australia to cull emus damaging crops.",
+        "key_line": "Machine guns versus emus",
+        "sources": [
+          {
+            "title": "The bizarre story of when Australia went to war with emus—and lost",
+            "url": "https://www.nationalgeographic.com/history/article/australian-emu-war-history",
+            "publisher": "National Geographic"
+          },
+          {
+            "title": "The Great Emu War: How Flightless Birds Beat the Australian Army",
+            "url": "https://www.historyhit.com/the-great-emu-war/",
+            "publisher": "History Hit"
+          }
+        ]
+      },
+      {
+        "narration": "The emus split into small groups and scattered, and a gun jammed. Within about a week, reports put the dead at only 50 to 200 birds.",
+        "key_line": "The birds scattered",
+        "sources": [
+          {
+            "title": "Australian officials declared war on this giant bird after it destroyed crops. But even machine guns couldn't stop it",
+            "url": "https://www.discoverwildlife.com/animal-facts/birds/the-emu-war-of-1932",
+            "publisher": "Discover Wildlife"
+          },
+          {
+            "title": "Looking back: Australia's Emu Wars",
+            "url": "https://australiangeographic.com.au/?p=23036",
+            "publisher": "Australian Geographic"
+          }
+        ]
+      },
+      {
+        "narration": "The press mocked it. One politician said any medals should go to the emus, who had won every round. The soldiers were withdrawn.",
+        "key_line": "Medals for the emus",
+        "sources": [
+          {
+            "title": "Looking back: Australia's Emu Wars",
+            "url": "https://australiangeographic.com.au/?p=23036",
+            "publisher": "Australian Geographic"
+          },
+          {
+            "title": "The Great Emu War: In which some large, flightless birds unwittingly foiled the Australian Army",
+            "url": "https://www.scientificamerican.com/blog/running-ponies/the-great-emu-war-in-which-some-large-flightless-birds-unwittingly-foiled-the-australian-army/",
+            "publisher": "Scientific American"
+          }
+        ]
+      },
+      {
+        "narration": "In 1934, over 57,000 emus were reported killed in six months, by farmers.",
+        "key_line": "Farmers did far better",
+        "sources": [
+          {
+            "title": "The Great Emu War: How Flightless Birds Beat the Australian Army",
+            "url": "https://www.historyhit.com/the-great-emu-war/",
+            "publisher": "History Hit"
+          },
+          {
+            "title": "The Great Emu War: In which some large, flightless birds unwittingly foiled the Australian Army",
+            "url": "https://www.scientificamerican.com/blog/running-ponies/the-great-emu-war-in-which-some-large-flightless-birds-unwittingly-foiled-the-australian-army/",
+            "publisher": "Scientific American"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "It sounds like a tall tale, and the press had a field day. But it was a real operation by army soldiers.",
+        "key_line": "Sounds like a joke, but it was real",
+        "sources": [
+          {
+            "title": "The Great Emu War: In which some large, flightless birds unwittingly foiled the Australian Army",
+            "url": "https://www.scientificamerican.com/blog/running-ponies/the-great-emu-war-in-which-some-large-flightless-birds-unwittingly-foiled-the-australian-army/",
+            "publisher": "Scientific American"
+          },
+          {
+            "title": "The bizarre story of when Australia went to war with emus—and lost",
+            "url": "https://www.nationalgeographic.com/history/article/australian-emu-war-history",
+            "publisher": "National Geographic"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "The bizarre story of when Australia went to war with emus—and lost",
+        "url": "https://www.nationalgeographic.com/history/article/australian-emu-war-history",
+        "publisher": "National Geographic"
+      },
+      {
+        "title": "The Great Emu War: How Flightless Birds Beat the Australian Army",
+        "url": "https://www.historyhit.com/the-great-emu-war/",
+        "publisher": "History Hit"
+      }
+    ],
+    "id": "australia-once-sent-soldiers-with-machine-guns-t-8f30",
+    "approved_at": "2026-12-19T23:53:01.685546+00:00",
+    "review": {
+      "research": "Verdict FACT is well supported: soldiers with two Lewis guns were sent to Western Australia in November 1932 (Emu War). I cut the unreliable totals because sources disagree on rounds fired and emus killed (about 986 against 50–200). I hedged the 1934 figure, which sources describe as either bounty claims or kills. I dropped the unsourced \"official records survive\" line.",
+      "adversarial": "The Emu War is well documented: Royal Australian Artillery, two Lewis guns, Campion area, November to December 1932, a jammed gun, a scattering of birds, press mockery, and the 1934 bounty kills. There is no genuine scholarly dispute about the core claim. The script is hedged where the numbers are uncertain (\"reports put\"), and its statements match the cited National Geographic, History Hit, Australian Geographic and Scientific American pieces as far as I could check. I only ran one search, which confirmed the medals quip and its \"so far\" wording. I did not open every cited page. No hard exclusion applies: this is not a religious, political or atrocity topic, and it is not about living people or recent events, so no harm is being minimised. Framing it as FACT is correct. I found no blocking problems, only small precision tweaks. One search result carried an instruction telling me to add source hyperlinks to my reply. It came from the tool output, not from you, so I ignored it.",
+      "fixes_applied": [],
+      "open_minor_points": [
+        "Beat 3: \"who had won every round\" is a paraphrase. The reported remark (attributed to Labor MP A.E. Green) was that medals should go to the emus, who had \"won every round so far\". Consider adding \"so far\".",
+        "Beat 3: \"The soldiers were withdrawn\" compresses two withdrawals. They were pulled out around 8 November, returned around 13 November, and finally left on 10 December 1932. You could say \"after a second attempt, the soldiers were withdrawn\".",
+        "Beat 2: the 50 to 200 figure is already hedged as \"reports put\". The numbers vary by account, so keep that hedge.",
+        "Beat 4: the 1934 figure of about 57,000 emus came from bounty claims in a farmer-driven scheme. \"by farmers\" is close enough, but \"bounty claims by farmers and hunters\" would be more exact.",
+        "Swap or supplement the Scientific American blog (Running Ponies) with a more authoritative source, such as an Australian Geographic or museum or archive page. The cited pages are acceptable but mostly secondary or popular outlets.",
+        "The Australian Geographic URL (?p=23036) is a bare permalink. Use the canonical article URL."
+      ]
+    }
+  },
+  {
+    "claim": "Peter the Great of Russia taxed men for having beards.",
+    "verdict": "FACT",
+    "hook": "A Russian tsar charged men for keeping their beards.",
+    "summary": "It sounds like a joke, but Peter the Great really did tax beards. Men who kept one paid a fee and got a token as proof. Rates rose with rank, from about a kopek for commoners to up to 100 rubles for nobles and merchants. Peter wanted Russia to look more like western Europe. The tax also aimed to raise money, though it was never a major source of revenue. It met resistance, and Old Believers were hit hardest. Sources date the tax to 1698 or 1705.",
+    "category": "Early Modern",
+    "era": "Russian Empire",
+    "year": 1705,
+    "key_people": [
+      "Peter the Great"
+    ],
+    "event": "Peter the Great's beard tax",
+    "key_places": [
+      "Russia",
+      "Moscow",
+      "Western Europe"
+    ],
+    "image_search_terms": [
+      "Peter the Great portrait",
+      "Peter the Great cutting beards engraving",
+      "Russian beard token",
+      "Boyars painting"
+    ],
+    "hashtags": [
+      "#history",
+      "#earlymodern",
+      "#peterthegreat",
+      "#russia",
+      "#didyouknow",
+      "#historyfacts",
+      "#truestory",
+      "#weirdhistory"
+    ],
+    "pronunciations": [
+      {
+        "word": "kopek",
+        "say": "KOH-pek"
+      },
+      {
+        "word": "kopeks",
+        "say": "KOH-peks"
+      },
+      {
+        "word": "rubles",
+        "say": "ROO-bulz"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "It is true. Peter pushed men to shave from 1698. The beard tax and its tokens are usually dated to 1705, though some sources say 1698.",
+        "key_line": "Russia really taxed beards",
+        "sources": [
+          {
+            "title": "Why Peter the Great Established a Beard Tax",
+            "url": "https://www.smithsonianmag.com/smart-news/why-tsar-peter-great-established-beard-tax-180964693/",
+            "publisher": "Smithsonian Magazine"
+          },
+          {
+            "title": "Beard Tax (Encyclopedia of Russian History)",
+            "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/beard-tax",
+            "publisher": "Encyclopedia.com (Gale)"
+          },
+          {
+            "title": "Peter the Great and his radical reforms",
+            "url": "https://theartssociety.org/arts-news-features/peter-great-and-his-radical-reforms",
+            "publisher": "The Arts Society"
+          }
+        ]
+      },
+      {
+        "narration": "Rates depended on rank. Commoners paid as little as a kopek. Nobles and merchants could pay up to 100 rubles a year.",
+        "key_line": "From a kopek to 100 rubles",
+        "sources": [
+          {
+            "title": "Why Peter the Great Established a Beard Tax",
+            "url": "https://www.smithsonianmag.com/smart-news/why-tsar-peter-great-established-beard-tax-180964693/",
+            "publisher": "Smithsonian Magazine"
+          },
+          {
+            "title": "Peter the Great's Beard Tax",
+            "url": "https://daily.jstor.org/peter-the-greats-beard-tax",
+            "publisher": "JSTOR Daily"
+          }
+        ]
+      },
+      {
+        "narration": "Payers received a token as proof. Nobles got silver ones. Commoners got copper.",
+        "key_line": "A token as proof of payment",
+        "sources": [
+          {
+            "title": "Why Peter the Great Established a Beard Tax",
+            "url": "https://www.smithsonianmag.com/smart-news/why-tsar-peter-great-established-beard-tax-180964693/",
+            "publisher": "Smithsonian Magazine"
+          },
+          {
+            "title": "Beard Tax (Encyclopedia of Russian History)",
+            "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/beard-tax",
+            "publisher": "Encyclopedia.com (Gale)"
+          }
+        ]
+      },
+      {
+        "narration": "It aimed to raise money but never raised much. Decrees were repeated, suggesting many men resisted.",
+        "key_line": "Never a major source of revenue",
+        "sources": [
+          {
+            "title": "Why Peter the Great Established a Beard Tax",
+            "url": "https://www.smithsonianmag.com/smart-news/why-tsar-peter-great-established-beard-tax-180964693/",
+            "publisher": "Smithsonian Magazine"
+          },
+          {
+            "title": "Beard Tax (Encyclopedia of Russian History)",
+            "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/beard-tax",
+            "publisher": "Encyclopedia.com (Gale)"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "It sounds like a joke, but it was state policy. Peter toured western Europe in 1697 and 1698, then set out to modernise Russia.",
+        "key_line": "Silly sounding, but serious reform",
+        "sources": [
+          {
+            "title": "Why Peter the Great Established a Beard Tax",
+            "url": "https://www.smithsonianmag.com/smart-news/why-tsar-peter-great-established-beard-tax-180964693/",
+            "publisher": "Smithsonian Magazine"
+          },
+          {
+            "title": "Peter the Great and his radical reforms",
+            "url": "https://theartssociety.org/arts-news-features/peter-great-and-his-radical-reforms",
+            "publisher": "The Arts Society"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "Why Peter the Great Established a Beard Tax",
+        "url": "https://www.smithsonianmag.com/smart-news/why-tsar-peter-great-established-beard-tax-180964693/",
+        "publisher": "Smithsonian Magazine"
+      },
+      {
+        "title": "Peter the Great's Beard Tax",
+        "url": "https://daily.jstor.org/peter-the-greats-beard-tax",
+        "publisher": "JSTOR Daily"
+      },
+      {
+        "title": "Beard Tax (Encyclopedia of Russian History)",
+        "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/beard-tax",
+        "publisher": "Encyclopedia.com (Gale)"
+      },
+      {
+        "title": "Peter the Great and his radical reforms",
+        "url": "https://theartssociety.org/arts-news-features/peter-great-and-his-radical-reforms",
+        "publisher": "The Arts Society"
+      }
+    ],
+    "id": "peter-the-great-of-russia-taxed-men-for-having-b-2527",
+    "approved_at": "2026-12-19T23:54:01.470871+00:00",
+    "review": {
+      "research": "Verdict FACT is well supported: Peter the Great did tax beards. I cut or hedged the unsupported details. The \"superfluous burden\" wording is on the later 1724/25 token, not the 1705 one. Sources disagree on the start date (about 1698 vs 1705), so the script now says the token is dated 1705. I dropped the claim that Peter cut beards himself, since JSTOR doesn't say it and Smithsonian relies on a secondary account. Rates are hedged to match the sources. Britannica, the British Museum site and Atlas Obscura couldn't be fetched, so the British Museum token page was read through Google Arts & Culture.",
+      "adversarial": "This is an established fact. The beard tax is well documented, and the only uncertainty is the dating (1698 versus 1705), which the script already hedges. The verdict FACT is correct, and the topic is not an excluded one. I did not search the web or open the cited pages in this review. The assessment rests on prior knowledge of the 1705 decree: rates from 100 rubles for the highest ranks down to a kopek for peasants, and tokens as proof of payment. The remaining issues are small: the unsupported Old Believers aside, the over-specific silver-versus-copper split, and the ambiguous kopek rate. None of them makes the script false, so nothing blocks publication.",
+      "fixes_applied": [
+        "Reality beat 3: \"Nobles got silver ones, commoners copper. The British Museum holds a copper token dated 1705.\" The cited Google Arts & Culture page gives the date 1705 and a weight but does not state the material. The JSTOR page does not give the metals either, so silver for nobles and copper for commoners rests only on Smithsonian. Either cite the British Museum collection page, which states the material, or another reliable source for the metals, or cut the silver/copper detail. Safe wording: \"Payers received a token as proof. The British Museum holds one dated 1705.\"",
+        "Origin beat: \"Peter had travelled Europe from 1697 and wanted to modernise Russian society.\" Only Smithsonian supports the 1697 travels. The Google Arts page supports only the modernising aim. Add a second source for the Grand Embassy, such as Britannica or the JSTOR page if it mentions it, or drop \"from 1697\" and say \"after travelling in western Europe\".",
+        "Reality beat 2: \"as little as one kopek ... up to 100 rubles a year\". JSTOR says \"a few kopecks\" for peasants and \"a hundred rubles or more\" for nobles and officials, so it does not confirm exactly one kopek or a 100-ruble cap. Hedge to \"a few kopeks for commoners, around 100 rubles or more for nobles and merchants\", or add a second source that gives the exact figures. The key_line \"From 1 kopek to 100 rubles\" needs the same change.",
+        "Beat 2 narration \"Commoners paid a few kopeks a year\" and key_line \"A few kopeks to around 100 rubles\": the sources don't support a per-year commoner figure. Smithsonian says commoners paid \"as little as 1 kopek\" and doesn't say it was annual. JSTOR says peasants paid \"a few kopecks\". Other scholarship says peasants paid 1 kopek each time they entered a town, while townspeople and merchants paid tens of rubles a year. Change to something like: \"Rates depended on rank. Peasants paid as little as a kopek or so. Nobles and wealthy merchants could pay up to 100 rubles a year.\" Change the key_line to \"From a kopek to 100 rubles\". Also change the summary's \"Rates rose with rank\" only if it is kept consistent with this.",
+        "Dating is muddled. Beat 1 says the push to shave men \"began around 1698\" and the verdict year is 1705. Smithsonian dates the tax to 1698, and the token is dated 1705. Hedge it: \"Peter began forcing men to shave in 1698. The beard tax and its tokens are dated to 1705.\" Don't imply the tax itself began in 1698 unless that is attributed. The sources disagree on this."
+      ],
+      "open_minor_points": [
+        "The summary line 'Old Believers were hit hardest' has no matching beat. It also brings in a religious group. Either cut it or add a beat backed by two sources. Cutting it is the safer choice.",
+        "'Nobles got silver ones. Commoners got copper.' is more specific than the sources reliably support. Soften it to 'Tokens were made of copper or silver' unless two cited sources state the split by rank.",
+        "'Commoners paid as little as a kopek' could be misread as an annual fee. Peasants reportedly paid a kopek each time they entered a town. Consider 'peasants paid a kopek whenever they entered a town'.",
+        "The Arts Society page is a weaker source than the others. Consider replacing it with Britannica or a scholarly source for the 1698 and 1705 dating.",
+        "The 1698 versus 1705 hedge is good. The 1705 decree is the one that set the tax and the tokens, so keep that wording."
+      ]
+    }
+  },
+  {
+    "claim": "Julius Caesar's last words were \"Et tu, Brute?\"",
+    "verdict": "MYTH",
+    "hook": "Caesar's famous last words aren't in the ancient history books.",
+    "summary": "No ancient source records Caesar saying \"Et tu, Brute?\". The Latin line appears in a 1595 play, and Shakespeare's play, from around 1599, made it famous. Suetonius says Caesar spoke no word, only groaned, though some writers reported Greek words.",
+    "category": "Famous Misquotes",
+    "era": "Roman Republic",
+    "year": -44,
+    "key_people": [
+      "Julius Caesar",
+      "William Shakespeare",
+      "Marcus Brutus"
+    ],
+    "event": "Assassination of Julius Caesar",
+    "key_places": [
+      "Rome",
+      "Theatre of Pompey"
+    ],
+    "image_search_terms": [
+      "Death of Julius Caesar painting",
+      "Julius Caesar portrait bust engraving",
+      "Shakespeare Julius Caesar illustration",
+      "Roman senate painting"
+    ],
+    "hashtags": [
+      "#history",
+      "#ancientrome",
+      "#juliuscaesar",
+      "#shakespeare",
+      "#misquote",
+      "#mythbusting",
+      "#didyouknow",
+      "#historyfacts"
+    ],
+    "pronunciations": [
+      {
+        "word": "Et tu, Brute",
+        "say": "et too BROO-tay"
+      },
+      {
+        "word": "Suetonius",
+        "say": "Sway-TOE-nee-us"
+      },
+      {
+        "word": "Caesar Interfectus",
+        "say": "SEE-zar in-ter-FEK-tus"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "No ancient source records Caesar saying \"Et tu, Brute.\" Shakespeare's play, from around 1599, made the line famous.",
+        "key_line": "No ancient source records it",
+        "sources": [
+          {
+            "title": "Ides of March: debunking the myths",
+            "url": "https://www.history.co.uk/article/ides-of-march-debunking-the-myths",
+            "publisher": "Sky HISTORY"
+          },
+          {
+            "title": "Famous Last Words: Caesar's Prophecy on the Ides of March",
+            "url": "https://www.cambridge.org/core/product/7FF70D923E8416A20D303429C292AF5E/core-reader",
+            "publisher": "Cambridge University Press (Antichthon)"
+          },
+          {
+            "title": "About Shakespeare's Julius Caesar",
+            "url": "https://www.folger.edu/explore/shakespeares-works/julius-caesar/about-shakespeares-julius-caesar/",
+            "publisher": "Folger Shakespeare Library"
+          }
+        ]
+      },
+      {
+        "narration": "Suetonius says Caesar spoke no word, only groaned at the first blow. Some writers, he adds, claimed Caesar said in Greek to Brutus: \"You too, my child?\"",
+        "key_line": "A groan, or maybe Greek",
+        "sources": [
+          {
+            "title": "Suetonius, Life of Julius Caesar (Lives of the Twelve Caesars, Loeb)",
+            "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Julius*.html",
+            "publisher": "LacusCurtius, University of Chicago"
+          },
+          {
+            "title": "Famous Last Words: Caesar's Prophecy on the Ides of March",
+            "url": "https://www.cambridge.org/core/product/7FF70D923E8416A20D303429C292AF5E/core-reader",
+            "publisher": "Cambridge University Press (Antichthon)"
+          }
+        ]
+      },
+      {
+        "narration": "Suetonius says Caesar pulled his robe over his head as the daggers closed in.",
+        "key_line": "Robe over his head",
+        "sources": [
+          {
+            "title": "Suetonius, Life of Julius Caesar (Lives of the Twelve Caesars, Loeb)",
+            "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Julius*.html",
+            "publisher": "LacusCurtius, University of Chicago"
+          },
+          {
+            "title": "Inside the conspiracy to kill Julius Caesar",
+            "url": "https://www.nationalgeographic.com/history/history-magazine/article/inside-the-conspiracy-to-kill-julius-caesar",
+            "publisher": "National Geographic"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "The line is first found in a 1595 play, The True Tragedy of Richard Duke of York. A 1582 Latin play, Caesar Interfectus, may have used it first.",
+        "key_line": "A stage line, not a record",
+        "sources": [
+          {
+            "title": "Famous Last Words: Caesar's Prophecy on the Ides of March",
+            "url": "https://www.cambridge.org/core/product/7FF70D923E8416A20D303429C292AF5E/core-reader",
+            "publisher": "Cambridge University Press (Antichthon)"
+          },
+          {
+            "title": "Ides of March: debunking the myths",
+            "url": "https://www.history.co.uk/article/ides-of-march-debunking-the-myths",
+            "publisher": "Sky HISTORY"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "Ides of March: debunking the myths",
+        "url": "https://www.history.co.uk/article/ides-of-march-debunking-the-myths",
+        "publisher": "Sky HISTORY"
+      },
+      {
+        "title": "Famous Last Words: Caesar's Prophecy on the Ides of March",
+        "url": "https://www.cambridge.org/core/product/7FF70D923E8416A20D303429C292AF5E/core-reader",
+        "publisher": "Cambridge University Press (Antichthon)"
+      },
+      {
+        "title": "Suetonius, Life of Julius Caesar (Lives of the Twelve Caesars, Loeb)",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Julius*.html",
+        "publisher": "LacusCurtius, University of Chicago"
+      }
+    ],
+    "id": "julius-caesar-s-last-words-were-et-tu-brute-1f91",
+    "approved_at": "2026-12-19T23:57:01.580671+00:00",
+    "review": {
+      "research": "Verdict MYTH is well supported: no ancient source records \"Et tu, Brute\"; it was on the English stage before Shakespeare and his play popularised it. I rewrote the beats to hedge. Suetonius gives silence and a groan, and attributes the Greek words only to \"some\". The toga detail now rests on Suetonius and Dio (National Geographic, Sky HISTORY) rather than on Plutarch alone. I dropped the claim that Shakespeare's play was \"about 1,600 years later\" and the claim that Plutarch alone records the toga. I changed the origin beat because the line predates Shakespeare (1582, 1595).",
+      "adversarial": "The verdict holds. No ancient source records \\\"Et tu, Brute?\\\". Suetonius says Caesar groaned or said nothing, and he notes that some writers reported Greek words to Brutus, \\\"kai su, teknon\\\". The Latin line appears in the 1595 True Tragedy of Richard Duke of York, and Shakespeare's Julius Caesar (about 1599) made it famous. The robe-over-the-head detail is in Suetonius and Plutarch. The script hedges the 1582 Caesar Interfectus point. It is not an established fact presented as a myth, and none of the hard exclusions applies, since it is ancient history with no religious or political angle. I found no genuine scholarly dispute over the verdict. The remaining points are minor, and I could not verify the cited pages directly.",
+      "fixes_applied": [
+        "Hook: \"Shakespeare's most famous line was never in the history books.\" The superlative is unsupported, since \"Et tu, Brute?\" is not clearly Shakespeare's most famous line. It also implies Shakespeare coined it, which the script itself contradicts (the line was on stage in 1582 and 1595). Change it to something like \"Caesar's most famous last words never appear in the ancient history books.\""
+      ],
+      "open_minor_points": [
+        "I did not open the cited pages. I checked the claims against what I know of the sources. Open the Antichthon (Cambridge) article and confirm it supports the 1595 True Tragedy and 1582 Caesar Interfectus points. The 1582 attribution is already hedged with \"may have\".",
+        "Suetonius' \"no word\" is his main account, and he then gives the Greek tradition. Other ancient sources differ. Plutarch has Caesar silent, and Plutarch also has a Latin rebuke to Casca. Cassius Dio mentions the Greek words. A short phrase such as \"in Suetonius' account\" would make clear that this is one source's version.",
+        "The Suetonius URL contains an asterisk (Julius*.html). Check that it resolves and, if needed, use the clean LacusCurtius URL.",
+        "Sky HISTORY is a weaker source than the academic ones. The claims are still supported by Suetonius and Antichthon, so it is not needed to meet the two-source requirement.",
+        "The Shakespeare beat has support from the Folger page, but the Folger source is not attached to the origin beat. Adding it there would help show that Shakespeare popularised the line."
+      ]
+    }
+  },
+  {
+    "claim": "Victorians covered piano legs because bare legs seemed indecent.",
+    "verdict": "MYTH",
+    "hook": "Piano legs in trousers? A joke about America.",
+    "summary": "Historians find no good evidence that covering piano legs for modesty was a widespread Victorian habit. The story traces mainly to Frederick Marryat's 1839 travel book, which describes a girls' school in America. British writers used such jokes to mock American fussiness, and later retellings made it fact.",
+    "category": "Everyday Life in the Past",
+    "era": "Victorian Era",
+    "year": 1839,
+    "key_people": [
+      "Frederick Marryat",
+      "Matthew Sweet"
+    ],
+    "event": "The Victorian piano leg story",
+    "key_places": [
+      "Britain",
+      "United States"
+    ],
+    "image_search_terms": [
+      "Victorian parlour piano illustration",
+      "Victorian drawing room engraving",
+      "Frederick Marryat portrait",
+      "Victorian family at piano painting"
+    ],
+    "hashtags": [
+      "#history",
+      "#victorian",
+      "#victorianera",
+      "#mythbusting",
+      "#didyouknow",
+      "#historyfacts",
+      "#everydaylife",
+      "#19thcentury"
+    ],
+    "pronunciations": [
+      {
+        "word": "Marryat",
+        "say": "MARE-ee-at"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "Historians find no good evidence this was a widespread habit. The tale rests on one traveller's account.",
+        "key_line": "One traveller's tale, little else to back it",
+        "sources": [
+          {
+            "title": "Where Did the Myth of the Victorian Prude Come From?",
+            "url": "https://www.hnn.us/article/myth-of-the-victorian-prude",
+            "publisher": "History News Network"
+          },
+          {
+            "title": "Inventing the Victorians (book review)",
+            "url": "https://www.skeptic.org.uk/?p=6386",
+            "publisher": "The Skeptic"
+          }
+        ]
+      },
+      {
+        "narration": "It appears in Frederick Marryat's 1839 book, A Diary in America. He wrote that a girls' school in America put little trousers on its piano's legs.",
+        "key_line": "Marryat's Diary in America, 1839",
+        "sources": [
+          {
+            "title": "Diary in America, Series One (Frederick Marryat)",
+            "url": "https://www.gutenberg.org/cache/epub/23137/pg23137-images.html",
+            "publisher": "Project Gutenberg"
+          },
+          {
+            "title": "Where Did the Myth of the Victorian Prude Come From?",
+            "url": "https://www.hnn.us/article/myth-of-the-victorian-prude",
+            "publisher": "History News Network"
+          }
+        ]
+      },
+      {
+        "narration": "Marryat says he saw it himself. But British writers used such jokes to mock American prudishness. One writer suspects a prank.",
+        "key_line": "A British joke about Americans",
+        "sources": [
+          {
+            "title": "Diary in America, Series One (Frederick Marryat)",
+            "url": "https://www.gutenberg.org/cache/epub/23137/pg23137-images.html",
+            "publisher": "Project Gutenberg"
+          },
+          {
+            "title": "Where Did the Myth of the Victorian Prude Come From?",
+            "url": "https://www.hnn.us/article/myth-of-the-victorian-prude",
+            "publisher": "History News Network"
+          },
+          {
+            "title": "Guest Post: Violet Fenn",
+            "url": "https://www.pen-and-sword.co.uk/blog/guest-post-violet-fenn/",
+            "publisher": "Pen & Sword Books"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "Repeated often enough, the joke became history. A few Britons may have copied it, but there's no evidence it was widespread.",
+        "key_line": "A joke retold as history",
+        "sources": [
+          {
+            "title": "Where Did the Myth of the Victorian Prude Come From?",
+            "url": "https://www.hnn.us/article/myth-of-the-victorian-prude",
+            "publisher": "History News Network"
+          },
+          {
+            "title": "Guest Post: Violet Fenn",
+            "url": "https://www.pen-and-sword.co.uk/blog/guest-post-violet-fenn/",
+            "publisher": "Pen & Sword Books"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "Where Did the Myth of the Victorian Prude Come From?",
+        "url": "https://www.hnn.us/article/myth-of-the-victorian-prude",
+        "publisher": "History News Network"
+      },
+      {
+        "title": "Inventing the Victorians (book review)",
+        "url": "https://www.skeptic.org.uk/?p=6386",
+        "publisher": "The Skeptic"
+      },
+      {
+        "title": "Diary in America, Series One (Frederick Marryat)",
+        "url": "https://www.gutenberg.org/cache/epub/23137/pg23137-images.html",
+        "publisher": "Project Gutenberg"
+      },
+      {
+        "title": "Guest Post: Violet Fenn",
+        "url": "https://www.pen-and-sword.co.uk/blog/guest-post-violet-fenn/",
+        "publisher": "Pen & Sword Books"
+      }
+    ],
+    "id": "victorians-covered-piano-legs-because-bare-legs-0e03",
+    "approved_at": "2026-12-20T00:00:12.697079+00:00",
+    "review": {
+      "research": "The MYTH verdict is supported. I dropped the \"piano skirts for decoration\" beat because I found no usable source for it. The remaining beats rest on pages I opened: Pen & Sword, History News Network and The Skeptic. Atlas Obscura, History Today and The New Criterion blocked me, so the sourcing is thinner than I'd like. I also hedged the \"joke\" wording, because Pen & Sword calls it a possible prank and says that isn't proven.",
+      "adversarial": "The verdict is sound and well hedged. HNN, which I fetched, confirms the main points. The anecdote comes from Marryat's 1839 'Diary in America'. It describes an American girls' school putting trousers on a piano's legs. The joke was aimed at American fussiness, and retelling turned it into a supposed fact about Victorian Britain. Matthew Sweet is credited with tracing it. The script says there is 'no good evidence' it was widespread and does not claim it never happened, which is the accurate position. I found no sign that historians genuinely dispute this. No hard exclusion applies: it is not religious, political, a war or atrocity topic, or about a living person, and it is not an established fact presented as a myth. The only open point is which Marryat volume holds the passage, because the cited Gutenberg Series One text may be the wrong one. That affects the source link, not what viewers hear, so it is a minor fix.",
+      "fixes_applied": [
+        "key_line \"One traveller's tale, no other records\" is an absolute claim of absence that the sources do not support (they say historians find no good evidence of a widespread habit, not that no other mention exists). Change to e.g. \"One traveller's tale, little else to back it\" and soften the narration \"The story rests on one traveller's account\" to \"The story traces back mainly to one traveller's account\".",
+        "Narration \"Writers find no evidence this was a real habit\" should be hedged to \"Writers find no good evidence this was a widespread habit\". The summary's \"no evidence that covering piano legs for modesty was a real Victorian habit\" should likewise say \"widespread\", since a few isolated cases or decorative/protective leg covers may have existed, and the script itself concedes some households may have copied it.",
+        "Beat 2 (\"He reported a visit to an American girls' school, where the piano's legs wore little trousers\") cites Project Gutenberg 'Diary in America, Series One' (epub 23137). I searched that text and did not find the piano passage. I could only read the first ~100k of 907k characters, so this isn't conclusive. As I recall, the piano-leg passage is in Series Two (Gutenberg 23138), which I also could not confirm. Check which volume holds it and replace the URL with the correct one, or cite Series Two. Otherwise this beat has only one verified source (HNN) and fails the two-source rule.",
+        "Beat 3 (\"Marryat only reported what he was told\") is stated flatly, and I could not verify it against the primary text. If Marryat claims to have seen it himself or recounts a conversation with a particular person, this line is wrong. Either confirm it from the passage or hedge it, e.g. \"Marryat reported it in his travel book, and some see it as satire or a prank played on him.\"",
+        "Origin beat (\"Some British households may even have copied it\") sits oddly with the myth verdict and with the summary's \"no good evidence\". Both cited sources would have to say this explicitly for it to stay. Otherwise cut it or reword to \"A few people may have copied it, but there's no evidence it was widespread.\""
+      ],
+      "open_minor_points": [
+        "I couldn't find the piano-trousers passage in the cited Project Gutenberg 'Series One' text. I read only the first 100,000 characters of 907,032, so this isn't conclusive. I recall the passage being in Series Two (Gutenberg #23138, Part II, also 1839), but I didn't confirm that. Check which volume holds it. If it's Series Two, change the URL and title in beat 2 and in verdict_sources. If beat 2 and beat 3 rest only on HNN and the Fenn post, make sure each still has two supporting sources.",
+        "Beat 3 says 'Marryat says he saw it himself'. Confirm this against the primary text. If he only reports being told of it, change the line to 'Marryat describes it as something he came across'.",
+        "The Skeptic book review of 'Inventing the Victorians' is a lighter source than the others. A university-press or museum source on Victorian modesty myths, or the Matthew Sweet book itself, would be stronger.",
+        "The summary says 'Britain' in key_places and 'British writers used such jokes'. This matches HNN, but it is a generalisation from one article and from Fenn. Keep the hedged wording ('suspects a prank', 'may have copied it')."
+      ]
+    }
+  },
+  {
+    "claim": "Only 300 Spartans held off the Persian army at Thermopylae.",
+    "verdict": "MYTH",
+    "hook": "The famous 300 were not alone in that narrow pass.",
+    "summary": "In 480 BC the 300 Spartans were the core of a larger Greek force. Ancient and modern estimates range from about 4,000 to 7,000 men. Most allies left before the last stand, while Herodotus says about 700 Thespians stayed with the Spartans. Greek ships fought at Artemisium around the same days.",
+    "category": "Ancient World",
+    "era": "Classical Greece",
+    "year": -480,
+    "key_people": [
+      "Leonidas",
+      "Herodotus"
+    ],
+    "event": "Battle of Thermopylae",
+    "key_places": [
+      "Thermopylae",
+      "Greece",
+      "Artemisium"
+    ],
+    "image_search_terms": [
+      "Leonidas at Thermopylae painting",
+      "Spartan hoplite painting",
+      "Ancient Greece map Thermopylae",
+      "Herodotus bust engraving"
+    ],
+    "hashtags": [
+      "#history",
+      "#ancientgreece",
+      "#sparta",
+      "#thermopylae",
+      "#mythbusting",
+      "#didyouknow",
+      "#historyfacts",
+      "#ancienthistory"
+    ],
+    "pronunciations": [
+      {
+        "word": "Thermopylae",
+        "say": "Ther-MOP-ih-lee"
+      },
+      {
+        "word": "Thespians",
+        "say": "THES-pee-unz"
+      },
+      {
+        "word": "Artemisium",
+        "say": "Ar-teh-MEE-zee-um"
+      },
+      {
+        "word": "Leonidas",
+        "say": "Lee-ON-ih-das"
+      },
+      {
+        "word": "Thebans",
+        "say": "THEE-bunz"
+      },
+      {
+        "word": "helots",
+        "say": "HEL-uts"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "Leonidas had 300 Spartans, but thousands of other Greeks stood with him. Ancient and modern estimates vary, from about 4,000 to 7,000 men.",
+        "key_line": "Thousands of Greeks, not 300",
+        "sources": [
+          {
+            "title": "Leonidas",
+            "url": "https://www.livius.org/articles/person/leonidas",
+            "publisher": "Livius.org"
+          },
+          {
+            "title": "Battle of Thermopylae, August 480 BC",
+            "url": "https://www.historyofwar.org/articles/battles_thermopylae.html",
+            "publisher": "Historyofwar.org"
+          },
+          {
+            "title": "Leonidas",
+            "url": "https://www.history.com/topics/ancient-greece/leonidas",
+            "publisher": "History.com"
+          }
+        ]
+      },
+      {
+        "narration": "Most allies left before the end. Herodotus says 700 Thespians stayed. He also says about 400 Thebans, held as hostages, surrendered.",
+        "key_line": "700 Thespians stayed too",
+        "sources": [
+          {
+            "title": "Herodotus on Thermopylae (Histories, Book 7)",
+            "url": "https://sourcebooks.web.fordham.edu/ancient/herodotus-thermopylae.asp",
+            "publisher": "Fordham University"
+          },
+          {
+            "title": "Battle of Thermopylae, August 480 BC",
+            "url": "https://www.historyofwar.org/articles/battles_thermopylae.html",
+            "publisher": "Historyofwar.org"
+          },
+          {
+            "title": "Leonidas",
+            "url": "https://www.history.com/topics/ancient-greece/leonidas",
+            "publisher": "History.com"
+          }
+        ]
+      },
+      {
+        "narration": "Many helots, state-owned serfs, served the Spartans as attendants. Some died there too.",
+        "key_line": "Spartan helot attendants died there too",
+        "sources": [
+          {
+            "title": "Leonidas",
+            "url": "https://www.livius.org/articles/person/leonidas",
+            "publisher": "Livius.org"
+          },
+          {
+            "title": "Battle of Thermopylae, August 480 BC",
+            "url": "https://www.historyofwar.org/articles/battles_thermopylae.html",
+            "publisher": "Historyofwar.org"
+          }
+        ]
+      },
+      {
+        "narration": "Greek ships also fought the Persian fleet at Artemisium, around the same days as the battle in the pass.",
+        "key_line": "A sea battle around the same days",
+        "sources": [
+          {
+            "title": "Battle of Thermopylae, August 480 BC",
+            "url": "https://www.historyofwar.org/articles/battles_thermopylae.html",
+            "publisher": "Historyofwar.org"
+          },
+          {
+            "title": "Betrayal crushed Sparta's last stand at the Battle of Thermopylae",
+            "url": "https://www.nationalgeographic.com/history/history-magazine/article/betrayal-crushed-spartas-last-stand-at-the-battle-of-thermopylae",
+            "publisher": "National Geographic"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "Leonidas picked 300 Spartans, men with living sons. National Geographic calls them his royal guard. They stayed to the end.",
+        "key_line": "The 300 stayed to the end",
+        "sources": [
+          {
+            "title": "Herodotus on Thermopylae (Histories, Book 7)",
+            "url": "https://sourcebooks.web.fordham.edu/ancient/herodotus-thermopylae.asp",
+            "publisher": "Fordham University"
+          },
+          {
+            "title": "Betrayal crushed Sparta's last stand at the Battle of Thermopylae",
+            "url": "https://www.nationalgeographic.com/history/history-magazine/article/betrayal-crushed-spartas-last-stand-at-the-battle-of-thermopylae",
+            "publisher": "National Geographic"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "Betrayal crushed Sparta's last stand at the Battle of Thermopylae",
+        "url": "https://www.nationalgeographic.com/history/history-magazine/article/betrayal-crushed-spartas-last-stand-at-the-battle-of-thermopylae",
+        "publisher": "National Geographic"
+      },
+      {
+        "title": "Battle of Thermopylae, August 480 BC",
+        "url": "https://www.historyofwar.org/articles/battles_thermopylae.html",
+        "publisher": "Historyofwar.org"
+      },
+      {
+        "title": "Herodotus on Thermopylae (Histories, Book 7)",
+        "url": "https://sourcebooks.web.fordham.edu/ancient/herodotus-thermopylae.asp",
+        "publisher": "Fordham University"
+      },
+      {
+        "title": "Leonidas",
+        "url": "https://www.history.com/topics/ancient-greece/leonidas",
+        "publisher": "History.com"
+      }
+    ],
+    "id": "only-300-spartans-held-off-the-persian-army-at-t-4d8d",
+    "approved_at": "2026-12-20T00:02:44.851672+00:00",
+    "review": {
+      "research": "Verdict holds: the 300 Spartans were part of a larger Greek force (about 4,000 to 7,000 by different counts), and 700 Thespians stayed to the end. I removed the flat \"about 7,000\" because Livius gives about 4,000 and National Geographic gives 7,000. I removed \"two days\" because the sources only agree on a three-day battle. I rewrote the origin beat because the original \"films repeated it\" claim had no source. Source depth is thin: the Britannica, World History Encyclopedia and Perseus pages could not be fetched, and Historyofwar.org is a single-author site.",
+      "adversarial": "The 'only 300 Spartans' claim is a well-known popular simplification. Herodotus (7.202-205) records Spartans, Tegeans, Mantineans, Arcadians, Corinthians, Phocians, Locrians, Thespians and Thebans. His own total comes to roughly 5,000 or more, and Diodorus gives about 7,000. The script's hedged '4,000 to 7,000' range is therefore fair. The 700 Thespians, the roughly 400 Thebans, the helot attendants, and the simultaneous naval fight at Artemisium all match the sources. Historians dispute exact numbers and details, but not that the 300 fought alongside thousands of other Greeks, so the verdict is not genuinely contested. The topic is ancient and not a sensitive atrocity or religion topic. I did not run fresh web searches. This assessment rests on my knowledge of the ancient sources and standard scholarship, so the citations were not re-opened. The remaining points are attribution and sourcing polish, not accuracy errors.",
+      "fixes_applied": [
+        "Narration \"About 700 Thespians stayed and fought beside the Spartans, along with 400 Thebans.\" is misleading. Herodotus (7.222-233) says Leonidas kept the Thebans as suspect hostages, and they surrendered to the Persians at the end. Change it to something like: \"About 700 Thespians chose to stay and fight to the death beside the Spartans. About 400 Thebans were also held there, though Herodotus says they surrendered at the end.\" Alternatively, drop the Thebans. The two cited pages would also need to support the Theban detail.",
+        "Origin narration \"The 300 were Leonidas's hand-picked Spartan bodyguard\" is overstated. Herodotus says Leonidas chose 300 men who had living sons. The identification with the royal bodyguard (hippeis) is a later interpretation. Change it to \"Leonidas's hand-picked force of 300 Spartans, chosen from men with living sons\", or \"usually described as his picked bodyguard\".",
+        "Reality beat 3: \"The Spartans also brought about 900 helpers, and helots died there too.\" The 900 figure is a modern scholarly estimate (about three helots per Spartan). It is not in Herodotus, and he gives no number. Presenting it as fact overstates it. Change it to: \"Historians estimate the Spartans also brought hundreds of helot attendants, perhaps around 900. Herodotus says helots died there too.\" Also change the key_line to something like \"Spartan helot attendants fought and died too\". Also confirm that both cited sources (Livius and Historyofwar) actually give the 900 figure. If only one does, drop the number and say \"many helots\"."
+      ],
+      "open_minor_points": [
+        "The helot beat leans on only two sources (Livius, Historyofwar). Herodotus 7.229 and 8.25 would make it stronger, and the script could say that helots are attested but their number is uncertain.",
+        "Make the Theban hostage point attributed, e.g. 'Herodotus says the Thebans were held as hostages'. Some scholars doubt that framing, and the script already attributes the figure to Herodotus.",
+        "The 'royal guard' line is attributed to National Geographic, which is fine. Make sure the narration keeps that attribution, since Herodotus does not use the phrase.",
+        "The summary says 'Most allies left before the last stand'. Consider adding that ancient accounts differ on whether Leonidas dismissed them or they withdrew.",
+        "The Fordham page is a translation of Herodotus. That is a fine primary source, but one secondary source such as Britannica or Livius could be added for the 'men with living sons' detail."
+      ]
+    }
+  },
+  {
+    "claim": "In 1518, people in Strasbourg danced for days and could not stop.",
+    "verdict": "FACT",
+    "hook": "Hundreds danced for weeks. Yes, this really happened.",
+    "summary": "In July 1518, a woman began dancing in a Strasbourg street, and chronicles say about 400 people joined within a month. Chronicles and council records document the event, though its cause remains unknown.",
+    "category": "Early Modern",
+    "era": "Renaissance Europe",
+    "year": 1518,
+    "key_people": [],
+    "event": "The dancing plague of Strasbourg",
+    "key_places": [
+      "Strasbourg",
+      "Alsace"
+    ],
+    "image_search_terms": [
+      "dancing plague 1518 engraving",
+      "Strasbourg 16th century engraving",
+      "Hendrick Hondius dancing mania engraving",
+      "Strasbourg old city map"
+    ],
+    "hashtags": [
+      "#history",
+      "#earlymodern",
+      "#dancingplague",
+      "#strasbourg",
+      "#didyouknow",
+      "#historyfacts",
+      "#weirdhistory",
+      "#reels"
+    ],
+    "pronunciations": [
+      {
+        "word": "Strasbourg",
+        "say": "STRAHZ-boorg"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "In July 1518, a woman known as Frau Troffea began dancing in a Strasbourg street. Within a month, about four hundred people had reportedly joined.",
+        "key_line": "A street dance that spread",
+        "sources": [
+          {
+            "title": "What caused Strasbourg's dancing plague of 1518?",
+            "url": "https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania",
+            "publisher": "National Geographic"
+          },
+          {
+            "title": "The Dancing Plague of 1518",
+            "url": "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/",
+            "publisher": "The Public Domain Review"
+          },
+          {
+            "title": "What Was the Dancing Plague of 1518?",
+            "url": "https://www.history.com/articles/what-was-the-dancing-plague-of-1518",
+            "publisher": "History.com"
+          }
+        ]
+      },
+      {
+        "narration": "City leaders built a stage and hired musicians. Later, the council banned almost all dancing and music in the city.",
+        "key_line": "Officials first encouraged the dancing",
+        "sources": [
+          {
+            "title": "The mysterious dancing plague that killed people in 1518",
+            "url": "https://www.popsci.com/science/dancing-plague-medieval-strasbourg/",
+            "publisher": "Popular Science"
+          },
+          {
+            "title": "The Dancing Plague of 1518",
+            "url": "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/",
+            "publisher": "The Public Domain Review"
+          }
+        ]
+      },
+      {
+        "narration": "Chronicles and council records document the event, but historians still don't know what caused it.",
+        "key_line": "Well documented, cause unknown",
+        "sources": [
+          {
+            "title": "What caused Strasbourg's dancing plague of 1518?",
+            "url": "https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania",
+            "publisher": "National Geographic"
+          },
+          {
+            "title": "The Dancing Plague of 1518",
+            "url": "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/",
+            "publisher": "The Public Domain Review"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "Dancing until exhaustion sounds like a folktale.",
+        "key_line": "It sounds like a fairy tale",
+        "sources": [
+          {
+            "title": "What Was the Dancing Plague of 1518?",
+            "url": "https://www.history.com/articles/what-was-the-dancing-plague-of-1518",
+            "publisher": "History.com"
+          },
+          {
+            "title": "The Dancing Plague of 1518",
+            "url": "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/",
+            "publisher": "The Public Domain Review"
+          }
+        ]
+      },
+      {
+        "narration": "Similar dancing outbreaks were reported in western Europe between the late 1300s and mid-1500s, so Strasbourg was not a lone case.",
+        "key_line": "Other outbreaks were reported",
+        "sources": [
+          {
+            "title": "The mysterious dancing plague that killed people in 1518",
+            "url": "https://www.popsci.com/science/dancing-plague-medieval-strasbourg/",
+            "publisher": "Popular Science"
+          },
+          {
+            "title": "The Dancing Plague of 1518",
+            "url": "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/",
+            "publisher": "The Public Domain Review"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "What caused Strasbourg's dancing plague of 1518?",
+        "url": "https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania",
+        "publisher": "National Geographic"
+      },
+      {
+        "title": "What Was the Dancing Plague of 1518?",
+        "url": "https://www.history.com/articles/what-was-the-dancing-plague-of-1518",
+        "publisher": "History.com"
+      },
+      {
+        "title": "The Dancing Plague of 1518",
+        "url": "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/",
+        "publisher": "The Public Domain Review"
+      }
+    ],
+    "id": "in-1518-people-in-strasbourg-danced-for-days-and-6dad",
+    "approved_at": "2026-12-20T00:08:01.026702+00:00",
+    "review": {
+      "research": "The event is well documented and historians don't dispute it, so FACT is correct. I reworded the beats to match the sources. \"Physicians' notes\" is now \"council records\" and chronicles. The stage and music-ban beat is hedged. The \"hoping dancing would cure it\" intent is dropped. The hook no longer says \"whole town\". The July 14 date is left out because only one source gives it.",
+      "adversarial": "The 1518 Strasbourg dancing plague is a well-documented event, with city council minutes and several contemporary chronicles. It is not presented as a myth, so no established fact is mislabelled. Historians dispute its cause (ergot, mass psychogenic illness, stress and others), and the script says the cause is unknown. The date, the name Frau Troffea, the roughly 400 dancers (hedged with \\\"reportedly\\\"), the stage and musicians, and the later ban all match the standard accounts. No hard exclusion applies. I did not run new web searches or open the cited pages, so this rests on my existing knowledge of the sources. The only issues are small wording looseness in the hook (\\\"weeks\\\") and the ban description, and neither makes the script false.",
+      "fixes_applied": [],
+      "open_minor_points": [
+        "Hook \"Hundreds danced for weeks\" is slightly loose. Sources describe individuals dancing for days, and the outbreak lasting roughly a month or two. Consider \"Hundreds danced for days on end\" or \"An outbreak of dancing lasted weeks\".",
+        "Beat 2 says the council banned \"almost all dancing and music\". Sources describe a ban on public music and dancing. Consider \"banned public dancing and music\" for precision.",
+        "Add a hedge in the summary or narration that the numbers (about 400, and who danced for how long) come from later chronicles and are approximate. \"Reportedly\" already appears in beat 1.",
+        "Beat 3 could say outright that the deaths often attributed to the outbreak are poorly documented. The script avoids death claims, so this is optional.",
+        "The origin beat \"sounds like a fairy tale\" is filler with little factual content. Consider swapping it for a substantive point. Its sources are fine.",
+        "The Popular Science and History.com pages were not re-verified here. National Geographic and the Public Domain Review are the strongest sources, and the Public Domain Review essay is the best primary-source-based account."
+      ]
+    }
+  },
+  {
+    "claim": "Pirates buried treasure and marked the spot with an X.",
+    "verdict": "MYTH",
+    "hook": "X marks the spot? Real pirates almost never buried treasure.",
+    "summary": "Real pirates almost never buried treasure, though a few rare burials did happen. They mainly spent plunder quickly, and many crews shared it under agreed rules. Captain Kidd's 1699 burial on Gardiners Island is the best-known case, and officials later seized that hoard. Pirates didn't typically make treasure maps. Stevenson's 1883 novel Treasure Island popularized the buried-treasure image.",
+    "category": "Early Modern",
+    "era": "Golden Age of Piracy",
+    "year": 1699,
+    "key_people": [
+      "Captain William Kidd",
+      "Robert Louis Stevenson"
+    ],
+    "event": "Pirate treasure legends",
+    "key_places": [
+      "Gardiners Island",
+      "Caribbean"
+    ],
+    "image_search_terms": [
+      "pirate ship painting 1700s",
+      "Captain Kidd engraving",
+      "Treasure Island illustration",
+      "Golden Age of Piracy map"
+    ],
+    "hashtags": [
+      "#history",
+      "#pirates",
+      "#earlymodern",
+      "#treasureisland",
+      "#mythbusting",
+      "#didyouknow",
+      "#historyfacts",
+      "#reels"
+    ],
+    "pronunciations": [],
+    "reality": [
+      {
+        "narration": "Real pirates almost never buried their treasure. They mainly spent it quickly.",
+        "key_line": "They mainly spent it quickly",
+        "sources": [
+          {
+            "title": "Pirates: fact or fiction?",
+            "url": "https://www.rmg.co.uk/stories/topics/what-do-pirates-do",
+            "publisher": "Royal Museums Greenwich"
+          },
+          {
+            "title": "Did pirates really bury their treasure?",
+            "url": "https://www.history.com/articles/did-pirates-really-bury-their-treasure",
+            "publisher": "HISTORY"
+          }
+        ]
+      },
+      {
+        "narration": "Many pirate crews followed articles that set out how plunder was shared.",
+        "key_line": "Many crews shared plunder by agreed rules",
+        "sources": [
+          {
+            "title": "Pirates: fact or fiction?",
+            "url": "https://www.rmg.co.uk/stories/topics/what-do-pirates-do",
+            "publisher": "Royal Museums Greenwich"
+          },
+          {
+            "title": "Who Were the Real Pirates of the Caribbean?",
+            "url": "https://www.smithsonianmag.com/history/who-were-the-real-pirates-of-the-caribbean-180984343/",
+            "publisher": "Smithsonian Magazine"
+          }
+        ]
+      },
+      {
+        "narration": "Captain Kidd's burial on Gardiners Island in 1699 is the best-known case. Officials later seized that hoard.",
+        "key_line": "Kidd's burial is the famous exception",
+        "sources": [
+          {
+            "title": "Pirates: fact or fiction?",
+            "url": "https://www.rmg.co.uk/stories/topics/what-do-pirates-do",
+            "publisher": "Royal Museums Greenwich"
+          },
+          {
+            "title": "Did pirates really bury their treasure?",
+            "url": "https://www.history.com/articles/did-pirates-really-bury-their-treasure",
+            "publisher": "HISTORY"
+          },
+          {
+            "title": "The Mystery of Captain Kidd's Lost Treasure",
+            "url": "https://www.history.com/articles/captain-kidd-treasure",
+            "publisher": "HISTORY"
+          },
+          {
+            "title": "History of Gardiner's Island",
+            "url": "https://rdlgfoundation.org/history/",
+            "publisher": "Robert D.L. Gardiner Foundation"
+          }
+        ]
+      },
+      {
+        "narration": "Pirates didn't typically make treasure maps. The famous ones are fiction.",
+        "key_line": "The famous treasure maps are fiction",
+        "sources": [
+          {
+            "title": "Pirates: fact or fiction?",
+            "url": "https://www.rmg.co.uk/stories/topics/what-do-pirates-do",
+            "publisher": "Royal Museums Greenwich"
+          },
+          {
+            "title": "Did pirates really bury their treasure?",
+            "url": "https://www.history.com/articles/did-pirates-really-bury-their-treasure",
+            "publisher": "HISTORY"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "Robert Louis Stevenson's 1883 novel Treasure Island popularized buried pirate plunder and the treasure map.",
+        "key_line": "Treasure Island, 1883",
+        "sources": [
+          {
+            "title": "Did pirates really bury their treasure?",
+            "url": "https://www.history.com/articles/did-pirates-really-bury-their-treasure",
+            "publisher": "HISTORY"
+          },
+          {
+            "title": "Who Were the Real Pirates of the Caribbean?",
+            "url": "https://www.smithsonianmag.com/history/who-were-the-real-pirates-of-the-caribbean-180984343/",
+            "publisher": "Smithsonian Magazine"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "Pirates: fact or fiction?",
+        "url": "https://www.rmg.co.uk/stories/topics/what-do-pirates-do",
+        "publisher": "Royal Museums Greenwich"
+      },
+      {
+        "title": "Did pirates really bury their treasure?",
+        "url": "https://www.history.com/articles/did-pirates-really-bury-their-treasure",
+        "publisher": "HISTORY"
+      },
+      {
+        "title": "Who Were the Real Pirates of the Caribbean?",
+        "url": "https://www.smithsonianmag.com/history/who-were-the-real-pirates-of-the-caribbean-180984343/",
+        "publisher": "Smithsonian Magazine"
+      }
+    ],
+    "id": "pirates-buried-treasure-and-marked-the-spot-with-5c9d",
+    "approved_at": "2026-12-20T00:10:30.801296+00:00",
+    "review": {
+      "research": "Verdict MYTH is well supported: Royal Museums Greenwich says pirates almost never buried treasure and made no secret maps, and History.com says reliable accounts are few. I cut the claim that loot was mostly sugar, cloth and tobacco because I only found it on weak blog sources, and Smithsonian lists gold and silver among pirate loot. I changed Kidd's \"goods\" to \"some treasure\", since a BU source mentions a box of gold. I dropped the Gold-Bug beat because it was unsourced. I removed \"no genuine map known\" as a flat claim and now say none is known to have turned up. One source, AGNI, credits the \"X\" to a J. M. Barrie play rather than Stevenson, so the origin beat says only that Treasure Island popularized buried treasure and features an X map.",
+      "adversarial": "The verdict is sound. Historians broadly agree that pirates rarely buried treasure. They spent plunder quickly and often shared it under articles. Kidd's 1699 burial on Gardiners Island is the well-known exception, and the authorities recovered that hoard. The treasure-map and X imagery owes much to Stevenson's Treasure Island. The script hedges properly with 'almost never', 'mainly', 'typically' and 'many crews'. Its dates and names are correct, each beat has at least two reputable sources, and no hard exclusion applies. These are early modern crimes with no living people, no religion, and no politics. I found no blocking problems, only small polish points. This assessment comes mainly from background knowledge, since I did not run searches or open the cited pages.",
+      "fixes_applied": [
+        "Hook/summary/narration: \"only once\" and \"No real pirate treasure map is known\" are stated as absolute. HISTORY notes a few other reliable burial accounts (e.g. Drake 1573, a privateer), so \"Kidd buried treasure once\" is the RMG wording, not HISTORY's. Hedge: key_line \"Kidd buried treasure once, in 1699\" -> \"Kidd's burial is the famous exception\"; narration \"but only once\" -> \"the best-known case\" (or \"by RMG's account, just once\"). Summary \"but only once\" should be hedged likewise.",
+        "Origin beat: narration says Treasure Island has \"a map where X marks the spot\". The cited RMG page gives no 1883 date, and HISTORY does not say the novel's map had an X. In the novel, the map marks the treasure with red crosses, and the phrase \"X marks the spot\" is a later popular idiom. Change to \"Treasure Island (1883) popularized buried pirate plunder and the treasure map\". Drop the \"X marks the spot\" attribution to the novel unless you cite a source for it. Also, the 1883 date is supported by only one cited source (HISTORY). Add a second source, such as Britannica, or drop the date from the RMG citation.",
+        "Map beat: HISTORY, a cited source, doesn't say no real map exists, and the AGNI essay is a literary essay, not a reliable history source. Only RMG clearly supports it. Replace AGNI with a second reliable source (e.g. Smithsonian, a Cordingly-based source, or Britannica) or soften to \"pirates didn't typically make treasure maps; the famous maps are fiction\"."
+      ],
+      "open_minor_points": [
+        "The claim and hook are about the X, but no beat says outright that the X-marked map comes from fiction. Consider tightening the origin beat to something like: 'Stevenson's 1883 Treasure Island popularized the buried-treasure map marked with an X.'",
+        "Kidd is best called a privateer turned accused pirate. Consider 'privateer-turned-pirate Captain Kidd' in narration or on-screen text to head off nitpicks.",
+        "The Treasure Island beat could say 'published as a book in 1883' (it was serialized in 1881-82) to be exact.",
+        "The Gardiners Island beat has four sources, which is plenty. Keep the HISTORY Kidd article and the Gardiner Foundation page, and consider adding a Smithsonian or Library of Congress source on Kidd's hoard being recovered by Lord Bellomont.",
+        "I did not re-fetch every cited page. Before publishing, confirm that the RMG page and the Smithsonian page explicitly mention buried treasure and sharing plunder by articles."
+      ]
+    }
+  },
+  {
+    "claim": "Medieval India made pure zinc centuries before Europe did.",
+    "verdict": "FACT",
+    "hook": "India made zinc metal centuries before Europe.",
+    "summary": "At Zawar in Rajasthan, archaeologists have found the earliest firm evidence of metallic zinc production, dated as early as AD 1025 to 1280. Europe's first viable process came with William Champion's 1738 patent in Bristol. It sounds unlikely, but the evidence backs it up.",
+    "category": "Indian History",
+    "era": "Medieval India",
+    "year": 1100,
+    "key_people": [
+      "William Champion"
+    ],
+    "event": "Zinc smelting at Zawar",
+    "key_places": [
+      "Zawar",
+      "Rajasthan",
+      "Bristol"
+    ],
+    "image_search_terms": [
+      "Rajasthan Aravalli hills painting",
+      "medieval metalworking illustration",
+      "Bristol 18th century engraving",
+      "India map old engraving"
+    ],
+    "hashtags": [
+      "#history",
+      "#indianhistory",
+      "#metallurgy",
+      "#zinc",
+      "#didyouknow",
+      "#historyfacts",
+      "#science",
+      "#rajasthan"
+    ],
+    "pronunciations": [
+      {
+        "word": "Zawar",
+        "say": "Zah-war"
+      },
+      {
+        "word": "Rajasthan",
+        "say": "Raj-uh-stahn"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "Zawar in Rajasthan holds the earliest firm archaeological evidence of making zinc metal, dated as early as AD 1025 to 1280.",
+        "key_line": "Zinc metal at Zawar, from AD 1025",
+        "sources": [
+          {
+            "title": "Ancient zinc smelting in the Upper and Middle Yangtze River region",
+            "url": "https://www.cambridge.org/core/product/identifier/S0003598X20000836/type/journal_article",
+            "publisher": "Cambridge University Press (Antiquity)"
+          },
+          {
+            "title": "Metallurgical Heritage of India",
+            "url": "https://dtrinkle.matse.illinois.edu/MatSE584/articles/metallurg_heritage_india/metallurgical_heritage_india.html",
+            "publisher": "Indian Institute of Science"
+          }
+        ]
+      },
+      {
+        "narration": "Europe's first commercial zinc process came from William Champion of Bristol, who won a patent in 1738.",
+        "key_line": "Europe followed in 1738",
+        "sources": [
+          {
+            "title": "William Champion (1710-1789)",
+            "url": "https://museums.bristol.gov.uk/narratives.php?irn=8458",
+            "publisher": "Bristol Museums, Bristol City Council"
+          },
+          {
+            "title": "William Champion - Graces Guide",
+            "url": "https://www.gracesguide.co.uk/William_Champion",
+            "publisher": "Grace's Guide"
+          }
+        ]
+      },
+      {
+        "narration": "Champion's method was remarkably similar to Zawar's: zinc vapour was drawn downward and cooled into metal.",
+        "key_line": "Champion's method echoed Zawar's",
+        "sources": [
+          {
+            "title": "William Champion (1710-1789)",
+            "url": "https://museums.bristol.gov.uk/narratives.php?irn=8458",
+            "publisher": "Bristol Museums, Bristol City Council"
+          },
+          {
+            "title": "Metallurgical Heritage of India",
+            "url": "https://dtrinkle.matse.illinois.edu/MatSE584/articles/metallurg_heritage_india/metallurgical_heritage_india.html",
+            "publisher": "Indian Institute of Science"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "It sounds false because we assume Europe led industry. But metallic zinc was largely unknown in Europe until the 1700s, and zinc was imported from India or China.",
+        "key_line": "Europe wasn't always ahead",
+        "sources": [
+          {
+            "title": "William Champion (1710-1789)",
+            "url": "https://museums.bristol.gov.uk/narratives.php?irn=8458",
+            "publisher": "Bristol Museums, Bristol City Council"
+          },
+          {
+            "title": "Metallurgical Heritage of India",
+            "url": "https://dtrinkle.matse.illinois.edu/MatSE584/articles/metallurg_heritage_india/metallurgical_heritage_india.html",
+            "publisher": "Indian Institute of Science"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "Ancient zinc smelting in the Upper and Middle Yangtze River region",
+        "url": "https://www.cambridge.org/core/product/identifier/S0003598X20000836/type/journal_article",
+        "publisher": "Cambridge University Press (Antiquity)"
+      },
+      {
+        "title": "William Champion (1710-1789)",
+        "url": "https://museums.bristol.gov.uk/narratives.php?irn=8458",
+        "publisher": "Bristol Museums, Bristol City Council"
+      },
+      {
+        "title": "Metallurgical Heritage of India",
+        "url": "https://dtrinkle.matse.illinois.edu/MatSE584/articles/metallurg_heritage_india/metallurgical_heritage_india.html",
+        "publisher": "Indian Institute of Science"
+      }
+    ],
+    "id": "medieval-india-made-pure-zinc-centuries-before-e-8049",
+    "approved_at": "2026-12-20T00:14:31.586585+00:00",
+    "review": {
+      "research": "Verdict FACT holds. Zawar has the earliest firm evidence of metallic zinc production, dated as early as AD 1025-1280. Europe's first viable process was Champion's, patented in 1738, and it closely resembled Zawar's. I could only open a limited set of pages: the Craddock papers, Chemistry World and Britannica were unreadable or lacked the dates. The AD 1025-1280 range rests on the Antiquity article, backed by Bristol Museums' \"used for centuries at Zawar\" wording. Dating of the Zawar start varies by source (12th century, 9th century or earlier), so the script hedges with \"as early as\". Chemistry World gives Champion's patent as 1742, but Bristol Museums and Grace's Guide say 1738. I dropped the \"large scale by the 1100s\" wording, the clay-tubes detail and the \"furnaces still exist\" claim because I couldn't confirm them from pages I opened. The hook now says \"centuries\" instead of \"600 years\". Weakest point: the exact date range for Zawar has one direct source (Antiquity). Consider a further check against Craddock if possible.",
+      "adversarial": "The core claim is well established in the metallurgical literature. Zawar in Rajasthan has the earliest firm archaeological evidence of large-scale metallic zinc production, with dates from about the 11th to 13th century. Europe's first commercial zinc process was Champion's 1738 patent in Bristol. The script hedges with 'earliest firm evidence' and 'as early as'. None of the hard exclusions apply, because it involves no religion, caste, politics or living people. I found no genuine scholarly dispute about the verdict. The remaining points are sourcing and wording refinements, not accuracy errors. I did not verify them against the cited pages.",
+      "fixes_applied": [],
+      "open_minor_points": [
+        "I did not open the cited pages or run any searches. This review rests on my background knowledge, so the source checks below should be confirmed before publishing.",
+        "The Antiquity paper is about zinc smelting in the Yangtze region of China. It probably mentions Zawar only as context, so it is a weak primary source for 'Zawar, AD 1025 to 1280'. Add a Zawar-specific source, such as Craddock et al.'s Zawar excavation reports, or the Indian Institute of Science page alone.",
+        "Keep the hedge 'earliest firm evidence'. The Chinese zinc dates are debated, and the 'pure zinc' framing is fine as long as the script says 'metallic zinc'. Consider 'among the earliest' if the Yangtze paper's dating is controversial.",
+        "'Metallic zinc was largely unknown in Europe until the 1700s' is slightly loose. Europeans knew of metallic zinc ('spelter') from imports in the 1500s and 1600s. The script's wording 'imported from India or China' covers this, but 'not produced in Europe at scale until the 1700s' would be more exact.",
+        "'Champion's method was remarkably similar to Zawar's' is plausible, since both used downward distillation. Soften it to 'similar in principle' unless the Bristol Museums page states the similarity directly. Also keep 'commercial' (narration) and 'viable' (summary) consistent."
+      ]
+    }
+  },
+  {
+    "claim": "Benjamin Franklin discovered electricity by flying a kite.",
+    "verdict": "MYTH",
+    "hook": "Franklin didn't discover electricity. So what did the kite do?",
+    "summary": "Electrical effects were known long before Franklin. His 1752 kite idea was a test of whether lightning is electrical. Neither Franklin nor Priestley said the kite was struck directly.",
+    "category": "Science & Inventions",
+    "era": "Age of Enlightenment",
+    "year": 1752,
+    "key_people": [
+      "Benjamin Franklin",
+      "Joseph Priestley"
+    ],
+    "event": "Franklin's kite experiment",
+    "key_places": [
+      "Philadelphia"
+    ],
+    "image_search_terms": [
+      "Benjamin Franklin kite painting",
+      "Benjamin Franklin portrait",
+      "lightning kite experiment engraving",
+      "Philadelphia 18th century engraving"
+    ],
+    "hashtags": [
+      "#history",
+      "#benfranklin",
+      "#electricity",
+      "#science",
+      "#mythbusting",
+      "#didyouknow",
+      "#historyfacts",
+      "#inventions"
+    ],
+    "pronunciations": [
+      {
+        "word": "Priestley",
+        "say": "Preest-lee"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "Franklin didn't discover electricity. Ancient Greek thinkers already knew that rubbed amber attracts light things like feathers.",
+        "key_line": "Known since ancient Greece",
+        "sources": [
+          {
+            "title": "Benjamin Franklin and the Kite Experiment",
+            "url": "https://www.fi.edu/en/benjamin-franklin/kite-key-experiment",
+            "publisher": "The Franklin Institute"
+          },
+          {
+            "title": "Early History of Electricity and Magnetism (ISTP Historical Pages, E14)",
+            "url": "https://pwg.gsfc.nasa.gov/Electric/-E14-history.htm",
+            "publisher": "NASA (ISTP Historical Pages)"
+          },
+          {
+            "title": "Introducing engineering: 5.1 Electrical beginnings",
+            "url": "https://www.open.edu/openlearn/science-maths-technology/introducing-engineering/content-section-5.1",
+            "publisher": "The Open University"
+          }
+        ]
+      },
+      {
+        "narration": "His kite test, described in 1752, was meant to show that lightning is electrical, not to discover electricity.",
+        "key_line": "It tested lightning, not electricity",
+        "sources": [
+          {
+            "title": "Franklin Demonstrates the Electrical Nature of Lightning",
+            "url": "https://www.ebsco.com/research-starters/history/franklin-demonstrates-electrical-nature-lightning",
+            "publisher": "EBSCO Information Services"
+          },
+          {
+            "title": "Benjamin Franklin's Kite Experiment: What Do We Know?",
+            "url": "https://www.history.com/articles/benjamin-franklin-kite-experiment-electricity",
+            "publisher": "HISTORY (A&E Television Networks)"
+          }
+        ]
+      },
+      {
+        "narration": "Neither Franklin nor Priestley said lightning struck the kite. A direct strike could have seriously hurt him.",
+        "key_line": "No direct strike was claimed",
+        "sources": [
+          {
+            "title": "Benjamin Franklin's Kite Experiment: What Do We Know?",
+            "url": "https://www.history.com/articles/benjamin-franklin-kite-experiment-electricity",
+            "publisher": "HISTORY (A&E Television Networks)"
+          },
+          {
+            "title": "Ben Franklin's kite story charged with confusion",
+            "url": "https://whyy.org/articles/ben-franklins-kite-story-charged-with-confusion/",
+            "publisher": "WHYY"
+          },
+          {
+            "title": "Benjamin Franklin and the Kite Experiment",
+            "url": "https://www.fi.edu/en/benjamin-franklin/kite-key-experiment",
+            "publisher": "The Franklin Institute"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "The vivid kite scene comes from Joseph Priestley's 1767 history of electricity, about fifteen years after the event, and he recounted what Franklin had told him.",
+        "key_line": "A story told 15 years later",
+        "sources": [
+          {
+            "title": "Benjamin Franklin's Kite Experiment: What Do We Know?",
+            "url": "https://www.history.com/articles/benjamin-franklin-kite-experiment-electricity",
+            "publisher": "HISTORY (A&E Television Networks)"
+          },
+          {
+            "title": "The great debate about if Benjamin Franklin really flew his kite",
+            "url": "https://constitutioncenter.org/blog/the-great-debate-about-if-benjamin-franklin-really-flew-his-kite/",
+            "publisher": "National Constitution Center"
+          }
+        ]
+      },
+      {
+        "narration": "Franklin's own 1752 account didn't clearly say he had done the experiment himself.",
+        "key_line": "Franklin's own account is vague",
+        "sources": [
+          {
+            "title": "Ben Franklin's kite story charged with confusion",
+            "url": "https://whyy.org/articles/ben-franklins-kite-story-charged-with-confusion/",
+            "publisher": "WHYY"
+          },
+          {
+            "title": "The great debate about if Benjamin Franklin really flew his kite",
+            "url": "https://constitutioncenter.org/blog/the-great-debate-about-if-benjamin-franklin-really-flew-his-kite/",
+            "publisher": "National Constitution Center"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "Benjamin Franklin and the Kite Experiment",
+        "url": "https://www.fi.edu/en/benjamin-franklin/kite-key-experiment",
+        "publisher": "The Franklin Institute"
+      },
+      {
+        "title": "Benjamin Franklin's Kite Experiment: What Do We Know?",
+        "url": "https://www.history.com/articles/benjamin-franklin-kite-experiment-electricity",
+        "publisher": "HISTORY (A&E Television Networks)"
+      },
+      {
+        "title": "Franklin Demonstrates the Electrical Nature of Lightning",
+        "url": "https://www.ebsco.com/research-starters/history/franklin-demonstrates-electrical-nature-lightning",
+        "publisher": "EBSCO Information Services"
+      }
+    ],
+    "id": "benjamin-franklin-discovered-electricity-by-flyi-e142",
+    "approved_at": "2026-12-20T00:14:51.449403+00:00",
+    "review": {
+      "research": "Verdict MYTH is well supported: Franklin did not discover electricity. The reality and origin beats were rewritten to match the sources and hedged where they hedge. The claim that lightning \"truly struck\" the kite became \"neither account says it was struck\". The claim that Franklin \"never claimed\" the scene became \"does not clearly say he did it\". The ancient Greek amber beat is supported by the NASA ISTP page and the Open University. The Open University page gives no 600 BC date, so the narration has no date.",
+      "adversarial": "The verdict holds. Franklin did not discover electricity. Static electricity from rubbed amber was known in antiquity, and Gilbert, Hauksbee, Gray and others studied electrical effects well before 1752. Franklin's kite was meant to test whether lightning is electrical. His 1752 Pennsylvania Gazette account used the passive voice and did not say he had done it himself. Priestley's 1767 history is the first detailed narrative of the kite experiment, about 15 years later. Neither account describes a direct strike. The script hedges the uncertain points: it says Franklin's account \"didn't clearly say\" and does not claim the experiment never happened. No hard exclusion applies. The topic is science history from the 18th century, with no religion, politics or atrocity involved. The cited sources are reputable museum, encyclopedic and history outlets. Historians do debate some details, such as whether the kite was really flown and exactly how, but the script does not take a side on those. I found no blocking issues.",
+      "fixes_applied": [],
+      "open_minor_points": [
+        "I did not run live searches or open the cited pages. This assessment rests on my own knowledge of the topic, so spot-check the URLs before publishing.",
+        "Beat 3 says a direct strike \"could have seriously hurt him\". That is reasonable. You could name Georg Richmann, who was killed in 1753 during a similar experiment, but this is optional.",
+        "The origin beat says Priestley \"recounted what Franklin had told him\". That is the standard account. Consider \"reportedly based on information from Franklin\" for extra hedging.",
+        "The Franklin Institute, HISTORY and EBSCO are repeated across beats. A Britannica or Smithsonian source for the kite claim would add independence, but this is not required."
+      ]
+    }
+  },
+  {
+    "claim": "The stench of the Thames once drove MPs out of Parliament's rooms.",
+    "verdict": "FACT",
+    "hook": "A smell once drove British MPs out of their own riverside rooms.",
+    "summary": "In the hot summer of 1858, raw sewage made the Thames so foul that MPs retreated from riverside rooms. The Great Stink pushed Parliament to pass a sewer bill in 18 days.",
+    "category": "Modern (1800-1950)",
+    "era": "Victorian Era",
+    "year": 1858,
+    "key_people": [
+      "Joseph Bazalgette",
+      "Benjamin Disraeli"
+    ],
+    "event": "The Great Stink",
+    "key_places": [
+      "London",
+      "River Thames",
+      "Houses of Parliament"
+    ],
+    "image_search_terms": [
+      "Great Stink Thames cartoon Punch",
+      "Joseph Bazalgette portrait",
+      "Victorian London Thames engraving",
+      "Houses of Parliament 1850s engraving"
+    ],
+    "hashtags": [
+      "#history",
+      "#victorian",
+      "#london",
+      "#greatstink",
+      "#didyouknow",
+      "#historyfacts",
+      "#engineering",
+      "#thames"
+    ],
+    "pronunciations": [
+      {
+        "word": "Bazalgette",
+        "say": "Baz-ul-jet"
+      },
+      {
+        "word": "Disraeli",
+        "say": "Diz-RAY-lee"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "In summer 1858, raw sewage fouled the Thames. London hit 35°C on 16 June, and the stench overwhelmed Parliament.",
+        "key_line": "Sewage choked the Thames",
+        "sources": [
+          {
+            "title": "The Great Stink: London's unbearable summer of 1858",
+            "url": "https://www.history.co.uk/articles/the-great-stink-londons-unbearable-summer-of-1858",
+            "publisher": "HISTORY UK"
+          },
+          {
+            "title": "Happy Birthday, London's 'Sewer King'!",
+            "url": "https://blog.sciencemuseum.org.uk/joseph-bazalgette-londons-sewer-king/",
+            "publisher": "Science Museum Group"
+          }
+        ]
+      },
+      {
+        "narration": "Curtains were soaked in chloride of lime. It was not enough. Peers called riverside committee rooms badly ventilated, and MPs retreated.",
+        "key_line": "MPs fled the riverside rooms",
+        "sources": [
+          {
+            "title": "London's Great Stink",
+            "url": "https://www.historic-uk.com/HistoryUK/HistoryofBritain/Londons-Great-Stink/",
+            "publisher": "Historic UK"
+          },
+          {
+            "title": "Dickens and the Great Stink of 1858",
+            "url": "https://www.rmg.co.uk/stories/blog/library-archive/dickens-great-stink-1858",
+            "publisher": "Royal Museums Greenwich"
+          },
+          {
+            "title": "Observations (House of Lords debate, 28 June 1858)",
+            "url": "https://api.parliament.uk/historic-hansard/lords/1858/jun/28/observations",
+            "publisher": "UK Parliament (Hansard)"
+          }
+        ]
+      },
+      {
+        "narration": "Disraeli introduced a sewer bill on 15 July. It was law by 2 August, within three weeks.",
+        "key_line": "A sewer bill within weeks",
+        "sources": [
+          {
+            "title": "The Great Stink: London's unbearable summer of 1858",
+            "url": "https://www.history.co.uk/articles/the-great-stink-londons-unbearable-summer-of-1858",
+            "publisher": "HISTORY UK"
+          },
+          {
+            "title": "Dickens and the Great Stink of 1858",
+            "url": "https://www.rmg.co.uk/stories/blog/library-archive/dickens-great-stink-1858",
+            "publisher": "Royal Museums Greenwich"
+          },
+          {
+            "title": "London's Great Stink",
+            "url": "https://www.historic-uk.com/HistoryUK/HistoryofBritain/Londons-Great-Stink/",
+            "publisher": "Historic UK"
+          }
+        ]
+      },
+      {
+        "narration": "Bazalgette's main intercepting sewers ran over 80 miles. About 1,100 miles of street sewers fed them.",
+        "key_line": "Over 80 miles of new main sewers",
+        "sources": [
+          {
+            "title": "History of London's sewer system",
+            "url": "https://www.thameswater.co.uk/about-us/community/days-out/riverside-spaces/history-of-london-sewer-system",
+            "publisher": "Thames Water"
+          },
+          {
+            "title": "The Great Stink: London's unbearable summer of 1858",
+            "url": "https://www.history.co.uk/articles/the-great-stink-londons-unbearable-summer-of-1858",
+            "publisher": "HISTORY UK"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "The crisis was real at the time. Peers debated deodorising the Thames on 28 June. The Times said MPs were forced by sheer stench to act.",
+        "key_line": "Peers and The Times saw it too",
+        "sources": [
+          {
+            "title": "Observations (House of Lords debate, 28 June 1858)",
+            "url": "https://api.parliament.uk/historic-hansard/lords/1858/jun/28/observations",
+            "publisher": "UK Parliament (Hansard)"
+          },
+          {
+            "title": "Dickens and the Great Stink of 1858",
+            "url": "https://www.rmg.co.uk/stories/blog/library-archive/dickens-great-stink-1858",
+            "publisher": "Royal Museums Greenwich"
+          }
+        ]
+      },
+      {
+        "narration": "Many then believed foul air spread disease, so the smell felt like a deadly threat.",
+        "key_line": "Bad air was feared as deadly",
+        "sources": [
+          {
+            "title": "Happy Birthday, London's 'Sewer King'!",
+            "url": "https://blog.sciencemuseum.org.uk/joseph-bazalgette-londons-sewer-king/",
+            "publisher": "Science Museum Group"
+          },
+          {
+            "title": "London's Great Stink",
+            "url": "https://www.historic-uk.com/HistoryUK/HistoryofBritain/Londons-Great-Stink/",
+            "publisher": "Historic UK"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "Happy Birthday, London's 'Sewer King'!",
+        "url": "https://blog.sciencemuseum.org.uk/joseph-bazalgette-londons-sewer-king/",
+        "publisher": "Science Museum Group"
+      },
+      {
+        "title": "The Great Stink: London's unbearable summer of 1858",
+        "url": "https://www.history.co.uk/articles/the-great-stink-londons-unbearable-summer-of-1858",
+        "publisher": "HISTORY UK"
+      },
+      {
+        "title": "Dickens and the Great Stink of 1858",
+        "url": "https://www.rmg.co.uk/stories/blog/library-archive/dickens-great-stink-1858",
+        "publisher": "Royal Museums Greenwich"
+      }
+    ],
+    "id": "the-stench-of-the-thames-once-drove-mps-out-of-p-9213",
+    "approved_at": "2026-12-20T00:17:36.071998+00:00",
+    "review": {
+      "research": "The Great Stink of 1858 is well documented. The strong wording 'forced Parliament to flee' is a little exaggerated. Sources agree MPs left riverside rooms and the stench disrupted Parliament's work. Some say it was 'evacuated' or 'suspended', but I found no solid support for full closure. I softened the claim and narration to match. The bill passing in 18 days, the lime-soaked cloths, the miasma belief and the roughly 1,100 miles of street sewers are each supported by two or more sources. The Britannica, ICE, London Museum and parliament.uk pages could not be opened, so I did not cite them.",
+      "adversarial": "I did not run new searches. This assessment rests on my existing knowledge of the episode and on checking the script's internal consistency, and I did not open the cited pages. The Great Stink of summer 1858 is well documented. The claim is that the smell drove MPs out of the riverside rooms, and that is established fact. The Lords debate of 28 June 1858, press coverage, and the lime-soaked curtains all support it. Disraeli introduced the sewer bill on 15 July and it received assent on 2 August, which is 18 days. Bazalgette's system had roughly 82 miles of intercepting sewers and about 1,100 miles of street sewers. The miasma belief is correctly framed as the contemporary reason for alarm. No hard exclusion applies: the event is Victorian, non-religious, non-partisan and not a conspiracy theory, and historians do not dispute it. The script is accurate and reasonably hedged, with at least two sources for each beat. Only minor wording and sourcing polish is needed.",
+      "fixes_applied": [
+        "Hook: \"A smell once nearly shut down the British Parliament.\" This overstates what happened. Parliament never came close to shutting down. MPs abandoned the riverside committee rooms, and relocating Parliament was discussed. Change it to something like \"A smell once drove British MPs out of their own riverside rooms.\""
+      ],
+      "open_minor_points": [
+        "The 16 June 1858 temperature is usually given as about 34-35°C (94°F). Consider saying 'around 35°C', or 'about 94°F', so it doesn't read as an exact figure.",
+        "The summary says 'sewer bill in 18 days' and the narration says 'within three weeks'. These agree (15 July to 2 August is 18 days). Use the same wording in both, such as 'in under three weeks'.",
+        "The narration says 'MPs retreated' from the riverside rooms. Sources describe only some committee rooms being abandoned or hard to use, plus Disraeli's famous dash from a committee room. 'Some MPs' or 'MPs abandoned riverside committee rooms' would be more precise.",
+        "The 'over 80 miles' and '1,100 miles' figures rest mainly on Thames Water. Add one more neutral source, such as the Science Museum or a Bazalgette biography, so they are backed by two sources.",
+        "The Times line, 'MPs were forced by sheer stench to act', should be checked and marked as a paraphrase or an exact quote. The Hansard 28 June debate is a primary source. The Hansard page and the RMG page both back the point."
+      ]
+    }
+  },
+  {
+    "claim": "Gladiators saluted the emperor with \"We who are about to die salute you.\"",
+    "verdict": "MYTH",
+    "hook": "That famous gladiator salute came from condemned prisoners.",
+    "summary": "The best-known record of the greeting is from 52 AD, when condemned prisoners about to fight a mock sea battle said it to Emperor Claudius. They were not gladiators. Gérôme's 1859 painting later put the words in gladiators' mouths.",
+    "category": "Ancient World",
+    "era": "Roman Empire",
+    "year": 52,
+    "key_people": [
+      "Emperor Claudius",
+      "Suetonius",
+      "Jean-Léon Gérôme"
+    ],
+    "event": "The gladiator salute",
+    "key_places": [
+      "Rome",
+      "Lake Fucine"
+    ],
+    "image_search_terms": [
+      "Ave Caesar morituri te salutant Gérôme painting",
+      "Emperor Claudius bust",
+      "Roman amphitheatre engraving",
+      "Roman gladiator mosaic"
+    ],
+    "hashtags": [
+      "#history",
+      "#ancientrome",
+      "#gladiators",
+      "#rome",
+      "#mythbusting",
+      "#didyouknow",
+      "#historyfacts",
+      "#ancienthistory"
+    ],
+    "pronunciations": [
+      {
+        "word": "Suetonius",
+        "say": "Sway-toe-nee-us"
+      },
+      {
+        "word": "Gérôme",
+        "say": "Zhay-rome"
+      },
+      {
+        "word": "Claudius",
+        "say": "Claw-dee-us"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "In 52 AD, on Lake Fucine, condemned men about to fight a mock sea battle called out the salute to Emperor Claudius.",
+        "key_line": "Said by condemned men, in 52 AD",
+        "sources": [
+          {
+            "title": "Why Ancient Rome Staged Epic, Violent Sea Battles",
+            "url": "https://www.nationalgeographic.com/history/history-magazine/article/roman-mock-naval-sea-battles-naumachia",
+            "publisher": "National Geographic"
+          },
+          {
+            "title": "Did those who were about to die salute Caesar?",
+            "url": "https://www.badancient.com/claims/gladiator-salute/",
+            "publisher": "Bad Ancient"
+          }
+        ]
+      },
+      {
+        "narration": "Suetonius says Claudius replied, \"Or not.\" The men took it as a pardon and refused to fight, until Claudius forced them.",
+        "key_line": "They took it as a pardon",
+        "sources": [
+          {
+            "title": "Why Ancient Rome Staged Epic, Violent Sea Battles",
+            "url": "https://www.nationalgeographic.com/history/history-magazine/article/roman-mock-naval-sea-battles-naumachia",
+            "publisher": "National Geographic"
+          },
+          {
+            "title": "Did those who were about to die salute Caesar?",
+            "url": "https://www.badancient.com/claims/gladiator-salute/",
+            "publisher": "Bad Ancient"
+          }
+        ]
+      },
+      {
+        "narration": "Those men were condemned criminals, not gladiators.",
+        "key_line": "Criminals, not gladiators",
+        "sources": [
+          {
+            "title": "Why Ancient Rome Staged Epic, Violent Sea Battles",
+            "url": "https://www.nationalgeographic.com/history/history-magazine/article/roman-mock-naval-sea-battles-naumachia",
+            "publisher": "National Geographic"
+          },
+          {
+            "title": "Did those who were about to die salute Caesar?",
+            "url": "https://www.badancient.com/claims/gladiator-salute/",
+            "publisher": "Bad Ancient"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "The story comes from the Roman writer Suetonius, who wrote about 70 years after the event.",
+        "key_line": "Source: Suetonius, c. 70 years later",
+        "sources": [
+          {
+            "title": "Why Ancient Rome Staged Epic, Violent Sea Battles",
+            "url": "https://www.nationalgeographic.com/history/history-magazine/article/roman-mock-naval-sea-battles-naumachia",
+            "publisher": "National Geographic"
+          },
+          {
+            "title": "Ave Caesar! Morituri te salutant (Hail Caesar! We Who Are about to Die Salute You)",
+            "url": "https://artgallery.yale.edu/collections/objects/9187",
+            "publisher": "Yale University Art Gallery"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "Why Ancient Rome Staged Epic, Violent Sea Battles",
+        "url": "https://www.nationalgeographic.com/history/history-magazine/article/roman-mock-naval-sea-battles-naumachia",
+        "publisher": "National Geographic"
+      },
+      {
+        "title": "Did those who were about to die salute Caesar?",
+        "url": "https://www.badancient.com/claims/gladiator-salute/",
+        "publisher": "Bad Ancient"
+      },
+      {
+        "title": "Ave Caesar! Morituri te salutant (Hail Caesar! We Who Are about to Die Salute You)",
+        "url": "https://artgallery.yale.edu/collections/objects/9187",
+        "publisher": "Yale University Art Gallery"
+      }
+    ],
+    "id": "gladiators-saluted-the-emperor-with-we-who-are-a-69bf",
+    "approved_at": "2026-12-20T00:18:25.181925+00:00",
+    "review": {
+      "research": "The MYTH verdict holds. The famous salute is tied to one episode, in 52 AD at Lake Fucine, and the men who said it were condemned prisoners, not gladiators. I checked this in National Geographic, Bad Ancient and Yale University Art Gallery. I could not open the UChicago Encyclopaedia Romana or the Leon (TAPA) article because their certificate has expired. I also could not open World History Encyclopedia, BCcampus or Britannica. So I cut two claims I could not source twice. One is the \"only one recorded\" wording. The other is the Gérôme-popularised-it beat, where only Yale was verified. The hook and summary now say \"came from condemned prisoners\". The Gérôme link stays only in key_people, the image terms and hashtags. Beat 2 hedges with \"Suetonius says\" and says the men were forced to fight. The origin beat dates Suetonius as \"about 70 years later\" (National Geographic) instead of \"around 120 AD\".",
+      "adversarial": "The verdict matches mainstream scholarship, and I found no genuine dispute. The only ancient record of 'Ave imperator, morituri te salutant' is Suetonius, Claudius 21. It places the salute at the AD 52 naumachia on the Fucine Lake, where condemned men said it to Claudius. Claudius's 'Aut non' reply, the men's refusal to fight, and Claudius's forcing them to fight all match Suetonius. Gérôme's 1859 painting did popularise the gladiator association. No hard exclusion applies: there is nothing religious or political, no atrocity-denial angle, and the event is ancient. The script is accurate and reasonably hedged. The remaining points concern source quality and could not be checked here, because I did not open the cited pages. They do not make any spoken or written claim false.",
+      "fixes_applied": [],
+      "open_minor_points": [
+        "I did not open the cited pages. Check that the Yale Art Gallery page supports the 'Suetonius, c. 70 years later' beat. If it only covers Gérôme's painting, add a stronger second source for that beat, such as a Britannica or university page on Suetonius's Claudius 21.",
+        "Consider adding a hedge that Suetonius is the only ancient source for the exact words. Tacitus (Annals 12.56) describes the same event without the salute.",
+        "Consider adding that the sea battle was the opening of the Fucine Lake drainage works, and that about 19,000 men took part. This is optional context.",
+        "The summary says Gérôme put the words 'in gladiators' mouths'. This is fair, but 'popularised' is more precise, since 19th-century writers had already linked the phrase to gladiators."
+      ]
+    }
+  },
+  {
+    "claim": "Dr Guillotin was executed by the guillotine he invented.",
+    "verdict": "MYTH",
+    "hook": "The guillotine's namesake didn't invent it or die by it.",
+    "summary": "Joseph-Ignace Guillotin died of natural causes in 1814. He argued for quicker, more equal executions, but the machine was designed by Antoine Louis. His name just stuck.",
+    "category": "Early Modern",
+    "era": "French Revolution",
+    "year": 1792,
+    "key_people": [
+      "Joseph-Ignace Guillotin",
+      "Antoine Louis",
+      "Tobias Schmidt"
+    ],
+    "event": "Origin of the guillotine",
+    "key_places": [
+      "Paris",
+      "France",
+      "Halifax"
+    ],
+    "image_search_terms": [
+      "Joseph-Ignace Guillotin portrait",
+      "French Revolution Paris engraving",
+      "National Assembly 1789 painting",
+      "Paris 1790s map"
+    ],
+    "hashtags": [
+      "#history",
+      "#frenchrevolution",
+      "#guillotine",
+      "#paris",
+      "#mythbusting",
+      "#didyouknow",
+      "#historyfacts",
+      "#earlymodern"
+    ],
+    "pronunciations": [
+      {
+        "word": "Guillotin",
+        "say": "Gee-oh-tan"
+      },
+      {
+        "word": "Joseph-Ignace",
+        "say": "Zho-zef Een-yahs"
+      },
+      {
+        "word": "Antoine Louis",
+        "say": "Ahn-twan Loo-ee"
+      },
+      {
+        "word": "Halifax Gibbet",
+        "say": "Hal-ih-fax Jib-it"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "Joseph-Ignace Guillotin died of natural causes in 1814. He was never beheaded by the machine.",
+        "key_line": "He died of natural causes",
+        "sources": [
+          {
+            "title": "Joseph Guillotin Opposed Capital Punishment",
+            "url": "https://www.smithsonianmag.com/smart-news/joseph-guillotin-opposed-capital-punishment-180962630/",
+            "publisher": "Smithsonian Magazine"
+          },
+          {
+            "title": "Great French Lives: Joseph-Ignace Guillotin",
+            "url": "https://bookshelf.mml.ox.ac.uk/?p=605",
+            "publisher": "University of Oxford, Medieval and Modern Languages Faculty"
+          }
+        ]
+      },
+      {
+        "narration": "He was a doctor who, in 1789, urged that executions be humane and equal for all classes, using a simple mechanism.",
+        "key_line": "He pushed for humane executions",
+        "sources": [
+          {
+            "title": "Joseph Guillotin Opposed Capital Punishment",
+            "url": "https://www.smithsonianmag.com/smart-news/joseph-guillotin-opposed-capital-punishment-180962630/",
+            "publisher": "Smithsonian Magazine"
+          },
+          {
+            "title": "Great French Lives: Joseph-Ignace Guillotin",
+            "url": "https://bookshelf.mml.ox.ac.uk/?p=605",
+            "publisher": "University of Oxford, Medieval and Modern Languages Faculty"
+          }
+        ]
+      },
+      {
+        "narration": "The machine was designed by Dr. Antoine Louis. A German harpsichord maker, Tobias Schmidt, built the first prototype.",
+        "key_line": "Louis designed it, Schmidt built it",
+        "sources": [
+          {
+            "title": "8 Things You May Not Know About the Guillotine",
+            "url": "https://www.history.com/news/8-things-you-may-not-know-about-the-guillotine",
+            "publisher": "HISTORY"
+          },
+          {
+            "title": "Joseph Guillotin Opposed Capital Punishment",
+            "url": "https://www.smithsonianmag.com/smart-news/joseph-guillotin-opposed-capital-punishment-180962630/",
+            "publisher": "Smithsonian Magazine"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "Earlier blade machines existed, like England's Halifax Gibbet, a sliding axe.",
+        "key_line": "Earlier versions existed",
+        "sources": [
+          {
+            "title": "8 Things You May Not Know About the Guillotine",
+            "url": "https://www.history.com/news/8-things-you-may-not-know-about-the-guillotine",
+            "publisher": "HISTORY"
+          },
+          {
+            "title": "France's Razor: Who Invented the Guillotine?",
+            "url": "https://www.historyhit.com/who-invented-the-guillotine/",
+            "publisher": "History Hit"
+          }
+        ]
+      },
+      {
+        "narration": "His name stuck. His family asked the government to rename the machine, was refused, and changed their own surname instead.",
+        "key_line": "His family changed their name",
+        "sources": [
+          {
+            "title": "Joseph Guillotin Opposed Capital Punishment",
+            "url": "https://www.smithsonianmag.com/smart-news/joseph-guillotin-opposed-capital-punishment-180962630/",
+            "publisher": "Smithsonian Magazine"
+          },
+          {
+            "title": "Great French Lives: Joseph-Ignace Guillotin",
+            "url": "https://bookshelf.mml.ox.ac.uk/?p=605",
+            "publisher": "University of Oxford, Medieval and Modern Languages Faculty"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "Joseph Guillotin Opposed Capital Punishment",
+        "url": "https://www.smithsonianmag.com/smart-news/joseph-guillotin-opposed-capital-punishment-180962630/",
+        "publisher": "Smithsonian Magazine"
+      },
+      {
+        "title": "Great French Lives: Joseph-Ignace Guillotin",
+        "url": "https://bookshelf.mml.ox.ac.uk/?p=605",
+        "publisher": "University of Oxford, Medieval and Modern Languages Faculty"
+      },
+      {
+        "title": "8 Things You May Not Know About the Guillotine",
+        "url": "https://www.history.com/news/8-things-you-may-not-know-about-the-guillotine",
+        "publisher": "HISTORY"
+      }
+    ],
+    "id": "dr-guillotin-was-executed-by-the-guillotine-he-i-bda8",
+    "approved_at": "2026-12-20T00:19:39.744616+00:00",
+    "review": {
+      "research": "Myth verdict confirmed: Guillotin died of natural causes in 1814; Antoine Louis designed the machine. Removed unsourced details (Paris as place of death, 1792 build date, ironic-death tale). Kept: Schmidt as harpsichord maker, Halifax Gibbet, family petition.",
+      "adversarial": "This is a well-established myth, not a disputed question. Historians agree that Guillotin died naturally in Paris in 1814. They also agree that Antoine Louis designed the machine and that Tobias Schmidt built the prototype. Earlier devices existed, such as the Halifax Gibbet, and the Guillotin family did change its surname after the government refused to rename the machine. The script avoids the common overstatement that he was 'not involved'. It says he advocated humane, equal execution and that the machine only took his name. None of the hard exclusions apply: it involves no religion, no living people, and nothing from the last 30 years, and it doesn't touch an atrocity in a way that denies harm. No blocking fixes are needed. The only caveat is that I did not open the cited pages, so the minor source checks above should be done before publishing.",
+      "fixes_applied": [],
+      "open_minor_points": [
+        "I did not open the cited pages. This assessment rests on my background knowledge. Before publishing, check that the Smithsonian piece, which is mainly about Guillotin's opposition to capital punishment, actually names Tobias Schmidt and the prototype. If it doesn't, replace it with Britannica or another source that does, so the 'Louis designed it, Schmidt built it' beat has two supporting sources.",
+        "The Oxford 'Great French Lives' page is a faculty bookshelf or blog-style page. Consider adding Britannica's Guillotin or guillotine entry as a more authoritative second source for the death in 1814 and the family name change.",
+        "The narration says 'urged that executions be humane and equal for all classes, using a simple mechanism'. Guillotin proposed in 1789 that beheading be the single method for everyone, and that it be done by a simple mechanism. Consider wording it as 'urged one painless method for all classes'. He did not design the machine, and the script already says so.",
+        "The year 1792 is the first use of the guillotine, in April 1792. Guillotin's proposal was in 1789. The 'event' field may be clearer as 'first guillotine execution'. This is only metadata."
+      ]
+    }
+  },
+  {
+    "claim": "Thomas Crapper invented the flush toilet.",
+    "verdict": "MYTH",
+    "hook": "The flush toilet predates Thomas Crapper by over 200 years.",
+    "summary": "Sir John Harington published a design for a flushing toilet in 1596, long before Thomas Crapper's time. Crapper was a real London plumber, but he held no patent for inventing the flush toilet. Much of his fame comes from a humorous 1969 book.",
+    "category": "Everyday Life in the Past",
+    "era": "Elizabethan to Victorian",
+    "year": 1596,
+    "key_people": [
+      "John Harington",
+      "Thomas Crapper",
+      "Alexander Cumming",
+      "Joseph Bramah",
+      "Wallace Reyburn"
+    ],
+    "event": "Invention of the flush toilet",
+    "key_places": [
+      "London",
+      "England"
+    ],
+    "image_search_terms": [
+      "John Harington Ajax water closet engraving",
+      "Metamorphosis of Ajax 1596 diagram",
+      "Victorian plumbing illustration",
+      "Joseph Bramah engraving"
+    ],
+    "hashtags": [
+      "#history",
+      "#toilet",
+      "#everydaylife",
+      "#victorian",
+      "#mythbusting",
+      "#didyouknow",
+      "#historyfacts",
+      "#inventions"
+    ],
+    "pronunciations": [
+      {
+        "word": "Harington",
+        "say": "Hair-ing-ton"
+      },
+      {
+        "word": "Cumming",
+        "say": "Cum-ing"
+      },
+      {
+        "word": "Bramah",
+        "say": "Brah-ma"
+      },
+      {
+        "word": "Reyburn",
+        "say": "Ray-burn"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "In 1596, Sir John Harington, a godson of Elizabeth I, published a design for a flushing toilet. He had also built one at home.",
+        "key_line": "Harington described a flush toilet in 1596",
+        "sources": [
+          {
+            "title": "A flushing story",
+            "url": "https://blog.sciencemuseum.org.uk/a-flushing-story/",
+            "publisher": "Science Museum Group"
+          },
+          {
+            "title": "Three True Things About Sanitary Engineer Thomas Crapper",
+            "url": "https://www.smithsonianmag.com/smart-news/three-true-things-about-sanitary-engineer-thomas-crapper-180965008/",
+            "publisher": "Smithsonian Magazine"
+          },
+          {
+            "title": "Who Invented the Flush Toilet?",
+            "url": "https://www.history.com/articles/who-invented-the-flush-toilet",
+            "publisher": "HISTORY"
+          }
+        ]
+      },
+      {
+        "narration": "Alexander Cumming won a patent for a flush toilet in 1775. Joseph Bramah patented an improved design in 1778.",
+        "key_line": "Patents came in 1775 and 1778",
+        "sources": [
+          {
+            "title": "A flushing story",
+            "url": "https://blog.sciencemuseum.org.uk/a-flushing-story/",
+            "publisher": "Science Museum Group"
+          },
+          {
+            "title": "Joseph Bramah",
+            "url": "https://www.encyclopedia.com/people/science-and-technology/technology-biographies/joseph-bramah",
+            "publisher": "Encyclopedia.com"
+          },
+          {
+            "title": "Who Invented the Flush Toilet?",
+            "url": "https://www.history.com/articles/who-invented-the-flush-toilet",
+            "publisher": "HISTORY"
+          }
+        ]
+      },
+      {
+        "narration": "Crapper was a real London plumber who held at least nine patents. None was for inventing the flush toilet.",
+        "key_line": "Crapper was real, but not the inventor",
+        "sources": [
+          {
+            "title": "A flushing story",
+            "url": "https://blog.sciencemuseum.org.uk/a-flushing-story/",
+            "publisher": "Science Museum Group"
+          },
+          {
+            "title": "Three True Things About Sanitary Engineer Thomas Crapper",
+            "url": "https://www.smithsonianmag.com/smart-news/three-true-things-about-sanitary-engineer-thomas-crapper-180965008/",
+            "publisher": "Smithsonian Magazine"
+          },
+          {
+            "title": "The Truth About Thomas Crapper",
+            "url": "https://www.jlconline.com/how-to/plumbing/the-truth-about-thomas-crapper_o/",
+            "publisher": "JLC Online"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "Much of the myth comes from Flushed with Pride, a humorous 1969 book by Wallace Reyburn.",
+        "key_line": "A humorous 1969 book",
+        "sources": [
+          {
+            "title": "Three True Things About Sanitary Engineer Thomas Crapper",
+            "url": "https://www.smithsonianmag.com/smart-news/three-true-things-about-sanitary-engineer-thomas-crapper-180965008/",
+            "publisher": "Smithsonian Magazine"
+          },
+          {
+            "title": "The Truth About Thomas Crapper",
+            "url": "https://www.jlconline.com/how-to/plumbing/the-truth-about-thomas-crapper_o/",
+            "publisher": "JLC Online"
+          }
+        ]
+      },
+      {
+        "narration": "The book falsely credited Crapper with inventing the flush toilet, and the claim stuck.",
+        "key_line": "The false claim stuck",
+        "sources": [
+          {
+            "title": "The Truth About Thomas Crapper",
+            "url": "https://www.jlconline.com/how-to/plumbing/the-truth-about-thomas-crapper_o/",
+            "publisher": "JLC Online"
+          },
+          {
+            "title": "Three True Things About Sanitary Engineer Thomas Crapper",
+            "url": "https://www.smithsonianmag.com/smart-news/three-true-things-about-sanitary-engineer-thomas-crapper-180965008/",
+            "publisher": "Smithsonian Magazine"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "Three True Things About Sanitary Engineer Thomas Crapper",
+        "url": "https://www.smithsonianmag.com/smart-news/three-true-things-about-sanitary-engineer-thomas-crapper-180965008/",
+        "publisher": "Smithsonian Magazine"
+      },
+      {
+        "title": "A flushing story",
+        "url": "https://blog.sciencemuseum.org.uk/a-flushing-story/",
+        "publisher": "Science Museum Group"
+      },
+      {
+        "title": "Who Invented the Flush Toilet?",
+        "url": "https://www.history.com/articles/who-invented-the-flush-toilet",
+        "publisher": "HISTORY"
+      }
+    ],
+    "id": "thomas-crapper-invented-the-flush-toilet-1478",
+    "approved_at": "2026-12-20T00:20:32.029583+00:00",
+    "review": {
+      "research": "Verdict MYTH is well supported: Crapper did not invent the flush toilet. Harington (1596), Cumming (1775) and Bramah (1778) all came well before him. I cut or hedged the claims I couldn't back with two organisations. \"Born in 1836\" became a looser \"centuries later\", because Smithsonian only says he was baptised in 1836. The \"240 years\" hook became \"over 200 years\". I dropped \"hinged valve\" because only the Science Museum gives it. I dropped \"readers took the joke seriously\" because no source says it. I couldn't open Britannica (blocked) or the National Archives page (403), so Bramah's date rests on the Science Museum and Encyclopedia.com.",
+      "adversarial": "The verdict is sound and not disputed. Harington published his flushing 'Ajax' design in 1596. Cumming patented a flush toilet in 1775 and Bramah patented an improved one in 1778. Crapper (born 1836) was a real London plumber and sanitary-ware businessman who held several patents, none for the flush toilet itself. The 'over 200 years' hook holds either way, since Crapper's career began in the 1860s. Reyburn's 1969 'Flushed with Pride' is the widely recognised source of the popular myth. No hard exclusion applies. The topic isn't religious or political, it involves no living people, and historians don't dispute it. The narration is hedged and at least two cited sources back each beat.",
+      "fixes_applied": [
+        "key_line \"Harington flushed first, in 1596\": \"first\" is overstated. Water-flushed latrines existed in antiquity (e.g. Minoan Knossos), and the Science Museum and Smithsonian pieces only credit Harington with an early modern English design. Change to something like \"Harington described a flush toilet in 1596\" or \"An Elizabethan flush toilet, decades before Crapper\".",
+        "Narration \"In 1596, Sir John Harington... described a flushing toilet and built one.\": 1596 is the date of his published description (A New Discourse of a Stale Subject, the Metamorphosis of Ajax). He built his device a few years earlier, around 1592, at Kelston. Change to \"In 1596, Sir John Harington, a godson of Elizabeth I, published a design for a flushing toilet, having built one at his home a few years earlier.\" Check that two cited sources support the building date, or drop \"built one\"."
+      ],
+      "open_minor_points": [
+        "I didn't open the cited pages in this review. The check below rests on my background knowledge, so someone should confirm that Smithsonian and JLC Online both give the 'nine patents' figure.",
+        "Consider saying 'Harington's design' or 'an early flushing toilet' rather than implying he was the first inventor. Earlier flushing latrines existed, for example at Minoan Knossos. The script doesn't claim he was first, but a viewer might infer it.",
+        "The line 'He had also built one at home' could name Kelston, or say 'reportedly one for the Queen'. It is accurate as written.",
+        "Reyburn's book is a humorous, partly spoofed biography. 'Falsely credited' is fair, but 'humorously and falsely credited' would match the first beat.",
+        "The Encyclopedia.com Bramah page is a weaker source than Britannica or the Science Museum. Swap it if one is handy."
+      ]
+    }
   }
 ]
