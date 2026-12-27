@@ -1574,5 +1574,25 @@
     "container_id": "17998236011899023",
     "media_id": "18453374599176747",
     "published_at": "2026-12-27T10:11:49.487885+00:00"
+  },
+  {
+    "run_key": "2026-12-27-4",
+    "date_ist": "2026-12-27",
+    "slot": 4,
+    "myth_id": "victorians-covered-piano-legs-because-bare-legs-0e03",
+    "claim": "Victorians covered piano legs because bare legs seemed indecent.",
+    "event": "The Victorian piano leg story",
+    "key_people": [
+      "Frederick Marryat",
+      "Matthew Sweet"
+    ],
+    "category": "Everyday Life in the Past",
+    "verdict": "MYTH",
+    "caption_head": "Piano legs in trousers? A joke about America.\n\nHistorians fi",
+    "voice_engine": "piper",
+    "render_seconds": 80.7,
+    "duration_seconds": 51.2,
+    "status": "pending",
+    "container_id": "17998310081899023"
   }
 ]
