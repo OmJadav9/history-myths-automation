@@ -1530,5 +1530,25 @@
     "container_id": "17998176677899023",
     "media_id": "18106488587429356",
     "published_at": "2026-12-27T02:54:32.581950+00:00"
+  },
+  {
+    "run_key": "2026-12-27-1",
+    "date_ist": "2026-12-27",
+    "slot": 1,
+    "myth_id": "voltaire-said-i-will-defend-to-the-death-your-ri-c15d",
+    "claim": "Voltaire said: I will defend to the death your right to say it.",
+    "event": "Voltaire misquote",
+    "key_people": [
+      "Voltaire",
+      "Evelyn Beatrice Hall"
+    ],
+    "category": "Famous Misquotes",
+    "verdict": "MYTH",
+    "caption_head": "A free speech slogan Voltaire never wrote\n\nThe famous line h",
+    "voice_engine": "edge-tts",
+    "render_seconds": 79.1,
+    "duration_seconds": 62.6,
+    "status": "pending",
+    "container_id": "17998177091899023"
   }
 ]
