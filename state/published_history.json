@@ -1552,5 +1552,25 @@
     "container_id": "17998177091899023",
     "media_id": "18073792031716980",
     "published_at": "2026-12-27T02:58:40.197485+00:00"
+  },
+  {
+    "run_key": "2026-12-27-2",
+    "date_ist": "2026-12-27",
+    "slot": 2,
+    "myth_id": "benjamin-franklin-discovered-electricity-by-flyi-e142",
+    "claim": "Benjamin Franklin discovered electricity by flying a kite.",
+    "event": "Franklin's kite experiment",
+    "key_people": [
+      "Benjamin Franklin",
+      "Joseph Priestley"
+    ],
+    "category": "Science & Inventions",
+    "verdict": "MYTH",
+    "caption_head": "Franklin didn't discover electricity. So what did the kite d",
+    "voice_engine": "piper",
+    "render_seconds": 72.8,
+    "duration_seconds": 55.8,
+    "status": "pending",
+    "container_id": "17998236011899023"
   }
 ]
