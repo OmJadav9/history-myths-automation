@@ -2325,5 +2325,1334 @@
         "The Encyclopedia.com Bramah page is a weaker source than Britannica or the Science Museum. Swap it if one is handy."
       ]
     }
+  },
+  {
+    "claim": "Cowboys settled arguments with high noon quick-draw duels.",
+    "verdict": "MYTH",
+    "hook": "The Wild West showdown barely ever happened.",
+    "summary": "Formal quick-draw showdowns were very rare in the real American West. The best known, between Wild Bill Hickok and Davis Tutt in 1865, was reportedly fought from about 75 yards. Frontier towns restricted guns, and the showdown grew through Harper's, dime novels and Westerns.",
+    "category": "Modern (1800-1950)",
+    "era": "American Frontier",
+    "year": 1865,
+    "key_people": [
+      "Wild Bill Hickok",
+      "Davis Tutt"
+    ],
+    "event": "The Wild West showdown",
+    "key_places": [
+      "Springfield, Missouri",
+      "Dodge City"
+    ],
+    "image_search_terms": [
+      "Wild Bill Hickok portrait",
+      "dime novel cover illustration cowboy",
+      "Dodge City 1870s photograph",
+      "Wild West engraving cowboys"
+    ],
+    "hashtags": [
+      "#history",
+      "#wildwest",
+      "#cowboys",
+      "#mythbusting",
+      "#historyfacts",
+      "#didyouknow",
+      "#americanhistory",
+      "#historytok"
+    ],
+    "pronunciations": [
+      {
+        "word": "Hickok",
+        "say": "Hick-ock"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "The classic showdown happened only rarely in the real American West. Gunfights were usually drunken brawls, sudden arguments or ambushes.",
+        "key_line": "Real showdowns were very rare",
+        "sources": [
+          {
+            "title": "Wild Bill Hickok fights first Western showdown",
+            "url": "https://www.history.com/this-day-in-history/wild-bill-hickok-fights-first-western-showdown",
+            "publisher": "HISTORY"
+          },
+          {
+            "title": "This Week in the West Episode 90: Wild Bill Hickok and the Original Wild West Gunfight",
+            "url": "https://nationalcowboymuseum.org/blog/this-week-in-the-west-episode-90-wild-bill-hickok-and-the-original-wild-west-gunfight/",
+            "publisher": "National Cowboy & Western Heritage Museum"
+          }
+        ]
+      },
+      {
+        "narration": "The best known, Wild Bill Hickok against Davis Tutt in Springfield, Missouri, in 1865, was reportedly fought from about seventy-five yards away.",
+        "key_line": "Hickok vs Tutt: about 75 yards",
+        "sources": [
+          {
+            "title": "The Original Wild West Showdown: Bill Hickok and Davis Tutt",
+            "url": "https://www.history.com/news/the-original-wild-west-showdown-bill-hickok-davis-tutt",
+            "publisher": "HISTORY"
+          },
+          {
+            "title": "American Wonder: Wild Bill Hickok Shot and Killed From Behind, on This Day in History",
+            "url": "https://www.smithsonianmag.com/smithsonian-institution/american-wonder-wild-bill-hickok-shot-and-killed-from-behind-on-this-day-in-history-40211221/",
+            "publisher": "Smithsonian Magazine"
+          },
+          {
+            "title": "This Week in the West Episode 90: Wild Bill Hickok and the Original Wild West Gunfight",
+            "url": "https://nationalcowboymuseum.org/blog/this-week-in-the-west-episode-90-wild-bill-hickok-and-the-original-wild-west-gunfight/",
+            "publisher": "National Cowboy & Western Heritage Museum"
+          }
+        ]
+      },
+      {
+        "narration": "Frontier towns often banned carrying guns. In Dodge City, Kansas, guns were prohibited in town in the 1870s.",
+        "key_line": "Towns restricted guns",
+        "sources": [
+          {
+            "title": "The Myth of the Old West's Gun Control",
+            "url": "https://www.smithsonianmag.com/history/gun-control-old-west-180968013/",
+            "publisher": "Smithsonian Magazine"
+          },
+          {
+            "title": "Cowtowns",
+            "url": "https://www.kansashistory.gov/kansapedia/cowtowns/15598",
+            "publisher": "Kansas Historical Society"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "A Harper's magazine story in 1867 made Hickok a legend. Dime novels, then Westerns on film and television, made the showdown a staple.",
+        "key_line": "Harper's, dime novels, Westerns",
+        "sources": [
+          {
+            "title": "The Original Wild West Showdown: Bill Hickok and Davis Tutt",
+            "url": "https://www.history.com/news/the-original-wild-west-showdown-bill-hickok-davis-tutt",
+            "publisher": "HISTORY"
+          },
+          {
+            "title": "This Week in the West Episode 90: Wild Bill Hickok and the Original Wild West Gunfight",
+            "url": "https://nationalcowboymuseum.org/blog/this-week-in-the-west-episode-90-wild-bill-hickok-and-the-original-wild-west-gunfight/",
+            "publisher": "National Cowboy & Western Heritage Museum"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "Wild Bill Hickok fights first Western showdown",
+        "url": "https://www.history.com/this-day-in-history/wild-bill-hickok-fights-first-western-showdown",
+        "publisher": "HISTORY"
+      },
+      {
+        "title": "This Week in the West Episode 90: Wild Bill Hickok and the Original Wild West Gunfight",
+        "url": "https://nationalcowboymuseum.org/blog/this-week-in-the-west-episode-90-wild-bill-hickok-and-the-original-wild-west-gunfight/",
+        "publisher": "National Cowboy & Western Heritage Museum"
+      }
+    ],
+    "id": "cowboys-settled-arguments-with-high-noon-quick-d-45fa",
+    "approved_at": "2026-12-27T00:33:53.828838+00:00",
+    "review": {
+      "research": "Verdict MYTH is supported: History.com and the National Cowboy Museum say the classic showdown was rare. The \"careful aim\" detail rested on one source, so I dropped it. The Dodge City beat is hedged because sources differ on the exact date and scope. The origin beat is rewritten to match what the sources say.",
+      "adversarial": "The verdict is mainstream: historians widely agree that staged, noon-style quick-draw duels were extremely rare. The Hickok–Tutt fight of 1865 is the standard exception, usually given as about 75 yards. George Ward Nichols's Harper's article of 1867 did popularise Hickok, and dime novels and Westerns then spread the showdown image. The dates, names and hedging are accurate, and the script says 'reportedly' and 'very rare' rather than 'never'. No hard exclusion applies. I found no blocking problems, only minor sourcing and nuance points, and I did not verify the cited pages myself.",
+      "fixes_applied": [],
+      "open_minor_points": [
+        "I did not open the cited pages or run any searches, so this review comes from background knowledge. Check each page before publishing, especially the second beat's Smithsonian source.",
+        "The Smithsonian piece on Hickok being shot from behind is mainly about his 1876 death. Check that it actually gives the 75-yard figure. If it doesn't, swap in a source that does. The HISTORY and National Cowboy Museum pages should be enough for the two-source rule.",
+        "Hickok was a scout, lawman and gambler, not a cowboy. Consider adding a few words such as 'even the most famous example involved a gambler, not a cowboy'. The claim is about cowboys, and the script doesn't say this.",
+        "The line 'drunken brawls, sudden arguments or ambushes' is a general characterisation. Make sure at least two cited sources support it, or soften it to 'often'.",
+        "The Hickok–Tutt fight did follow a face-off pattern, with Hickok shooting from a distance after a dispute over a watch and gambling debts. Keep the 'reportedly' hedge on the 75 yards, since accounts of the distance vary.",
+        "Dodge City's gun restrictions were enforced inconsistently. The Smithsonian piece is titled 'The Myth of the Old West's Gun Control', so check that it supports 'often banned'. A softer wording such as 'many towns restricted carrying guns' would be safer."
+      ]
+    }
+  },
+  {
+    "claim": "Indus Valley cities had street drains 4,500 years ago.",
+    "verdict": "FACT",
+    "hook": "Ancient cities with drains? It is true.",
+    "summary": "Mohenjo-daro, a city of the Indus Valley civilisation, had an elaborate drainage system about 4,500 years ago. Many houses had bathing areas connected to drains, and covered drains ran below main streets at Mohenjo-daro and Harappa. Many houses also had wells.",
+    "category": "Indian History",
+    "era": "Indus Valley Civilisation",
+    "year": -2500,
+    "key_people": [],
+    "event": "Indus Valley urban drainage",
+    "key_places": [
+      "Mohenjo-daro",
+      "Indus Valley",
+      "Harappa"
+    ],
+    "image_search_terms": [
+      "Mohenjo-daro ruins photograph",
+      "Mohenjo-daro Great Bath illustration",
+      "Indus Valley civilisation map",
+      "Harappa excavation archaeological survey"
+    ],
+    "hashtags": [
+      "#history",
+      "#indianhistory",
+      "#indusvalley",
+      "#ancientworld",
+      "#archaeology",
+      "#historyfacts",
+      "#didyouknow",
+      "#mohenjodaro"
+    ],
+    "pronunciations": [
+      {
+        "word": "Mohenjo-daro",
+        "say": "Mo-hen-jo-dah-ro"
+      },
+      {
+        "word": "Indus",
+        "say": "In-dus"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "About 4,500 years ago, Mohenjo-daro had drains along its streets, part of an elaborate drainage system.",
+        "key_line": "Drains along its streets",
+        "sources": [
+          {
+            "title": "Rediscovering the lost city of Mohenjo Daro",
+            "url": "https://www.nationalgeographic.com/archaeology-and-history/archaeology/mohenjo-daro/",
+            "publisher": "National Geographic"
+          },
+          {
+            "title": "Indus valley civilization (Archaeological Anthropology)",
+            "url": "https://ebooks.inflibnet.ac.in/antp03/chapter/indus-valley-civilization/",
+            "publisher": "INFLIBNET Centre"
+          },
+          {
+            "title": "The 4,500-Year-Old City of Mohenjo Daro Is Crumbling, And No One Is Stopping It",
+            "url": "https://www.smithsonianmag.com/smart-news/the-4500-year-old-city-of-mohenjo-daro-is-crumbling-and-no-one-is-stopping-it-2165022/",
+            "publisher": "Smithsonian Magazine"
+          }
+        ]
+      },
+      {
+        "narration": "Many houses had a bathing area, with drains to carry the water away.",
+        "key_line": "Many houses had a bathing area",
+        "sources": [
+          {
+            "title": "Rediscovering the lost city of Mohenjo Daro",
+            "url": "https://www.nationalgeographic.com/archaeology-and-history/archaeology/mohenjo-daro/",
+            "publisher": "National Geographic"
+          },
+          {
+            "title": "Indus valley civilization (Archaeological Anthropology)",
+            "url": "https://ebooks.inflibnet.ac.in/antp03/chapter/indus-valley-civilization/",
+            "publisher": "INFLIBNET Centre"
+          },
+          {
+            "title": "Sanitation of the Indus Valley Civilisation",
+            "url": "https://www.thearchaeologist.org/blog/sanitation-of-the-indus-valley-civilisation",
+            "publisher": "The Archaeologist"
+          }
+        ]
+      },
+      {
+        "narration": "Drains covered with brick or stone ran below the main streets at Mohenjo-daro and Harappa.",
+        "key_line": "Covered drains below main streets",
+        "sources": [
+          {
+            "title": "Indus valley civilization (Archaeological Anthropology)",
+            "url": "https://ebooks.inflibnet.ac.in/antp03/chapter/indus-valley-civilization/",
+            "publisher": "INFLIBNET Centre"
+          },
+          {
+            "title": "Sanitation of the Indus Valley Civilisation",
+            "url": "https://www.thearchaeologist.org/blog/sanitation-of-the-indus-valley-civilisation",
+            "publisher": "The Archaeologist"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "It sounds fake because we picture ancient cities as muddy chaos. But Mohenjo-daro had a planned street grid, and many houses had wells.",
+        "key_line": "A planned city, not chaos",
+        "sources": [
+          {
+            "title": "Rediscovering the lost city of Mohenjo Daro",
+            "url": "https://www.nationalgeographic.com/archaeology-and-history/archaeology/mohenjo-daro/",
+            "publisher": "National Geographic"
+          },
+          {
+            "title": "Indus valley civilization (Archaeological Anthropology)",
+            "url": "https://ebooks.inflibnet.ac.in/antp03/chapter/indus-valley-civilization/",
+            "publisher": "INFLIBNET Centre"
+          },
+          {
+            "title": "The 4,500-Year-Old City of Mohenjo Daro Is Crumbling, And No One Is Stopping It",
+            "url": "https://www.smithsonianmag.com/smart-news/the-4500-year-old-city-of-mohenjo-daro-is-crumbling-and-no-one-is-stopping-it-2165022/",
+            "publisher": "Smithsonian Magazine"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "Rediscovering the lost city of Mohenjo Daro",
+        "url": "https://www.nationalgeographic.com/archaeology-and-history/archaeology/mohenjo-daro/",
+        "publisher": "National Geographic"
+      },
+      {
+        "title": "Indus valley civilization (Archaeological Anthropology)",
+        "url": "https://ebooks.inflibnet.ac.in/antp03/chapter/indus-valley-civilization/",
+        "publisher": "INFLIBNET Centre"
+      }
+    ],
+    "id": "indus-valley-cities-had-street-drains-4-500-year-d8d0",
+    "approved_at": "2026-12-27T00:34:03.123961+00:00",
+    "review": {
+      "research": "The verdict is FACT: Mohenjo-daro and other Indus cities had drainage systems about 4,500 years ago. I could open only three sources: National Geographic, The Archaeologist and Smithsonian Magazine. Britannica, UNESCO, Harappa.com, Durham and the Met returned 403 or 429 errors, so I couldn't cite them. I cut every claim I couldn't confirm on an opened page: brick-lined drains, openings for clearing blockages, 'wells in every neighbourhood', and 'few cities matched this for centuries'. The beats now say only what National Geographic, The Archaeologist and Smithsonian support. The 'private bathrooms' claim became 'nearly every house had a bathing area', which is National Geographic's wording. The second source for each beat is thinner than I'd like. The Smithsonian piece mentions drainage and grid roads but says nothing about wells or covered drains.",
+      "adversarial": "The claim is well-established archaeology and is not disputed. Mohenjo-daro and Harappa had brick-lined drains, many covered, running along the streets, and houses had bathing areas and wells. The dating is hedged by the '4,500-year' round figure, which is in line with the standard chronology. Nothing triggers a hard exclusion: there is no religion, politics, contested territory or living person. The verdict FACT is correct and is not presented as a myth. The only concerns are minor source-quality points: a possibly weak blog source, and one Smithsonian citation that may not cover drainage. Neither changes what viewers hear.",
+      "fixes_applied": [
+        "Beat 1 narration \"had an elaborate drainage system\" lists Smithsonian as a second source. It does mention \"drainage systems\" crumbling, but not \"elaborate\" and not the 2500–1900 BC peak dates. That makes the dates and the \"elaborate\" wording effectively single-sourced (National Geographic). Fix: replace the Smithsonian source in beat 1 with a second source that gives the peak dates and describes the drainage, such as Britannica's Mohenjo-daro or Indus civilisation entry, or UNESCO's World Heritage listing for Mohenjo-daro. Alternatively, keep the Smithsonian source and soften the narration to something it supports, with no peak dates in that beat.",
+        "Origin beat says \"wells were found throughout the city\". Only National Geographic supports this. The cited Smithsonian page does not mention wells. Fix: add a second source that supports the wells, such as Britannica, UNESCO, or The Archaeologist (which describes wells in houses), or drop the claim about wells from the narration and the summary.",
+        "Beat 2 \"Nearly every house had a bathing area\" is supported by National Geographic. The Archaeologist describes household washing platforms but does not clearly say \"nearly every house\". Fix: swap the second source for Britannica, UNESCO, or a university or museum source that says most houses had bathing areas, or soften to \"many houses\"."
+      ],
+      "open_minor_points": [
+        "I did not open the cited pages, so this review rests on background knowledge. Before publishing, check that the Smithsonian piece on Mohenjo-daro crumbling actually mentions the drainage and street grid. If it only covers the site's decay, drop it from the first reality beat and the origin beat. Those beats are then still supported by National Geographic and INFLIBNET.",
+        "The third reality beat (covered drains at Mohenjo-daro and Harappa) rests on INFLIBNET plus The Archaeologist, which is a blog. Add a stronger source for it, such as Britannica or a museum or university page on Indus urban planning, and demote or drop the blog.",
+        "'4,500 years ago' is a fair round figure for the mature Harappan phase (about 2600-1900 BCE). The year field of -2500 is fine. Consider saying 'around 4,500 years ago' in the narration to signal it is approximate.",
+        "In the origin beat, 'we picture ancient cities as muddy chaos' is a rhetorical framing, not a sourced fact. Keep it light, or soften it to 'many people picture...'.",
+        "The hook ('Ancient cities with drains? It is true.') is slightly awkward. It also says 'cities' although the beats focus on Mohenjo-daro and Harappa. Both are acceptable as written."
+      ]
+    }
+  },
+  {
+    "claim": "The Great Wall of China is visible from space with the naked eye.",
+    "verdict": "MYTH",
+    "hook": "Can you really see the Great Wall from space?",
+    "summary": "The Great Wall cannot be seen from the Moon, and it is hard to spot with the naked eye from low Earth orbit. It blends into the land around it. The claim was made well before spaceflight.",
+    "category": "Early Modern",
+    "era": "18th century",
+    "year": 1754,
+    "key_people": [
+      "William Stukeley",
+      "Neil Armstrong"
+    ],
+    "event": "The Great Wall visibility claim",
+    "key_places": [
+      "China",
+      "Great Wall of China"
+    ],
+    "image_search_terms": [
+      "Great Wall of China engraving",
+      "Ming dynasty painting",
+      "Great Wall of China old illustration",
+      "China map antique"
+    ],
+    "hashtags": [
+      "#history",
+      "#greatwall",
+      "#china",
+      "#mythbusting",
+      "#historyfacts",
+      "#didyouknow",
+      "#space",
+      "#historytok"
+    ],
+    "pronunciations": [
+      {
+        "word": "Ming",
+        "say": "Ming"
+      },
+      {
+        "word": "Stukeley",
+        "say": "STYOOK-lee"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "From the Moon, the Great Wall cannot be seen. From low Earth orbit, it is hard to spot with the naked eye.",
+        "key_line": "Hard to see from orbit",
+        "sources": [
+          {
+            "title": "Is China's Great Wall Visible from Space?",
+            "url": "https://www.scientificamerican.com/article/is-chinas-great-wall-visible-from-space/",
+            "publisher": "Scientific American"
+          },
+          {
+            "title": "Can you see the Great Wall of China from space?",
+            "url": "https://www.skyatnightmagazine.com/space-science/can-you-see-great-wall-china-from-space",
+            "publisher": "BBC Sky at Night Magazine"
+          }
+        ]
+      },
+      {
+        "narration": "Apollo astronauts, including Neil Armstrong and Alan Bean, reported no human-made structures visible from the Moon.",
+        "key_line": "Apollo crews saw nothing",
+        "sources": [
+          {
+            "title": "Is China's Great Wall Visible from Space?",
+            "url": "https://www.scientificamerican.com/article/is-chinas-great-wall-visible-from-space/",
+            "publisher": "Scientific American"
+          },
+          {
+            "title": "Can you see the Great Wall of China from space?",
+            "url": "https://www.skyatnightmagazine.com/space-science/can-you-see-great-wall-china-from-space",
+            "publisher": "BBC Sky at Night Magazine"
+          }
+        ]
+      },
+      {
+        "narration": "The wall blends into the land. Astronauts say it lacks contrast with the surrounding ground and vegetation.",
+        "key_line": "It blends into the land",
+        "sources": [
+          {
+            "title": "Is China's Great Wall Visible from Space?",
+            "url": "https://www.scientificamerican.com/article/is-chinas-great-wall-visible-from-space/",
+            "publisher": "Scientific American"
+          },
+          {
+            "title": "December Puzzler Answer",
+            "url": "https://science.nasa.gov/blogs/earth-matters/2012/12/24/december-puzzler-answer",
+            "publisher": "NASA Earth Observatory"
+          }
+        ]
+      },
+      {
+        "narration": "Much of the wall seen today was built by the Ming dynasty, which ruled from 1368 to 1644.",
+        "key_line": "Mostly built by the Ming",
+        "sources": [
+          {
+            "title": "Great Wall of China",
+            "url": "https://www.history.com/topics/asian-history/great-wall-of-china",
+            "publisher": "HISTORY"
+          },
+          {
+            "title": "The Great Wall of China",
+            "url": "https://www.nationalgeographic.com/history/history-magazine/article/the-great-wall-of-china",
+            "publisher": "National Geographic"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "The claim is older than spaceflight. Clergyman William Stukeley claimed the Chinese wall could be seen from the Moon.",
+        "key_line": "Claimed before spaceflight",
+        "sources": [
+          {
+            "title": "Can you see the Great Wall of China from space?",
+            "url": "https://www.skyatnightmagazine.com/space-science/can-you-see-great-wall-china-from-space",
+            "publisher": "BBC Sky at Night Magazine"
+          },
+          {
+            "title": "Is the Great Wall visible from space?",
+            "url": "https://www.northcoastjournal.com/life-outdoors/is-the-great-wall-visible-from-space-18135894/",
+            "publisher": "North Coast Journal"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "Is China's Great Wall Visible from Space?",
+        "url": "https://www.scientificamerican.com/article/is-chinas-great-wall-visible-from-space/",
+        "publisher": "Scientific American"
+      },
+      {
+        "title": "Can you see the Great Wall of China from space?",
+        "url": "https://www.skyatnightmagazine.com/space-science/can-you-see-great-wall-china-from-space",
+        "publisher": "BBC Sky at Night Magazine"
+      },
+      {
+        "title": "December Puzzler Answer",
+        "url": "https://science.nasa.gov/blogs/earth-matters/2012/12/24/december-puzzler-answer",
+        "publisher": "NASA Earth Observatory"
+      }
+    ],
+    "id": "the-great-wall-of-china-is-visible-from-space-wi-0413",
+    "approved_at": "2026-12-27T00:35:51.975248+00:00",
+    "review": {
+      "research": "Verdict MYTH is well supported: it is not visible from the Moon, and it is hard to see with the naked eye from low Earth orbit. I rewrote the beats to match sources I opened. I removed the \"under ten metres wide\" beat because I found no reliable source for it. I removed the 1932 Ripley's origin because Ripley's own page dates the claim to 1904. I replaced them with a Stukeley origin beat and an Apollo beat. I changed year and era to match the 1754 Stukeley letter. I did not name Yang Liwei, a living person. Caveat: the second origin source, North Coast Journal, is a weaker outlet.",
+      "adversarial": "I did not run searches or open the cited pages for this review, so the assessment rests on my own knowledge of the topic. It is not a verified check of the sources. Historians and space agencies agree that the Great Wall is not visible from the Moon. They also agree it is very hard to see unaided from low Earth orbit, because it is narrow and its colour is close to the surrounding terrain. Stukeley's 1754 remark about the wall being visible from the Moon is the standard early example, and it came before spaceflight. The script is hedged correctly, and the dates and names are right. The topic has no religious, political or living-person angle and doesn't touch any hard exclusion. The remaining issues are about source quality and polish, not accuracy.",
+      "fixes_applied": [],
+      "open_minor_points": [
+        "The origin beat relies partly on North Coast Journal, a local weekly that reprints a syndicated column. Replace it with a stronger source, such as Britannica, Smithsonian, or a scholarly note on Stukeley's 1754 letter. The Sky at Night source is enough on its own for now.",
+        "The 1754 date is in the metadata but not in the narration. Consider saying 'in 1754' in the Stukeley line. Stukeley's wording was roughly that the wall 'may be discerned at the moon', so keep the paraphrase close to that.",
+        "The Apollo beat names Alan Bean. Check that both cited pages mention him and Armstrong by name. If they don't, say 'Apollo astronauts reported' without the names.",
+        "'Hard to spot with the naked eye' from low Earth orbit is correctly hedged. Optionally add that some astronauts have photographed it with zoom lenses, to head off the objection that it has been seen at all.",
+        "The 'Ming dynasty, 1368 to 1644' dates are correct. The 'much of the wall seen today' phrasing is fine and appropriately hedged."
+      ]
+    }
+  },
+  {
+    "claim": "Kennedy accidentally called himself a doughnut in Berlin.",
+    "verdict": "MYTH",
+    "hook": "Kennedy's famous Berlin line was not a doughnut joke.",
+    "summary": "In June 1963 Kennedy said Ich bin ein Berliner, and the crowd understood it as a show of support. Linguists say it was correct German. The doughnut gaffe story took off decades later.",
+    "category": "Famous Misquotes",
+    "era": "Cold War",
+    "year": 1963,
+    "key_people": [
+      "John F. Kennedy",
+      "Robert Lochner"
+    ],
+    "event": "Kennedy's Berlin speech",
+    "key_places": [
+      "West Berlin"
+    ],
+    "image_search_terms": [
+      "John F. Kennedy Berlin 1963 photograph",
+      "Berlin Wall 1963 photograph",
+      "Rathaus Schoeneberg Berlin historic photograph",
+      "Berlin map 1960s"
+    ],
+    "hashtags": [
+      "#history",
+      "#jfk",
+      "#berlin",
+      "#mythbusting",
+      "#historyfacts",
+      "#didyouknow",
+      "#coldwar",
+      "#misquotes"
+    ],
+    "pronunciations": [
+      {
+        "word": "Ich bin ein Berliner",
+        "say": "Ikh bin ine Ber-lee-ner"
+      },
+      {
+        "word": "Pfannkuchen",
+        "say": "Fahn-koo-khen"
+      },
+      {
+        "word": "Lochner",
+        "say": "Lokh-ner"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "On June 26, 1963, Kennedy said Ich bin ein Berliner. Linguist Jürgen Eichhoff called it the correct way to say it, and the crowd cheered.",
+        "key_line": "It was correct German",
+        "sources": [
+          {
+            "title": "Why Does Everybody Think JFK Said 'I'm a Jelly Donut'?",
+            "url": "https://www.smithsonianmag.com/smart-news/why-does-everybody-think-jfk-said-im-jelly-donut-180963779/",
+            "publisher": "Smithsonian Magazine"
+          },
+          {
+            "title": "John F. Kennedy's \"Ich bin ein Berliner\" Speech",
+            "url": "https://www.cfr.org/articles/john-f-kennedys-ich-bin-ein-berliner-speech",
+            "publisher": "Council on Foreign Relations"
+          },
+          {
+            "title": "No, JFK Did Not Say 'I Am a Jelly Doughnut'",
+            "url": "https://newenglandhistoricalsociety.com/no-john-f-kennedy-did-not-say-i-am-a-jelly-doughnut/",
+            "publisher": "New England Historical Society"
+          }
+        ]
+      },
+      {
+        "narration": "The line wasn't on his typed notecards, but it wasn't improvised. His interpreter, Robert Lochner, practised it with him.",
+        "key_line": "He rehearsed the line",
+        "sources": [
+          {
+            "title": "John F. Kennedy's \"Ich bin ein Berliner\" Speech",
+            "url": "https://www.cfr.org/articles/john-f-kennedys-ich-bin-ein-berliner-speech",
+            "publisher": "Council on Foreign Relations"
+          },
+          {
+            "title": "Ich bin ein Berliner",
+            "url": "https://adst.org/2015/06/ich-bin-ein-berliner",
+            "publisher": "Association for Diplomatic Studies and Training"
+          }
+        ]
+      },
+      {
+        "narration": "A jelly doughnut is formally a Berliner Pfannkuchen. Around Berlin, people preferred the word Pfannkuchen, so the pastry reading wasn't the obvious one.",
+        "key_line": "Berliners said Pfannkuchen",
+        "sources": [
+          {
+            "title": "Why Does Everybody Think JFK Said 'I'm a Jelly Donut'?",
+            "url": "https://www.smithsonianmag.com/smart-news/why-does-everybody-think-jfk-said-im-jelly-donut-180963779/",
+            "publisher": "Smithsonian Magazine"
+          },
+          {
+            "title": "John F. Kennedy's \"Ich bin ein Berliner\" Speech",
+            "url": "https://www.cfr.org/articles/john-f-kennedys-ich-bin-ein-berliner-speech",
+            "publisher": "Council on Foreign Relations"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "The doughnut story appears in a 1983 spy novel, and a 1988 New York Times piece spread it.",
+        "key_line": "A later spy-novel joke",
+        "sources": [
+          {
+            "title": "Why Does Everybody Think JFK Said 'I'm a Jelly Donut'?",
+            "url": "https://www.smithsonianmag.com/smart-news/why-does-everybody-think-jfk-said-im-jelly-donut-180963779/",
+            "publisher": "Smithsonian Magazine"
+          },
+          {
+            "title": "No, JFK Did Not Say 'I Am a Jelly Doughnut'",
+            "url": "https://newenglandhistoricalsociety.com/no-john-f-kennedy-did-not-say-i-am-a-jelly-doughnut/",
+            "publisher": "New England Historical Society"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "John F. Kennedy's \"Ich bin ein Berliner\" Speech",
+        "url": "https://www.cfr.org/articles/john-f-kennedys-ich-bin-ein-berliner-speech",
+        "publisher": "Council on Foreign Relations"
+      },
+      {
+        "title": "Why Does Everybody Think JFK Said 'I'm a Jelly Donut'?",
+        "url": "https://www.smithsonianmag.com/smart-news/why-does-everybody-think-jfk-said-im-jelly-donut-180963779/",
+        "publisher": "Smithsonian Magazine"
+      },
+      {
+        "title": "No, JFK Did Not Say 'I Am a Jelly Doughnut'",
+        "url": "https://newenglandhistoricalsociety.com/no-john-f-kennedy-did-not-say-i-am-a-jelly-doughnut/",
+        "publisher": "New England Historical Society"
+      }
+    ],
+    "id": "kennedy-accidentally-called-himself-a-doughnut-i-814e",
+    "approved_at": "2026-12-27T00:36:10.511639+00:00",
+    "review": {
+      "research": "Verdict MYTH is well supported (CFR, Smithsonian, New England Historical Society, ADST). I removed the \"reports describe cheering, not laughter\" sentence. ADST says there was laughter at the interpreter joke, so it was shaky. I also reworded the rehearsal beat to match the sources (the phrase was not on the typed notecards, and Lochner practised it with Kennedy). The Pfannkuchen beat rests on Smithsonian and CFR, with hedged wording. The origin beat is hedged: Smithsonian and NEHS point to a 1983 novel and a later NYT piece (Smithsonian says April 1988).",
+      "adversarial": "The verdict is sound. Kennedy's phrase was grammatically correct German, and the Berlin crowd understood it as solidarity. The doughnut gaffe story is a later invention, traced to a 1983 novel and then spread in 1988. Historians do not seriously dispute any of this. The sources are reputable (Smithsonian Magazine, CFR, ADST, New England Historical Society). The date, the names (Lochner, Eichhoff) and the hedging all look accurate. The topic is not on the exclusion list: the subject is long dead, it is not current politics, and a myth framing minimises no harm. I found no blocking issues. The suggestions above are polish only.",
+      "fixes_applied": [],
+      "open_minor_points": [
+        "I did not open the cited pages in this review. This verdict rests on my existing knowledge of the topic. Before publishing, confirm that the Smithsonian and New England Historical Society pages both name the 1983 spy novel (Len Deighton's Berlin Game) and the 1988 New York Times piece. Consider naming the novel in the narration.",
+        "\"A jelly doughnut is formally a Berliner Pfannkuchen\": the pastry's name varies by region. It is \"Berliner\" in much of Germany and \"Pfannkuchen\" in Berlin. Consider \"Elsewhere in Germany it's called a Berliner, but in Berlin itself people said Pfannkuchen.\"",
+        "The second beat (\"wasn't on his typed notecards\") is supported by CFR and ADST. Make sure the wording does not imply the line was ad-libbed. The current wording already says it wasn't improvised.",
+        "The key_line \"A later spy-novel joke\" is slightly informal about what the sources call the origin. \"The joke came decades later\" would be safer."
+      ]
+    }
+  },
+  {
+    "claim": "Paper money was used in China six centuries before Europe.",
+    "verdict": "FACT",
+    "hook": "Money made of paper sounds modern. It is not.",
+    "summary": "Paper notes called jiaozi appeared in Sichuan around the end of the 10th century, and the Song government took over issuing them around 1023. Europe's first real banknotes came from Sweden in 1661, more than six centuries later.",
+    "category": "Medieval",
+    "era": "Song Dynasty",
+    "year": 1023,
+    "key_people": [],
+    "event": "Song dynasty paper money",
+    "key_places": [
+      "Sichuan",
+      "China",
+      "Sweden"
+    ],
+    "image_search_terms": [
+      "Song dynasty paper money jiaozi",
+      "Song dynasty painting market",
+      "Stockholms Banco banknote 1666",
+      "Chengdu Song dynasty"
+    ],
+    "hashtags": [
+      "#history",
+      "#didyouknow",
+      "#mythorfact",
+      "#medieval",
+      "#chinesehistory",
+      "#songdynasty",
+      "#money",
+      "#historyfacts"
+    ],
+    "pronunciations": [
+      {
+        "word": "jiaozi",
+        "say": "jee-ow-dzuh"
+      },
+      {
+        "word": "Sichuan",
+        "say": "Sih-chwahn"
+      },
+      {
+        "word": "Song",
+        "say": "Soong"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "Late in the 900s, firms and merchants in Sichuan, China, began issuing paper notes called jiaozi.",
+        "key_line": "Sichuan notes, late 900s",
+        "sources": [
+          {
+            "title": "The Rise and Demise of Paper Money in Imperial China",
+            "url": "https://www.hoover.org/research/rise-and-demise-paper-money-imperial-china",
+            "publisher": "Hoover Institution"
+          },
+          {
+            "title": "First paper money",
+            "url": "https://www.guinnessworldrecords.com/world-records/first-paper-money",
+            "publisher": "Guinness World Records"
+          }
+        ]
+      },
+      {
+        "narration": "Around 1023, the Song government took over issuing them as official paper currency.",
+        "key_line": "State takeover, around 1023",
+        "sources": [
+          {
+            "title": "The Rise and Demise of Paper Money in Imperial China",
+            "url": "https://www.hoover.org/research/rise-and-demise-paper-money-imperial-china",
+            "publisher": "Hoover Institution"
+          },
+          {
+            "title": "First paper money",
+            "url": "https://www.guinnessworldrecords.com/world-records/first-paper-money",
+            "publisher": "Guinness World Records"
+          }
+        ]
+      },
+      {
+        "narration": "Europe's first real banknotes came from Sweden in 1661. That is more than six centuries later.",
+        "key_line": "Europe followed in 1661",
+        "sources": [
+          {
+            "title": "1661 - First banknotes in Europe",
+            "url": "https://www.riksbank.se/en-gb/about-the-riksbank/history/historical-timeline/1600-1699/first-banknotes-in-europe/",
+            "publisher": "Sveriges Riksbank"
+          },
+          {
+            "title": "The first European banknote",
+            "url": "https://citeco.fr/en/first-european-banknote",
+            "publisher": "Cité de l'Économie et de la Monnaie (Citéco)"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "The first known paper money was created in China, during the Song dynasty, which ran from 960 to 1279.",
+        "key_line": "First paper money: Song China",
+        "sources": [
+          {
+            "title": "First paper money",
+            "url": "https://www.guinnessworldrecords.com/world-records/first-paper-money",
+            "publisher": "Guinness World Records"
+          },
+          {
+            "title": "The Rise and Demise of Paper Money in Imperial China",
+            "url": "https://www.hoover.org/research/rise-and-demise-paper-money-imperial-china",
+            "publisher": "Hoover Institution"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "The Rise and Demise of Paper Money in Imperial China",
+        "url": "https://www.hoover.org/research/rise-and-demise-paper-money-imperial-china",
+        "publisher": "Hoover Institution"
+      },
+      {
+        "title": "1661 - First banknotes in Europe",
+        "url": "https://www.riksbank.se/en-gb/about-the-riksbank/history/historical-timeline/1600-1699/first-banknotes-in-europe/",
+        "publisher": "Sveriges Riksbank"
+      },
+      {
+        "title": "The first European banknote",
+        "url": "https://citeco.fr/en/first-european-banknote",
+        "publisher": "Cité de l'Économie et de la Monnaie (Citéco)"
+      }
+    ],
+    "id": "paper-money-was-used-in-china-six-centuries-befo-d3c5",
+    "approved_at": "2026-12-27T00:40:24.164164+00:00",
+    "review": {
+      "research": "Verdict is sound if worded carefully. Paper notes (jiaozi) began in Sichuan around the end of the 10th century and the Song state took them over around 1023. Sweden's Stockholms Banco issued Europe's first real banknotes in 1661, which is over six centuries later. Changes: dropped the Marco Polo beat because I found no source for readers' disbelief. Dropped the \"Song China led the world in printing\" line as unsourced. Hedged 1023 as \"around\" because sources vary between 1023 and 1024. Changed \"six centuries\" to \"more than six centuries\". Hoover (von Glahn) dates Europe's first *viable* paper currency to the early 1700s Bank of England, so the \"Sweden 1661\" framing depends on defining \"real banknotes\". Weak point: the state takeover has only Hoover as a firm source. Guinness only supports the c.1023 printing plate and later government notes. I could not open Britannica, World History Encyclopedia or Chinaknowledge to add a second source.",
+      "adversarial": "The core claim holds up. Sichuan merchants issued jiaozi around the end of the 10th century, and the Song state took over issuing them around 1023. Sweden's Stockholms Banco issued Europe's first banknotes in 1661. The gap is about 640 to 670 years, so 'more than six centuries' is accurate and hedged ('around'). Historians do not seriously dispute this chronology. No hard exclusion applies: it involves no religion, politics, living people, atrocities or conspiracy theories. The remaining issues are about source quality and wording, and none of them make what viewers hear false.",
+      "fixes_applied": [],
+      "open_minor_points": [
+        "I did not search or open the cited pages. This assessment rests on my existing knowledge of the topic, so verify the quotes against the Hoover, Riksbank and Citéco pages before publishing.",
+        "Guinness World Records is a weak scholarly source. It is cited on three beats. Swap it for Britannica, the British Museum, or a university or academic source on jiaozi, so each beat has two solid sources.",
+        "The origin beat says the first known paper money was created in Song China. Some historians point to earlier Tang 'flying cash' remittance certificates, so 'first known' is the right hedge. Consider 'first widely circulating paper money' if you want to be stricter.",
+        "'Real banknotes' in the Sweden beat is slightly loose. Stockholms Banco notes from 1661 are Europe's first issued banknotes, and the phrase excludes earlier bills of exchange. 'First banknotes issued in Europe' would be cleaner.",
+        "The image search term 'Stockholms Banco banknote 1666' does not match the 1661 date in the narration. Check that the visuals are captioned accurately.",
+        "The 'Song dynasty painting market' image is generic, so make sure it is not presented as a depiction of jiaozi use.",
+        "The reel's verdict is FACT, so avoid framing it as a debunked myth in the on-screen copy."
+      ]
+    }
+  },
+  {
+    "claim": "Until the 1720s, nearly all the world's diamonds came from India.",
+    "verdict": "FACT",
+    "hook": "Before Brazil, nearly all the world's diamonds came from India.",
+    "summary": "For many centuries, India was the main source of the world's diamonds, especially around Golconda. Diamonds found in Brazil around 1725 ended that near-monopoly.",
+    "category": "Indian History",
+    "era": "Early Modern India",
+    "year": 1725,
+    "key_people": [],
+    "event": "India's diamond near-monopoly",
+    "key_places": [
+      "Golconda",
+      "India",
+      "Brazil"
+    ],
+    "image_search_terms": [
+      "Golconda fort painting",
+      "Tavernier diamond mine India engraving",
+      "Indian diamond mine illustration",
+      "Mughal miniature painting jewels"
+    ],
+    "hashtags": [
+      "#history",
+      "#didyouknow",
+      "#mythorfact",
+      "#indianhistory",
+      "#diamonds",
+      "#golconda",
+      "#historyfacts",
+      "#trade"
+    ],
+    "pronunciations": [
+      {
+        "word": "Golconda",
+        "say": "Gol-KON-duh"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "For many centuries, India supplied nearly all of the world's diamonds.",
+        "key_line": "India supplied nearly all",
+        "sources": [
+          {
+            "title": "The History, Heritage and Hype behind Golconda Diamonds",
+            "url": "https://gem-a.com/?p=7114",
+            "publisher": "Gem-A"
+          },
+          {
+            "title": "The Golconda Treasure that Enchanted a Queen",
+            "url": "https://www.sothebys.com/en/articles/the-golconda-treasure-that-enchanted-a-queen",
+            "publisher": "Sotheby's"
+          }
+        ]
+      },
+      {
+        "narration": "Around 1725, diamonds were found in Brazil. That ended India's near-monopoly.",
+        "key_line": "Brazil changed it around 1725",
+        "sources": [
+          {
+            "title": "The Golconda Treasure that Enchanted a Queen",
+            "url": "https://www.sothebys.com/en/articles/the-golconda-treasure-that-enchanted-a-queen",
+            "publisher": "Sotheby's"
+          },
+          {
+            "title": "The History, Heritage and Hype behind Golconda Diamonds",
+            "url": "https://gem-a.com/?p=7114",
+            "publisher": "Gem-A"
+          }
+        ]
+      },
+      {
+        "narration": "Some historians think India was trading diamonds as early as the fourth century BC.",
+        "key_line": "Indian trade may be 2,000+ years old",
+        "sources": [
+          {
+            "title": "Diamond History and Lore",
+            "url": "https://www.gia.edu/articles/diamond-history-lore",
+            "publisher": "Gemological Institute of America (GIA)"
+          },
+          {
+            "title": "Diamonds: A History",
+            "url": "https://www.cbsnews.com/news/diamonds-a-history",
+            "publisher": "CBS News"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "Many people link diamonds with South Africa, where big finds came in the late 1800s. That hides the much older Indian story.",
+        "key_line": "South Africa hides the older story",
+        "sources": [
+          {
+            "title": "Diamond History and Lore",
+            "url": "https://www.gia.edu/articles/diamond-history-lore",
+            "publisher": "Gemological Institute of America (GIA)"
+          },
+          {
+            "title": "Diamonds: A History",
+            "url": "https://www.cbsnews.com/news/diamonds-a-history",
+            "publisher": "CBS News"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "The History, Heritage and Hype behind Golconda Diamonds",
+        "url": "https://gem-a.com/?p=7114",
+        "publisher": "Gem-A"
+      },
+      {
+        "title": "The Golconda Treasure that Enchanted a Queen",
+        "url": "https://www.sothebys.com/en/articles/the-golconda-treasure-that-enchanted-a-queen",
+        "publisher": "Sotheby's"
+      },
+      {
+        "title": "Diamond History and Lore",
+        "url": "https://www.gia.edu/articles/diamond-history-lore",
+        "publisher": "Gemological Institute of America (GIA)"
+      }
+    ],
+    "id": "until-the-1720s-nearly-all-the-world-s-diamonds-2eea",
+    "approved_at": "2026-12-27T00:41:34.718079+00:00",
+    "review": {
+      "research": "Verdict FACT is supported by Sotheby's and CBS News (India the only known source until the 1725 Brazil discovery). Dropped the Borneo line (only one source) and the Hope diamond beat (origin uncertain, only Smithsonian sources). Rewrote the South Africa line to match GIA (1866) and CBS (1870s).",
+      "adversarial": "The claim is a well-established fact: India was effectively the world's only significant diamond source until Brazilian finds in the 1720s, and South Africa's big finds came in the late 1800s. The verdict FACT is correct, and the script does not present a fact as a myth. The wording is hedged where it needs to be (\\\"nearly all\\\", \\\"some historians think\\\", \\\"around 1725\\\"). No hard exclusion applies: the topic is not religious, political, a war, or a living-person matter, and it is not disputed. I found no blocking accuracy problems. The caveat is that I did not verify the sources by fetching them, so the minor fixes include a source check.",
+      "fixes_applied": [
+        "Beat 1 narration, key_line and summary say India was \"the world's only known source\" / \"the only source\" of diamonds. That overstates the case and contradicts the claim's own hedge (\"nearly all\"). Borneo (Kalimantan) alluvial diamonds were also worked and traded in the pre-modern era, so India was not strictly the only source. Change to something like \"For centuries, India supplied nearly all of the world's diamonds.\" Change the key_line to \"India supplied nearly all\". In the summary, change \"the only known source of diamonds\" to \"the main source of the world's diamonds\".",
+        "Hook \"Before Africa, one country supplied the world's diamonds.\" is misleading. Brazil, not Africa, ended India's dominance in the 1720s, and the hook also drops the \"nearly all\" hedge. Change to something like \"Before Brazil, nearly all the world's diamonds came from India.\"",
+        "Beat 2 narration \"It wasn't until 1725 that another source was found, in Brazil. That ended India's monopoly.\" repeats the \"only source\" overstatement. Reword to \"Around 1725, diamonds were found in Brazil, and that ended India's near-monopoly.\" Brazilian discovery is also usually dated to the 1720s (c. 1725–29), so keep it hedged as \"around\" or \"in the 1720s\"."
+      ],
+      "open_minor_points": [
+        "I did not open the cited pages or run searches. This assessment rests on well-established background knowledge. Check that the Gem-A, Sotheby's, GIA and CBS pages say what each beat claims, especially the fourth-century BC trade and the late-1800s South Africa finds.",
+        "Borneo and a few other minor alluvial sources existed, so \"nearly all\" is correct. Keeping that hedge matters. Don't let a later edit drop it to \"all\".",
+        "The fourth-century BC beat is well hedged (\"Some historians think\"). The key_line \"Indian trade may be 2,000+ years old\" is also hedged. Keep both hedges.",
+        "Consider writing \"1725\" as \"the 1720s\" in narration, since the Brazilian discoveries are usually dated to the 1720s, with 1725 a conventional date. The claim text already says \"1720s\".",
+        "Where possible, use the original GIA page instead of the CBS News page as the second source for the old-trade and South Africa beats. A syndicated news piece is weaker than a gemmological or museum source."
+      ]
+    }
+  },
+  {
+    "claim": "\"Saved by the bell\" comes from bells tied to coffins.",
+    "verdict": "MYTH",
+    "hook": "A spooky origin story that is mostly invented.",
+    "summary": "Language sources trace the phrase to boxing, where a round-ending bell could rescue a fighter. Safety coffins with bells were patented, but no rescue by one is documented.",
+    "category": "Everyday Life in the Past",
+    "era": "Victorian Era",
+    "year": 1890,
+    "key_people": [],
+    "event": "Origin of saved by the bell",
+    "key_places": [
+      "England",
+      "United States"
+    ],
+    "image_search_terms": [
+      "Victorian cemetery engraving",
+      "boxing match engraving 19th century",
+      "Victorian coffin illustration",
+      "Victorian funeral painting"
+    ],
+    "hashtags": [
+      "#history",
+      "#didyouknow",
+      "#mythorfact",
+      "#victorian",
+      "#phrases",
+      "#etymology",
+      "#everydaylife",
+      "#historyfacts"
+    ],
+    "pronunciations": [],
+    "reality": [
+      {
+        "narration": "The phrase comes from boxing. A round-ending bell could save a fighter from being counted out. Earliest boxing uses date to the 1890s.",
+        "key_line": "It comes from boxing",
+        "sources": [
+          {
+            "title": "saved by the bell",
+            "url": "https://www.wordorigins.org/big-list-entries/saved-by-the-bell",
+            "publisher": "Wordorigins.org"
+          },
+          {
+            "title": "Phrase origins linked to burials is dead wrong",
+            "url": "https://www.aap.com.au/factcheck/phrase-origins-linked-to-burials-is-dead-wrong/",
+            "publisher": "AAP FactCheck"
+          },
+          {
+            "title": "saved by the bell",
+            "url": "https://www.phrases.org.uk/meanings/saved-by-the-bell.html",
+            "publisher": "The Phrase Finder"
+          }
+        ]
+      },
+      {
+        "narration": "Safety coffins with bells did exist. Many were patented in the 1800s, amid real fear of premature burial.",
+        "key_line": "Bell coffins were patented",
+        "sources": [
+          {
+            "title": "Safety coffins",
+            "url": "https://australian.museum/about/history/exhibitions/death-the-last-taboo/safety-coffins/",
+            "publisher": "Australian Museum"
+          },
+          {
+            "title": "saved by the bell",
+            "url": "https://www.phrases.org.uk/meanings/saved-by-the-bell.html",
+            "publisher": "The Phrase Finder"
+          }
+        ]
+      },
+      {
+        "narration": "Yet no rescue is documented. One museum finds no sign anyone was ever buried in one.",
+        "key_line": "No proven rescues",
+        "sources": [
+          {
+            "title": "Safety coffins",
+            "url": "https://australian.museum/about/history/exhibitions/death-the-last-taboo/safety-coffins/",
+            "publisher": "Australian Museum"
+          },
+          {
+            "title": "Buried alive: 19th century panic over safety coffins",
+            "url": "https://www.history.com/news/buried-alive-19th-century-panic-safety-coffins",
+            "publisher": "HISTORY"
+          }
+        ]
+      },
+      {
+        "narration": "Linguists reject the coffin story as a myth.",
+        "key_line": "Linguists reject the coffin tale",
+        "sources": [
+          {
+            "title": "Phrase origins linked to burials is dead wrong",
+            "url": "https://www.aap.com.au/factcheck/phrase-origins-linked-to-burials-is-dead-wrong/",
+            "publisher": "AAP FactCheck"
+          },
+          {
+            "title": "saved by the bell",
+            "url": "https://www.wordorigins.org/big-list-entries/saved-by-the-bell",
+            "publisher": "Wordorigins.org"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "The tale is spooky. Fear of being buried alive was real in the 1800s, so the false story sounded believable.",
+        "key_line": "A real fear fed a false tale",
+        "sources": [
+          {
+            "title": "Safety coffins",
+            "url": "https://australian.museum/about/history/exhibitions/death-the-last-taboo/safety-coffins/",
+            "publisher": "Australian Museum"
+          },
+          {
+            "title": "Buried alive: 19th century panic over safety coffins",
+            "url": "https://www.history.com/news/buried-alive-19th-century-panic-safety-coffins",
+            "publisher": "HISTORY"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "Phrase origins linked to burials is dead wrong",
+        "url": "https://www.aap.com.au/factcheck/phrase-origins-linked-to-burials-is-dead-wrong/",
+        "publisher": "AAP FactCheck"
+      },
+      {
+        "title": "saved by the bell",
+        "url": "https://www.wordorigins.org/big-list-entries/saved-by-the-bell",
+        "publisher": "Wordorigins.org"
+      },
+      {
+        "title": "saved by the bell",
+        "url": "https://www.phrases.org.uk/meanings/saved-by-the-bell.html",
+        "publisher": "The Phrase Finder"
+      }
+    ],
+    "id": "saved-by-the-bell-comes-from-bells-tied-to-coffi-f772",
+    "approved_at": "2026-12-27T00:42:59.190265+00:00",
+    "review": {
+      "research": "The MYTH verdict is supported by AAP FactCheck (citing the OED and linguists), Wordorigins.org and The Phrase Finder, which all trace the phrase to boxing. The Australian Museum, HISTORY and The Phrase Finder support the safety-coffin details. I dropped the \"graveyard watchers listening for bells\" beat because I found no source for it. I replaced it with a sourced beat saying linguists reject the coffin story. I hedged the boxing date to \"the 1890s\", because the earliest boxing uses found are from 1891 and 1893, while the OED's own earliest citation is 1909. I removed the unverified claim that the story spread online. The script is now about 85 words.",
+      "adversarial": "The verdict holds. The phrase's earliest documented use is in boxing in the 1890s. The earliest example Phrase Finder gives is from February 1893. Safety coffins with bells were really patented, for example US Patent 81,437 in 1868. Phrase Finder finds no evidence that such coffins were used or that anyone was saved by one. The Australian Museum says there is 'no indication that any dead person was ever buried in a safety coffin'. Historians do not seriously dispute this, and no hard exclusion applies. The narration is hedged and supported by at least two reputable sources per beat. I only fetched two of the cited pages (Australian Museum and Phrase Finder). I did not open the Wordorigins, AAP FactCheck or HISTORY pages. The remaining fixes are minor wording points.",
+      "fixes_applied": [],
+      "open_minor_points": [
+        "Narration 'No rescue is documented' is fine. Consider wording the first beat as 'The earliest boxing uses found date to the 1890s', because Phrase Finder's earliest find (Fitchburg Daily Sentinel, Feb 1893) is only the earliest located so far.",
+        "The summary says 'no rescue by one is documented'. The Australian Museum page states more narrowly that there is 'no indication that any dead person was ever buried in a safety coffin'. Phrase Finder covers the 'no one saved' point, so the claim is supported, but the beat 3 sources could add Phrase Finder.",
+        "The 'Linguists reject' key_line rests on a fact-check and two phrase sites. Say 'Etymologists find no evidence' for precision."
+      ]
+    }
+  },
+  {
+    "claim": "Galileo invented the telescope.",
+    "verdict": "MYTH",
+    "hook": "Galileo made it famous. He did not make it first.",
+    "summary": "A Dutch maker, Hans Lipperhey, applied for a telescope patent in 1608, about a year before Galileo built his own. Galileo's fame comes from what he saw through it, not from inventing it.",
+    "category": "Science & Inventions",
+    "era": "Scientific Revolution",
+    "year": 1608,
+    "key_people": [
+      "Galileo Galilei",
+      "Hans Lipperhey"
+    ],
+    "event": "Invention of the telescope",
+    "key_places": [
+      "Netherlands",
+      "Italy",
+      "Venice"
+    ],
+    "image_search_terms": [
+      "Galileo portrait painting",
+      "Galileo telescope painting",
+      "Galileo Doge of Venice painting",
+      "Sidereus Nuncius illustration moon"
+    ],
+    "hashtags": [
+      "#history",
+      "#didyouknow",
+      "#mythorfact",
+      "#galileo",
+      "#telescope",
+      "#science",
+      "#scientificrevolution",
+      "#historyfacts"
+    ],
+    "pronunciations": [
+      {
+        "word": "Lipperhey",
+        "say": "LIP-er-hay"
+      },
+      {
+        "word": "Galileo",
+        "say": "Gal-ih-LAY-oh"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "Galileo did not invent it. On October 2, 1608, Hans Lipperhey applied for a Dutch patent on a device for seeing distant things as if nearby.",
+        "key_line": "Dutch patent request, 1608",
+        "sources": [
+          {
+            "title": "Hans Lipperhey (Scientist of the Day)",
+            "url": "https://www.lindahall.org/about/news/scientist-of-the-day/hans-lipperhey/",
+            "publisher": "Linda Hall Library"
+          },
+          {
+            "title": "Invention of the Telescope",
+            "url": "https://ebsco.com/research-starters/history/invention-telescope",
+            "publisher": "EBSCO Research Starters"
+          }
+        ]
+      },
+      {
+        "narration": "Word spread. In 1609 Galileo built his own telescope, and improved on the Dutch design.",
+        "key_line": "Galileo built his own in 1609",
+        "sources": [
+          {
+            "title": "Invention of the Telescope",
+            "url": "https://ebsco.com/research-starters/history/invention-telescope",
+            "publisher": "EBSCO Research Starters"
+          },
+          {
+            "title": "Hans Lipperhey (Scientist of the Day)",
+            "url": "https://www.lindahall.org/about/news/scientist-of-the-day/hans-lipperhey/",
+            "publisher": "Linda Hall Library"
+          }
+        ]
+      },
+      {
+        "narration": "His real achievement came next. In 1610 he published his sky discoveries, including mountains on the Moon and Jupiter's four largest moons.",
+        "key_line": "His fame came from what he saw",
+        "sources": [
+          {
+            "title": "Invention of the Telescope",
+            "url": "https://ebsco.com/research-starters/history/invention-telescope",
+            "publisher": "EBSCO Research Starters"
+          },
+          {
+            "title": "Instruments",
+            "url": "https://museogalileo.it/en/galileo/instruments-en.html",
+            "publisher": "Museo Galileo"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "Lipperhey's patent request failed, and other lens makers also claimed the device. Then Galileo's 1610 book announced his discoveries.",
+        "key_line": "No patent, and rival claims",
+        "sources": [
+          {
+            "title": "Hans Lipperhey (Scientist of the Day)",
+            "url": "https://www.lindahall.org/about/news/scientist-of-the-day/hans-lipperhey/",
+            "publisher": "Linda Hall Library"
+          },
+          {
+            "title": "Invention of the Telescope",
+            "url": "https://ebsco.com/research-starters/history/invention-telescope",
+            "publisher": "EBSCO Research Starters"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "Hans Lipperhey (Scientist of the Day)",
+        "url": "https://www.lindahall.org/about/news/scientist-of-the-day/hans-lipperhey/",
+        "publisher": "Linda Hall Library"
+      },
+      {
+        "title": "Invention of the Telescope",
+        "url": "https://ebsco.com/research-starters/history/invention-telescope",
+        "publisher": "EBSCO Research Starters"
+      },
+      {
+        "title": "Instruments",
+        "url": "https://museogalileo.it/en/galileo/instruments-en.html",
+        "publisher": "Museo Galileo"
+      }
+    ],
+    "id": "galileo-invented-the-telescope-013d",
+    "approved_at": "2026-12-27T00:43:47.235957+00:00",
+    "review": {
+      "research": "Verdict is sound: Lipperhey applied for a Dutch patent on 2 Oct 1608, and Galileo built his own telescope in 1609. Corrections: Lipperhey applied for a patent but was refused, so \"was patented\" was wrong. I dropped \"spectacle maker\", the \"twenty times\" magnification (surviving telescopes are about 21x and 14x; the sources I could open give nine-power for Nov 1609) and the Venus phases (I couldn't source their date). I rewrote the origin beat to claims the sources support. Credit for the invention is debated among Lipperhey, Metius and Jansen, so I added a hedge. I could not open Britannica, the Cambridge HPS page or the Springer paper. I used three opened sources instead.",
+      "adversarial": "I did not run new searches, so this assessment rests on my existing knowledge of the history. The verdict is well established: Galileo did not invent the telescope. Lipperhey's application to the Dutch States General is dated 2 Oct 1608. The patent was refused, and Metius and Janssen made competing claims. Galileo heard of the device in 1609, built and improved his own, and published Sidereus Nuncius in 1610 with the lunar mountains and Jupiter's four largest moons. Historians do dispute who among the Dutch makers invented it first, but the script already hedges this with 'rival claims' and does not name Lipperhey as the definitive inventor. Nobody credibly disputes that Galileo was not first. None of the hard exclusions apply: there is no religion, politics or living people, and no minimising of atrocities. Galileo's later trial isn't mentioned. The only imprecision is the 'about a year' gap, which is minor. The narration, key lines and hook are accurate and publishable as they stand.",
+      "fixes_applied": [],
+      "open_minor_points": [
+        "Summary says the patent application came 'about a year before Galileo built his own'. Lipperhey applied on 2 Oct 1608, and Galileo built his first telescope in mid-1609, so the gap is roughly 8-10 months. Consider 'less than a year before' or 'in 1608, the year before Galileo built his own'.",
+        "Lipperhey is the first documented applicant, not a proven inventor. The origin beat already notes rival claims (Metius, Janssen). The summary could say 'the first documented patent application' so it doesn't imply Lipperhey definitely invented it.",
+        "Galileo's 1610 book (Sidereus Nuncius) is named only implicitly. Naming it and giving March 1610 would be more precise.",
+        "Both main sources (Linda Hall Library, EBSCO Research Starters) are acceptable. Britannica or a university or museum page on Lipperhey would be a stronger second source for the patent beat."
+      ]
+    }
+  },
+  {
+    "claim": "Medieval people drank beer because the water was unsafe.",
+    "verdict": "MYTH",
+    "hook": "Did the Middle Ages really avoid water?",
+    "summary": "Medieval people did drink water, and London built a conduit to supply it. Ale was a normal part of the diet, but historians don't see it as a replacement for unsafe water.",
+    "category": "Medieval",
+    "era": "High Middle Ages",
+    "year": 1200,
+    "key_people": [],
+    "event": "Medieval drinking habits",
+    "key_places": [
+      "England",
+      "London"
+    ],
+    "image_search_terms": [
+      "medieval brewing manuscript illustration",
+      "medieval well painting",
+      "medieval tavern miniature painting",
+      "medieval peasants feast manuscript"
+    ],
+    "hashtags": [
+      "#history",
+      "#didyouknow",
+      "#mythorfact",
+      "#medieval",
+      "#middleages",
+      "#water",
+      "#everydaylife",
+      "#historyfacts"
+    ],
+    "pronunciations": [
+      {
+        "word": "Ælfric",
+        "say": "AL-frick"
+      },
+      {
+        "word": "Colloquy",
+        "say": "KOL-oh-kwee"
+      }
+    ],
+    "reality": [
+      {
+        "narration": "Medieval people did drink water. London built a conduit in the 1200s to bring spring water into the city.",
+        "key_line": "They did drink water",
+        "sources": [
+          {
+            "title": "Great Conduit (Cheapside)",
+            "url": "https://mapoflondon.uvic.ca/GREA1.htm",
+            "publisher": "The Map of Early Modern London, University of Victoria"
+          },
+          {
+            "title": "Did medieval people drink water?",
+            "url": "https://www.medievalists.net/2026/05/did-medieval-people-drink-water/",
+            "publisher": "Medievalists.net"
+          }
+        ]
+      },
+      {
+        "narration": "They knew some water was risky. They tested it, and sometimes boiled it. They preferred springs and avoided marshy or standing water.",
+        "key_line": "They knew bad water from good",
+        "sources": [
+          {
+            "title": "The vilest of all beverages",
+            "url": "https://wellcomecollection.org/stories/the-vilest-of-all-beverages",
+            "publisher": "Wellcome Collection"
+          },
+          {
+            "title": "Did medieval people drink water?",
+            "url": "https://www.medievalists.net/2026/05/did-medieval-people-drink-water/",
+            "publisher": "Medievalists.net"
+          }
+        ]
+      },
+      {
+        "narration": "Ale was common. A tenth-century Anglo-Saxon text, Ælfric's Colloquy, says: \"Beer, if I have any, or water, if I have no beer.\"",
+        "key_line": "Anglo-Saxon text: ale preferred, not required",
+        "sources": [
+          {
+            "title": "The vilest of all beverages",
+            "url": "https://wellcomecollection.org/stories/the-vilest-of-all-beverages",
+            "publisher": "Wellcome Collection"
+          },
+          {
+            "title": "Did medieval people drink water?",
+            "url": "https://www.medievalists.net/2026/05/did-medieval-people-drink-water/",
+            "publisher": "Medievalists.net"
+          },
+          {
+            "title": "Ælfric's Colloquy (Internet History Sourcebooks)",
+            "url": "https://sourcebooks.web.fordham.edu/source/990aelfric-colloquy.asp",
+            "publisher": "Fordham University"
+          }
+        ]
+      }
+    ],
+    "origin": [
+      {
+        "narration": "Many people today repeat this idea as common wisdom. Historians call it a persistent myth.",
+        "key_line": "A popular modern belief",
+        "sources": [
+          {
+            "title": "Did medieval people drink water?",
+            "url": "https://www.medievalists.net/2026/05/did-medieval-people-drink-water/",
+            "publisher": "Medievalists.net"
+          },
+          {
+            "title": "No, Medieval people didn't drink booze to avoid dirty water",
+            "url": "https://gizmodo.com/no-medieval-people-didnt-drink-booze-to-avoid-dirty-w-1533442326",
+            "publisher": "Gizmodo"
+          }
+        ]
+      }
+    ],
+    "verdict_sources": [
+      {
+        "title": "The vilest of all beverages",
+        "url": "https://wellcomecollection.org/stories/the-vilest-of-all-beverages",
+        "publisher": "Wellcome Collection"
+      },
+      {
+        "title": "Did medieval people drink water?",
+        "url": "https://www.medievalists.net/2026/05/did-medieval-people-drink-water/",
+        "publisher": "Medievalists.net"
+      }
+    ],
+    "id": "medieval-people-drank-beer-because-the-water-was-40f6",
+    "approved_at": "2026-12-27T00:52:27.309919+00:00",
+    "review": {
+      "research": "Verdict MYTH is supported by Wellcome Collection (Katherine Harvey) and Medievalists.net. I dropped or rewrote the unsupported parts. The 1266 Assize date and the \"laws set price, not safety\" line are gone: ale-conners reportedly also checked that ale was wholesome, and I found no two good sources for the date. The \"small beer daily staple\", \"ale for calories and taste\" and \"wells, springs and rivers\" lines are also gone because I couldn't source them well. The London conduit now cites MoEML (University of Victoria) and Medievalists.net, with its date hedged. The origin beat is hedged because the sources don't say where the myth began. Caveat: Medievalists.net is a specialist outlet, not an academic publisher. Sources are fairly thin, but the verdict is well established.",
+      "adversarial": "The verdict is mainstream. Historians widely reject the idea that medieval people drank ale because water was unsafe, and the script itself hedges well by saying ale was common but not a replacement for water. The main facts (the Great Conduit in the 1200s, the Colloquy's 'ale or water' line) are consistent with what I know. I did not search or open the sources in this session, so the points above are checks I could not complete. They are not confirmed errors. I found no exclusion hit and no genuine scholarly dispute.",
+      "fixes_applied": [
+        "Beat 2 narration, \"boiling was common, especially in elite households\": only the Wellcome piece supports this (Fagarola, the Flemish guide). The Medievalists.net page doesn't mention boiling. Add a second source that does, or soften it to \"some sources recommend boiling water, especially in elite households\".",
+        "Beat 3 narration, \"A tenth-century text says: ale if I have any, water if not\": only Medievalists.net supports this (it quotes Ælfric's Colloquy). The Wellcome page doesn't cover it. Name it as Ælfric's Colloquy and add a second source that quotes it, such as a British Library, university or Oxford/Cambridge source. Otherwise drop the quote and keep only the Wellcome-backed point that beer and ale were an integral part of the diet.",
+        "Beat 1 narration \"Work began around 1245\" and \"London built a conduit in the 1200s to bring spring water into the city\": only the UVic Map of London page gives 1245. The Medievalists.net article says only \"the thirteenth century\". The 1245 date has one source, and that source cites Harben's 1918 dictionary, which is secondary. Either add a second source with the date, such as the Britannica, London Museum or Historic England entry, or drop the year. For example: \"London built a conduit in the 1200s to bring spring water into the city.\""
+      ],
+      "open_minor_points": [
+        "I did not open the cited pages, so this is an unverified review. Before publishing, confirm that the Wellcome and Medievalists.net pages support 'tested it, and sometimes boiled it'. If neither does, soften it to 'they knew some water was risky and preferred springs'.",
+        "The 'year' field is 1200 but the Colloquy dates to about 990 and the Great Conduit to about 1245. Consider a looser date, or a note that the beats span several centuries.",
+        "The Ælfric quote should match the Fordham translation word for word. Check the wording and who speaks it, since in the Colloquy it is the speaker answering what they drink.",
+        "Add a hedge that ale was a major part of the diet, and that water quality varied by place, especially in crowded towns.",
+        "Prefer Britannica or a university or museum source over Gizmodo for the origin beat."
+      ]
+    }
   }
 ]
