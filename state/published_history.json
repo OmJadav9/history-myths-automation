@@ -1618,5 +1618,25 @@
     "container_id": "17998418519899023",
     "media_id": "18217839607367260",
     "published_at": "2026-12-28T08:55:52.637036+00:00"
+  },
+  {
+    "run_key": "2026-12-28-2",
+    "date_ist": "2026-12-28",
+    "slot": 2,
+    "myth_id": "kennedy-accidentally-called-himself-a-doughnut-i-814e",
+    "claim": "Kennedy accidentally called himself a doughnut in Berlin.",
+    "event": "Kennedy's Berlin speech",
+    "key_people": [
+      "John F. Kennedy",
+      "Robert Lochner"
+    ],
+    "category": "Famous Misquotes",
+    "verdict": "MYTH",
+    "caption_head": "Kennedy's famous Berlin line was not a doughnut joke.\n\nIn Ju",
+    "voice_engine": "piper",
+    "render_seconds": 43.3,
+    "duration_seconds": 53.4,
+    "status": "pending",
+    "container_id": "17998418636899023"
   }
 ]
