@@ -1596,5 +1596,25 @@
     "container_id": "17998310081899023",
     "media_id": "18121583351520802",
     "published_at": "2026-12-27T17:02:12.375219+00:00"
+  },
+  {
+    "run_key": "2026-12-28-1",
+    "date_ist": "2026-12-28",
+    "slot": 1,
+    "myth_id": "only-300-spartans-held-off-the-persian-army-at-t-4d8d",
+    "claim": "Only 300 Spartans held off the Persian army at Thermopylae.",
+    "event": "Battle of Thermopylae",
+    "key_people": [
+      "Leonidas",
+      "Herodotus"
+    ],
+    "category": "Ancient World",
+    "verdict": "MYTH",
+    "caption_head": "The famous 300 were not alone in that narrow pass.\n\nIn 480 B",
+    "voice_engine": "piper",
+    "render_seconds": 51.1,
+    "duration_seconds": 60.8,
+    "status": "pending",
+    "container_id": "17998418519899023"
   }
 ]
