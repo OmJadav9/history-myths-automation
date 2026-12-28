@@ -1640,5 +1640,28 @@
     "container_id": "17998418636899023",
     "media_id": "18666874606059282",
     "published_at": "2026-12-28T08:59:43.501842+00:00"
+  },
+  {
+    "run_key": "2026-12-28-4",
+    "date_ist": "2026-12-28",
+    "slot": 4,
+    "myth_id": "thomas-crapper-invented-the-flush-toilet-1478",
+    "claim": "Thomas Crapper invented the flush toilet.",
+    "event": "Invention of the flush toilet",
+    "key_people": [
+      "John Harington",
+      "Thomas Crapper",
+      "Alexander Cumming",
+      "Joseph Bramah",
+      "Wallace Reyburn"
+    ],
+    "category": "Everyday Life in the Past",
+    "verdict": "MYTH",
+    "caption_head": "The flush toilet predates Thomas Crapper by over 200 years.\n",
+    "voice_engine": "piper",
+    "render_seconds": 71.9,
+    "duration_seconds": 54.3,
+    "status": "pending",
+    "container_id": "17998525949899023"
   }
 ]
