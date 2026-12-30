@@ -1764,5 +1764,25 @@
     "container_id": "17998802570899023",
     "media_id": "18122667074017997",
     "published_at": "2026-12-30T07:21:43.450404+00:00"
+  },
+  {
+    "run_key": "2026-12-30-4",
+    "date_ist": "2026-12-30",
+    "slot": 4,
+    "myth_id": "pirates-buried-treasure-and-marked-the-spot-with-5c9d",
+    "claim": "Pirates buried treasure and marked the spot with an X.",
+    "event": "Pirate treasure legends",
+    "key_people": [
+      "Captain William Kidd",
+      "Robert Louis Stevenson"
+    ],
+    "category": "Early Modern",
+    "verdict": "MYTH",
+    "caption_head": "X marks the spot? Real pirates almost never buried treasure.",
+    "voice_engine": "piper",
+    "render_seconds": 62.9,
+    "duration_seconds": 47.1,
+    "status": "pending",
+    "container_id": "17998888946899023"
   }
 ]
