@@ -1726,5 +1726,22 @@
     "container_id": "17998712189899023",
     "media_id": "17923769295516623",
     "published_at": "2026-12-29T18:50:30.434906+00:00"
+  },
+  {
+    "run_key": "2026-12-30-1",
+    "date_ist": "2026-12-30",
+    "slot": 1,
+    "myth_id": "paper-money-was-used-in-china-six-centuries-befo-d3c5",
+    "claim": "Paper money was used in China six centuries before Europe.",
+    "event": "Song dynasty paper money",
+    "key_people": [],
+    "category": "Medieval",
+    "verdict": "FACT",
+    "caption_head": "Money made of paper sounds modern. It is not.\n\nPaper notes c",
+    "voice_engine": "edge-tts",
+    "render_seconds": 57.8,
+    "duration_seconds": 52.3,
+    "status": "pending",
+    "container_id": "17998802363899023"
   }
 ]
