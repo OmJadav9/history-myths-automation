@@ -1831,5 +1831,24 @@
     "container_id": "17999033318899023",
     "media_id": "18475639387186773",
     "published_at": "2026-12-31T09:26:24.788419+00:00"
+  },
+  {
+    "run_key": "2026-12-31-4",
+    "date_ist": "2026-12-31",
+    "slot": 4,
+    "myth_id": "every-roman-gladiator-fight-ended-in-death-4b0a",
+    "claim": "Every Roman gladiator fight ended in death.",
+    "event": "Gladiator games of ancient Rome",
+    "key_people": [
+      "Jean-Léon Gérôme"
+    ],
+    "category": "Ancient World",
+    "verdict": "MYTH",
+    "caption_head": "Thumbs down? Most gladiators actually walked away.\n\nGladiato",
+    "voice_engine": "edge-tts",
+    "render_seconds": 71.3,
+    "duration_seconds": 57.8,
+    "status": "pending",
+    "container_id": "17999130494899023"
   }
 ]
