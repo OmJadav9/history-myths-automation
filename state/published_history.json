@@ -1875,5 +1875,25 @@
     "container_id": "17999249474899023",
     "media_id": "18120756053125202",
     "published_at": "2027-01-01T03:49:49.116133+00:00"
+  },
+  {
+    "run_key": "2027-01-01-2",
+    "date_ist": "2027-01-01",
+    "slot": 2,
+    "myth_id": "the-great-wall-of-china-is-visible-from-space-wi-0413",
+    "claim": "The Great Wall of China is visible from space with the naked eye.",
+    "event": "The Great Wall visibility claim",
+    "key_people": [
+      "William Stukeley",
+      "Neil Armstrong"
+    ],
+    "category": "Early Modern",
+    "verdict": "MYTH",
+    "caption_head": "Can you really see the Great Wall from space?\n\nThe Great Wal",
+    "voice_engine": "piper",
+    "render_seconds": 53.8,
+    "duration_seconds": 53.4,
+    "status": "pending",
+    "container_id": "17999343518899023"
   }
 ]
